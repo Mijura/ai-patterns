@@ -33,7 +33,10 @@ export default function Home() {
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-6 py-16 sm:px-8 sm:py-24 lg:max-w-5xl">
       <SiteHeader />
 
-      <main id="top" className="mt-16 flex flex-1 flex-col gap-20 sm:mt-24 sm:gap-24">
+      <main
+        id="top"
+        className="mt-16 flex flex-1 flex-col gap-20 sm:mt-24 sm:gap-24"
+      >
         <section className="max-w-xl" aria-labelledby="intro-heading">
           <h1
             id="intro-heading"
@@ -43,9 +46,9 @@ export default function Home() {
           </h1>
           <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-ink/90">
             <p>
-              I&apos;m building a protocol and network for AI agents — so
-              agents on different devices can connect and act intelligently
-              together. I&apos;m the co-founder of{" "}
+              I&apos;m building a protocol and network for AI agents - so agents
+              on different devices can connect and act intelligently together.
+              I&apos;m the co-founder of{" "}
               <a
                 href="https://jigjoy.ai"
                 className="underline decoration-line underline-offset-4 hover:decoration-ink"
@@ -113,7 +116,10 @@ export default function Home() {
           className="scroll-mt-10 border-t border-line pt-12"
           aria-labelledby="writing-heading"
         >
-          <h2 id="writing-heading" className="font-serif text-2xl tracking-tight">
+          <h2
+            id="writing-heading"
+            className="font-serif text-2xl tracking-tight"
+          >
             Writing
           </h2>
           <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted">
