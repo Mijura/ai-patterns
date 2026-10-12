@@ -84,6 +84,44 @@ export default function Home() {
         </section>
 
         <section
+          id="community"
+          className="scroll-mt-10 border-t border-line pt-12"
+          aria-labelledby="community-heading"
+        >
+          <h2
+            id="community-heading"
+            className="font-serif text-2xl tracking-tight"
+          >
+            Under the Hood
+          </h2>
+          <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted">
+            I&apos;m building a developer community and organizing meetups and
+            hackathons around AI agents — both online and offline.
+          </p>
+          <div className="mt-8 max-w-2xl">
+            <a
+              href="https://jigjoy.ai/under-the-hood"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block overflow-hidden rounded-md bg-paper ring-1 ring-black/10 transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-24px_rgba(26,25,22,0.45)] hover:ring-black/20"
+            >
+              <div className="relative aspect-[1200/630] overflow-hidden bg-ink">
+                <Image
+                  src="/under-the-hood.png"
+                  alt="Under the Hood — a community of AI engineers"
+                  fill
+                  sizes="(min-width: 1024px) 640px, 100vw"
+                  className="object-cover transition duration-500 ease-out group-hover:scale-[1.04]"
+                />
+              </div>
+              <p className="px-5 py-4 text-xs tracking-wide text-muted transition group-hover:text-ink sm:px-6">
+                Visit →
+              </p>
+            </a>
+          </div>
+        </section>
+
+        <section
           id="books"
           className="scroll-mt-10 border-t border-line pt-12"
           aria-labelledby="books-heading"

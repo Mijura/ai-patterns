@@ -7,6 +7,9 @@ export function SiteHeader() {
         MV
       </Link>
       <nav className="flex gap-6 text-sm text-muted">
+        <Link href="/#community" className="hover:text-ink">
+          Community
+        </Link>
         <Link href="/#books" className="hover:text-ink">
           Books
         </Link>
