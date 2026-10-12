@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { NewsletterForm } from "@/components/newsletter-form";
 import { PostCard } from "@/components/post-card";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { SocialIcons } from "@/components/social-icons";
 import { books } from "@/data/books";
 import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
@@ -37,34 +39,48 @@ export default function Home() {
         id="top"
         className="mt-16 flex flex-1 flex-col gap-20 sm:mt-24 sm:gap-24"
       >
-        <section className="max-w-xl" aria-labelledby="intro-heading">
-          <h1
-            id="intro-heading"
-            className="font-serif text-4xl leading-tight tracking-tight sm:text-5xl"
-          >
-            Miodrag Vilotijević
-          </h1>
-          <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-ink/90">
-            <p>
-              I&apos;m building a protocol and network for AI agents - so agents
-              on different devices can connect and act intelligently together.
-              I&apos;m the co-founder of{" "}
-              <a
-                href="https://jigjoy.ai"
-                className="underline decoration-line underline-offset-4 hover:decoration-ink"
-              >
-                JigJoy
-              </a>
-              , where this work lives as{" "}
-              <a
-                href="https://mozaik.jigjoy.ai"
-                className="underline decoration-line underline-offset-4 hover:decoration-ink"
-              >
-                Mozaik
-              </a>
-              .
-            </p>
+        <section
+          className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between sm:gap-12"
+          aria-labelledby="intro-heading"
+        >
+          <div className="max-w-xl">
+            <h1
+              id="intro-heading"
+              className="font-serif text-4xl leading-tight tracking-tight sm:text-5xl"
+            >
+              Miodrag Vilotijević
+            </h1>
+            <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-ink/90">
+              <p>
+                I&apos;m building a protocol and network for AI agents - so
+                agents on remote machines can connect and act intelligently
+                together. I&apos;m the co-founder of{" "}
+                <a
+                  href="https://jigjoy.ai"
+                  className="underline decoration-line underline-offset-4 hover:decoration-ink"
+                >
+                  JigJoy
+                </a>
+                , where this work lives as{" "}
+                <a
+                  href="https://mozaik.jigjoy.ai"
+                  className="underline decoration-line underline-offset-4 hover:decoration-ink"
+                >
+                  Mozaik
+                </a>
+                .
+              </p>
+            </div>
+            <SocialIcons />
           </div>
+          <Image
+            src="/miodrag.png"
+            alt="Miodrag Vilotijević"
+            width={320}
+            height={320}
+            priority
+            className="size-32 shrink-0 rounded-full object-cover sm:size-44 lg:size-80"
+          />
         </section>
 
         <section
@@ -132,6 +148,23 @@ export default function Home() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section
+          id="newsletter"
+          className="scroll-mt-10 max-w-xl border-t border-line pt-12"
+          aria-labelledby="newsletter-heading"
+        >
+          <h2
+            id="newsletter-heading"
+            className="font-serif text-2xl tracking-tight"
+          >
+            Newsletter
+          </h2>
+          <p className="mt-3 text-[15px] leading-relaxed text-muted">
+            Occasional notes on my startup journey.
+          </p>
+          <NewsletterForm />
         </section>
       </main>
 

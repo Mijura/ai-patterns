@@ -13,6 +13,19 @@ Open [http://localhost:3000](http://localhost:3000).
 
 Edit the books list in `data/books.ts` and add covers under `public/books/`.
 
+## Newsletter
+
+Signup posts to `/api/subscribe` and stores the email in Resend (segment **Startup Journey**).
+
+Local: copy `.env.example` to `.env.local` and add `RESEND_API_KEY`.
+
+On Vercel: **Settings → Environment Variables** and add:
+
+- `RESEND_API_KEY`
+- `RESEND_SEGMENT_ID` (`77096603-3f1f-489d-a944-f7c6b857d2ae`)
+
+Then redeploy.
+
 ## Deploy on Vercel
 
 The GitHub repo is `Mijura/miodragvilotijevic.com`.
