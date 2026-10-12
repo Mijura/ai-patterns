@@ -1,28 +1,37 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import { PostCard } from "@/components/post-card";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 import { books } from "@/data/books";
+import { posts } from "@/data/posts";
+import { site } from "@/lib/site";
 
-const links = [
-  { href: "https://jigjoy.ai", label: "JigJoy" },
-  { href: "https://github.com/Mijura", label: "GitHub" },
-  { href: "https://www.linkedin.com/in/miodrag-vilotijevic", label: "LinkedIn" },
-];
+export const metadata: Metadata = {
+  title: {
+    absolute: site.title,
+  },
+  description: site.description,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: site.title,
+    description: site.description,
+    url: "/",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: site.title,
+    description: site.description,
+  },
+};
 
 export default function Home() {
   return (
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-6 py-16 sm:px-8 sm:py-24 lg:max-w-5xl">
-      <header className="flex items-baseline justify-between gap-6">
-        <a href="#top" className="text-sm tracking-wide text-muted">
-          MV
-        </a>
-        <nav className="flex gap-6 text-sm text-muted">
-          <a href="#books" className="hover:text-ink">
-            Books
-          </a>
-          <a href="#writing" className="hover:text-ink">
-            Writing
-          </a>
-        </nav>
-      </header>
+      <SiteHeader />
 
       <main id="top" className="mt-16 flex flex-1 flex-col gap-20 sm:mt-24 sm:gap-24">
         <section className="max-w-xl" aria-labelledby="intro-heading">
@@ -101,32 +110,26 @@ export default function Home() {
 
         <section
           id="writing"
-          className="scroll-mt-10 max-w-xl"
+          className="scroll-mt-10 border-t border-line pt-12"
           aria-labelledby="writing-heading"
         >
           <h2 id="writing-heading" className="font-serif text-2xl tracking-tight">
             Writing
           </h2>
-          <p className="mt-3 text-[15px] leading-relaxed text-muted">
-            Notes on high tech and software development. First posts coming
-            soon.
+          <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted">
+            Notes on my startup journey.
           </p>
+          <ul className="mt-8 max-w-2xl">
+            {posts.map((post) => (
+              <li key={post.slug}>
+                <PostCard post={post} />
+              </li>
+            ))}
+          </ul>
         </section>
       </main>
 
-      <footer className="mt-24 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-6 text-sm text-muted">
-        {links.map((link) => (
-          <a
-            key={link.href}
-            href={link.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-ink"
-          >
-            {link.label}
-          </a>
-        ))}
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

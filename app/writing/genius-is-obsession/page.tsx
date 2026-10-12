@@ -1,0 +1,269 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { JsonLd } from "@/components/json-ld";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
+import { posts } from "@/data/posts";
+import { site } from "@/lib/site";
+
+const post = posts.find((item) => item.slug === "genius-is-obsession")!;
+const TITLE = post.title;
+const DESCRIPTION = post.description;
+const canonical = post.href;
+const imageUrl = post.image;
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: {
+    canonical,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: canonical,
+    siteName: site.name,
+    locale: "en_US",
+    type: "article",
+    publishedTime: post.publishedAt,
+    authors: [site.name],
+    images: [
+      {
+        url: imageUrl,
+        width: 1024,
+        height: 576,
+        alt: post.imageAlt,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    creator: site.twitter,
+    images: [
+      {
+        url: imageUrl,
+        alt: post.imageAlt,
+      },
+    ],
+  },
+};
+
+export default function GeniusIsObsession() {
+  return (
+    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col px-6 py-16 sm:px-8 sm:py-24">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: TITLE,
+          description: DESCRIPTION,
+          image: `${site.url}${imageUrl}`,
+          datePublished: post.publishedAt,
+          dateModified: post.publishedAt,
+          author: {
+            "@type": "Person",
+            name: site.name,
+            url: site.url,
+          },
+          publisher: {
+            "@type": "Person",
+            name: site.name,
+            url: site.url,
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": `${site.url}${canonical}`,
+          },
+        }}
+      />
+      <SiteHeader />
+
+      <article className="mt-16 sm:mt-24">
+        <h1 className="font-serif text-4xl leading-tight tracking-tight sm:text-5xl">
+          {TITLE}
+        </h1>
+
+        <div className="mt-10 text-[17px] leading-relaxed text-ink/90">
+          <p className="mb-6">
+            The guy with name Miodrag opened a book on a quiet evening.{" "}
+            <em>The Evolution of New Markets</em> by Paul Geroski. Cars.
+            Television. The internet. How categories are born before customers
+            know how to ask for them.
+          </p>
+
+          <p className="mb-6">
+            The television was on in the background. Chris Eubank Sr — the
+            flamboyant boxer, the man who spoke like every sentence was a
+            proclamation — appeared on screen. He was talking about the night he
+            fought Nigel Benn for the world title: how obsession had carried him
+            into that ring, and what it had cost him to stay there.
+          </p>
+        </div>
+
+        <figure className="my-10">
+          <Image
+            src="/writing/genius-is-obsession/chris-eubank.png"
+            alt="Chris Eubank Sr mid-speech, hand raised, declaring with intensity"
+            width={1024}
+            height={576}
+            className="h-auto w-full rounded-sm"
+          />
+          <figcaption className="mt-3 text-center text-sm italic text-muted">
+            Chris Eubank Sr. - <em>&quot;Genius is obsession.&quot;</em>
+          </figcaption>
+        </figure>
+
+        <div className="text-[17px] leading-relaxed text-ink/90">
+          <p className="mb-6">
+            <em>Genius is obsession!</em>
+          </p>
+
+          <p className="mb-6">
+            He did not leave it there. Anyone can become a champion, Eubank said
+            — the belt is not reserved for a chosen few. But talent alone is not
+            enough. You have to <em>activate your brilliance.</em>
+          </p>
+        </div>
+
+        <figure className="my-10">
+          <Image
+            src="/writing/genius-is-obsession/chris-eubank-win.png"
+            alt="Chris Eubank in the ring on the night he fought Nigel Benn"
+            width={639}
+            height={639}
+            className="h-auto w-full rounded-sm"
+          />
+          <figcaption className="mt-3 text-center text-sm italic text-muted">
+            Chris Eubank Sr in the ring against Nigel Benn —{" "}
+            <em>&quot;Activate your brilliance.&quot;</em>
+          </figcaption>
+        </figure>
+
+        <div className="text-[17px] leading-relaxed text-ink/90">
+          <p className="mb-6">
+            Miodrag looked back at the page. Geroski was writing about something
+            called the dominant design — the moment a market stops wandering and
+            converges. A shared shape. A shared understanding. The thing that
+            wins not because it is perfect, but because everything else begins
+            to orbit it.
+          </p>
+
+          <p className="mb-6">That night, something locked into place.</p>
+
+          <h2 className="mt-16 mb-6 font-serif text-2xl tracking-tight">
+            The obsession
+          </h2>
+
+          <p className="mb-6">
+            He did not simply finish the book. He began to live inside it.
+          </p>
+
+          <p className="mb-6">
+            Everywhere he looked, he saw technological trajectories — the
+            competing paths Geroski described, the experiments that would mostly
+            die, the few that might survive long enough to define a category. He
+            watched AI the way Geroski watched cars and television: not as a
+            product, but as a field still searching for its form.
+          </p>
+
+          <p className="mb-6">
+            LLMs had already become a dominant technological design. That much
+            was clear. But the dominant design for how autonomous systems would
+            be built, organized, and composed into something larger — that had
+            not arrived yet.
+          </p>
+
+          <p className="mb-6">
+            And that was the gap he could not stop staring at.
+          </p>
+
+          <h2 className="mt-16 mb-6 font-serif text-2xl tracking-tight">
+            Raising the bar
+          </h2>
+
+          <p className="mb-6">
+            So he started building. A TypeScript runtime for autonomous agents.
+            Not another wrapper. Not another chat interface. An environment —
+            something that could hold abstraction the way a runtime holds
+            programs.
+          </p>
+
+          <p className="mb-6">
+            Every time the system felt almost right, he raised the bar. Agents
+            that could coordinate. Context that could persist. Architecture that
+            did not collapse when the problem grew. Abstraction after
+            abstraction — each one a little higher, a little cleaner, a little
+            closer to the shape he believed the market would one day recognize.
+          </p>
+
+          <p className="mb-6">
+            He talked about it constantly. Dominant design. Trajectories.
+            Convergence. To friends. To collaborators. To anyone who would
+            listen and to people who would not. The bar was never high enough.
+            The next level was always waiting.
+          </p>
+
+          <h2 className="mt-16 mb-6 font-serif text-2xl tracking-tight">
+            The thin line
+          </h2>
+
+          <p className="mb-6">The world began to tell him to stop.</p>
+
+          <p className="mb-6">
+            Too abstract. Too early. Too obsessed with a framework from a book
+            most people had never heard of. Ship something simpler. Chase what
+            the market is already asking for. Stop going deeper.
+          </p>
+
+          <p className="mb-6">
+            But Eubank&rsquo;s words would not leave him. Genius is obsession.
+            And Geroski had been clear: when demand is still inchoate, the
+            people who wait for the market to speak clearly are the ones who
+            arrive after the shape has already been decided.
+          </p>
+
+          <p className="mb-6">So he went deeper.</p>
+
+          <p className="mb-6">
+            Another layer of the runtime. Another trajectory to observe. Another
+            night spent chasing the outline of a design that might not exist yet
+            — or might already be forming under his hands, invisible until
+            later.
+          </p>
+
+          <p className="mb-6">
+            Some nights he was sure he was close. Some mornings he wondered if
+            the whole thing was a story he told himself to justify never
+            stopping.
+          </p>
+
+          <p className="mb-6">
+            From the outside, it is hard to tell the difference.
+          </p>
+
+          <p className="mb-6">
+            Is he building the dominant design — or only becoming more fluent in
+            his own obsession?
+          </p>
+
+          <p className="mb-6">
+            The book is still open. The television is quiet now. The runtime
+            keeps growing.
+          </p>
+
+          <p className="mb-6">And he has not stopped.</p>
+        </div>
+      </article>
+
+      <SiteFooter />
+    </div>
+  );
+}

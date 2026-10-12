@@ -1,0 +1,23 @@
+const links = [
+  { href: "https://jigjoy.ai", label: "JigJoy" },
+  { href: "https://github.com/Mijura", label: "GitHub" },
+  { href: "https://www.linkedin.com/in/miodrag-vilotijevic", label: "LinkedIn" },
+];
+
+export function SiteFooter() {
+  return (
+    <footer className="mt-24 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-6 text-sm text-muted">
+      {links.map((link) => (
+        <a
+          key={link.href}
+          href={link.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-ink"
+        >
+          {link.label}
+        </a>
+      ))}
+    </footer>
+  );
+}
