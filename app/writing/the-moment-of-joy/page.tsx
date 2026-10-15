@@ -1,0 +1,254 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { JsonLd } from "@/components/json-ld";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
+import { posts } from "@/data/posts";
+import { site } from "@/lib/site";
+
+const post = posts.find((item) => item.slug === "the-moment-of-joy")!;
+const TITLE = post.title;
+const DESCRIPTION = post.description;
+const canonical = post.href;
+const imageUrl = post.image;
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: {
+    canonical,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: canonical,
+    siteName: site.name,
+    locale: "en_US",
+    type: "article",
+    publishedTime: post.publishedAt,
+    authors: [site.name],
+    images: [
+      {
+        url: imageUrl,
+        width: 1200,
+        height: 630,
+        alt: post.imageAlt,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    creator: site.twitter,
+    images: [
+      {
+        url: imageUrl,
+        alt: post.imageAlt,
+      },
+    ],
+  },
+};
+
+export default function TheMomentOfJoy() {
+  return (
+    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col px-6 py-8 sm:px-8 lg:py-10">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: TITLE,
+          description: DESCRIPTION,
+          image: `${site.url}${imageUrl}`,
+          datePublished: post.publishedAt,
+          dateModified: post.publishedAt,
+          author: {
+            "@type": "Person",
+            name: site.name,
+            url: site.url,
+          },
+          publisher: {
+            "@type": "Person",
+            name: site.name,
+            url: site.url,
+          },
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": `${site.url}${canonical}`,
+          },
+        }}
+      />
+      <SiteHeader />
+
+      <article className="mt-16 sm:mt-20">
+        <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
+          {TITLE}
+        </h1>
+
+        <div className="mt-10 text-[17px] leading-relaxed text-ink/80">
+          <p className="mb-6">
+            For a long time, my co-founder and I were struggling to answer one
+            of the most important questions every startup faces: why are we
+            building this company?
+          </p>
+
+          <p className="mb-6">
+            We could easily look at other startups and sense what they were
+            missing. We could analyze their tone, their messaging, their product
+            launches — and detect the lack of a deeper emotional drive behind
+            their work. This is what psychologists call cognitive empathy: the
+            ability to understand someone else&apos;s experience, without
+            necessarily feeling it yourself.
+          </p>
+
+          <p className="mb-6">
+            But when it came to our own company, we weren&apos;t as clear. We
+            always had the seed inside us, but we failed to put it into words.
+          </p>
+
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
+            The Breakthrough
+          </h2>
+
+          <p className="mb-6">
+            The turning point came not in a strategy session or pitch deck
+            rehearsal, but in a spontaneous moment during our beta testing.
+          </p>
+
+          <p className="mb-6">
+            My co-founder has always been obsessed with technology. He loves
+            experimenting with new tools but never quite managed to master
+            programming. When the &quot;vibe coding&quot; movement started—where
+            software is created through natural language instead of traditional
+            code—he was one of the early explorers.
+          </p>
+
+          <p className="mb-6">
+            During one of our sessions, he gave our AI agents a particularly
+            challenging prompt inside JigJoy. He leaned back, excited and
+            curious, waiting to see what the agents would build.
+          </p>
+
+          <p className="mb-6">
+            When the application was finally ready, he shouted:
+          </p>
+
+          <blockquote className="mb-6 border-l border-line pl-5 italic text-ink">
+            &quot;Wow! Come look at this. Look at what they created. This is
+            amazing—the possibilities are endless! I don&apos;t know what drives
+            you, but for me, it&apos;s exactly this moment.&quot;
+          </blockquote>
+
+          <p className="mb-6">
+            His joy was raw, authentic, and contagious. Watching him, I suddenly
+            understood: <em>this joy is our why.</em>
+          </p>
+
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
+            A Flashback to My Own Beginning
+          </h2>
+        </div>
+
+        <figure className="my-10">
+          <Image
+            src="/writing/the-moment-of-joy/filesystem.png"
+            alt="Tree view interface showing nested folders"
+            width={500}
+            height={500}
+            className="mx-auto h-auto w-full max-w-md rounded-sm"
+          />
+        </figure>
+
+        <div className="text-[17px] leading-relaxed text-ink/80">
+          <p className="mb-6">
+            His reaction pulled me back years earlier, to my own first
+            breakthrough as a software creator.
+          </p>
+
+          <p className="mb-6">
+            I was a student at the Faculty of Technical Sciences, working with a
+            group of colleagues on an ambitious project: a file editor that
+            could eventually handle text, video, and audio. We started with the
+            simplest part—building a textual editor.
+          </p>
+
+          <p className="mb-6">
+            My personal challenge was to display files and folders, no matter
+            how deep they were nested. It&apos;s a problem that programmers
+            solve with recursion—a powerful concept, but a difficult one for a
+            beginner.
+          </p>
+
+          <p className="mb-6">
+            I struggled for an hour, trying and failing repeatedly. And then,
+            suddenly, it worked. The folders appeared, nested within each other,
+            exactly as I had imagined.
+          </p>
+
+          <p className="mb-6">
+            I jumped up from my laptop, ran to my roommate and colleague, and
+            shouted:
+          </p>
+
+          <blockquote className="mb-6 border-l border-line pl-5 italic text-ink">
+            &quot;Come here, hurry up, look at this! I made it! I finally made
+            it!&quot;
+          </blockquote>
+
+          <p className="mb-6">
+            He looked at the screen, saw the result, and immediately shared the
+            same spark of joy.
+          </p>
+
+          <p className="mb-6">
+            That was my first &quot;creator&apos;s high&quot;—the magical moment
+            when an idea in your head transforms into something real on the
+            screen.
+          </p>
+
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
+            The Universal Joy
+          </h2>
+
+          <p className="mb-6">And that&apos;s when it all clicked for me.</p>
+
+          <p className="mb-6">
+            This is the essence. This is what connects both the technical and
+            the non-technical world. It doesn&apos;t matter if you can write
+            code or not—what matters is the <em>joy of creation</em>, the
+            moment when something imagined becomes real.
+          </p>
+
+          <p className="mb-6">
+            That&apos;s what my co-founder felt. That&apos;s what I felt years
+            ago. And that&apos;s what we want to enable for everyone.
+          </p>
+
+          <p className="mb-6">
+            Our mission is not simply to &quot;democratize software
+            development&quot; or to &quot;make coding accessible.&quot; Those
+            are surface-level outcomes.
+          </p>
+
+          <p className="mb-6">
+            At its core, our mission is to give everyone the chance to
+            experience that unforgettable moment: when the code runs, the idea
+            comes alive, and you feel the spark of joy.
+          </p>
+
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
+            This is why we&apos;re building JigJoy!
+          </h2>
+        </div>
+      </article>
+
+      <SiteFooter />
+    </div>
+  );
+}
