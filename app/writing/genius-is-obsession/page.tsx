@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 
 export default function GeniusIsObsession() {
   return (
-    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col px-6 py-16 sm:px-8 sm:py-24">
+    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col px-6 py-8 sm:px-8 lg:py-10">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -86,12 +86,12 @@ export default function GeniusIsObsession() {
       />
       <SiteHeader />
 
-      <article className="mt-16 sm:mt-24">
-        <h1 className="font-serif text-4xl leading-tight tracking-tight sm:text-5xl">
+      <article className="mt-16 sm:mt-20">
+        <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
 
-        <div className="mt-10 text-[17px] leading-relaxed text-ink/90">
+        <div className="mt-10 text-[17px] leading-relaxed text-ink/80">
           <p className="mb-6">
             The guy with name Miodrag opened a book on a quiet evening.{" "}
             <em>The Evolution of New Markets</em> by Paul Geroski. Cars.
@@ -121,7 +121,7 @@ export default function GeniusIsObsession() {
           </figcaption>
         </figure>
 
-        <div className="text-[17px] leading-relaxed text-ink/90">
+        <div className="text-[17px] leading-relaxed text-ink/80">
           <p className="mb-6">
             <em>Genius is obsession!</em>
           </p>
@@ -147,7 +147,7 @@ export default function GeniusIsObsession() {
           </figcaption>
         </figure>
 
-        <div className="text-[17px] leading-relaxed text-ink/90">
+        <div className="text-[17px] leading-relaxed text-ink/80">
           <p className="mb-6">
             Miodrag looked back at the page. Geroski was writing about something
             called the dominant design — the moment a market stops wandering and
@@ -158,7 +158,7 @@ export default function GeniusIsObsession() {
 
           <p className="mb-6">That night, something locked into place.</p>
 
-          <h2 className="mt-16 mb-6 font-serif text-2xl tracking-tight">
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
             The obsession
           </h2>
 
@@ -185,7 +185,7 @@ export default function GeniusIsObsession() {
             And that was the gap he could not stop staring at.
           </p>
 
-          <h2 className="mt-16 mb-6 font-serif text-2xl tracking-tight">
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
             Raising the bar
           </h2>
 
@@ -211,7 +211,7 @@ export default function GeniusIsObsession() {
             The next level was always waiting.
           </p>
 
-          <h2 className="mt-16 mb-6 font-serif text-2xl tracking-tight">
+          <h2 className="mt-16 mb-6 text-2xl tracking-tight text-ink">
             The thin line
           </h2>
 

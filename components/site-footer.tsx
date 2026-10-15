@@ -8,7 +8,7 @@ const links = [
 
 export function SiteFooter() {
   return (
-    <footer className="mt-24 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-6 text-sm text-muted">
+    <footer className="mt-16 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-6 text-[13px] text-muted">
       {links.map((link) => (
         <a
           key={link.href}

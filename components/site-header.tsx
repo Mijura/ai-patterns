@@ -1,21 +1,26 @@
 import Link from "next/link";
 
+const links = [
+  { href: "/#community", label: "Community" },
+  { href: "/#books", label: "Books" },
+  { href: "/#writing", label: "Writing" },
+];
+
 export function SiteHeader() {
   return (
     <header className="flex items-baseline justify-between gap-6">
-      <Link href="/" className="text-sm tracking-wide text-muted">
+      <Link
+        href="/"
+        className="font-mono text-[11px] tracking-[0.22em] text-muted uppercase"
+      >
         MV
       </Link>
-      <nav className="flex gap-6 text-sm text-muted">
-        <Link href="/#community" className="hover:text-ink">
-          Community
-        </Link>
-        <Link href="/#books" className="hover:text-ink">
-          Books
-        </Link>
-        <Link href="/#writing" className="hover:text-ink">
-          Writing
-        </Link>
+      <nav className="flex gap-5 text-[13px] text-muted">
+        {links.map((link) => (
+          <Link key={link.href} href={link.href} className="hover:text-ink">
+            {link.label}
+          </Link>
+        ))}
       </nav>
     </header>
   );

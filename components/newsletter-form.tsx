@@ -44,8 +44,8 @@ export function NewsletterForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="mt-6 max-w-xl">
-      <div className="flex flex-col gap-3 sm:flex-row">
+    <form onSubmit={onSubmit} className="mt-8">
+      <div className="flex items-end gap-4 border-b border-line">
         <label className="sr-only" htmlFor="newsletter-email">
           Email
         </label>
@@ -58,7 +58,7 @@ export function NewsletterForm() {
           value={email}
           onChange={(event) => setEmail(event.target.value)}
           placeholder="you@email.com"
-          className="h-11 w-full rounded-sm border border-line bg-paper px-3 text-[15px] text-ink outline-none placeholder:text-muted/70 focus:border-ink"
+          className="h-12 w-full bg-transparent text-[15px] text-ink outline-none placeholder:text-muted/60"
         />
         <input
           name="company"
@@ -71,16 +71,13 @@ export function NewsletterForm() {
         <button
           type="submit"
           disabled={status === "loading"}
-          className="h-11 shrink-0 rounded-sm bg-ink px-5 text-sm text-paper disabled:opacity-60"
+          className="h-12 shrink-0 text-[13px] text-ink disabled:opacity-60"
         >
           {status === "loading" ? "Sending…" : "Subscribe"}
         </button>
       </div>
       {message ? (
-        <p
-          className={`mt-3 text-sm ${status === "error" ? "text-ink" : "text-muted"}`}
-          role="status"
-        >
+        <p className="mt-3 text-sm text-muted" role="status">
           {message}
         </p>
       ) : null}

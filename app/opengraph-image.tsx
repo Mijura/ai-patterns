@@ -18,17 +18,17 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#f4f1ea",
-          color: "#1a1916",
+          background: "#09090b",
+          color: "#ededec",
           padding: "72px 80px",
         }}
       >
         <div
           style={{
-            fontSize: 22,
-            letterSpacing: "0.18em",
+            fontSize: 18,
+            letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "#6b6560",
+            color: "#8a8a86",
           }}
         >
           MV
@@ -37,18 +37,17 @@ export default function OpenGraphImage() {
           <div
             style={{
               fontSize: 64,
-              lineHeight: 1.05,
-              letterSpacing: "-0.03em",
-              fontFamily: "Georgia, serif",
+              lineHeight: 1.02,
+              letterSpacing: "-0.04em",
             }}
           >
             Miodrag Vilotijević
           </div>
           <div
             style={{
-              fontSize: 28,
+              fontSize: 26,
               lineHeight: 1.35,
-              color: "#6b6560",
+              color: "#8a8a86",
               maxWidth: 820,
             }}
           >

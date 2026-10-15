@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Newsreader } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import { JsonLd } from "@/components/json-ld";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -9,10 +9,9 @@ const geist = Geist({
   variable: "--font-geist",
 });
 
-const newsreader = Newsreader({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-newsreader",
-  style: ["normal", "italic"],
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  variable: "--font-geist-mono",
 });
 
 export const metadata: Metadata = {
@@ -62,7 +61,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geist.variable} ${newsreader.variable}`}>
+    <html
+      lang="en"
+      className={`${geist.variable} ${geistMono.variable} scheme-dark`}
+    >
       <body className="min-h-dvh antialiased">
         <JsonLd
           data={{
