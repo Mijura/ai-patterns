@@ -25,7 +25,7 @@ export const posts: Post[] = [
     title: "The Moment of Joy",
     href: "/writing/the-moment-of-joy",
     description:
-      "Discover the emotional core behind JigJoy's mission. From a co-founder's breakthrough moment to the universal joy of creation, learn why we're building tools that make everyone a creator.",
+      "Discover the emotional core behind JigJoy's mission. From a co-founder's breakthrough moment to the universal joy of creation.",
     image: "/writing/the-moment-of-joy/thumbnail-og.png",
     imageAlt: "The Moment of Joy",
     publishedAt: "2025-08-03T00:00:00.000Z",
