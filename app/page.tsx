@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { CardLink } from "@/components/card-link";
 import { NewsletterForm } from "@/components/newsletter-form";
-import { PostCard } from "@/components/post-card";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SocialIcons } from "@/components/social-icons";
+import { WritingList } from "@/components/writing-list";
 import { books } from "@/data/books";
-import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -140,13 +139,7 @@ export default function Home() {
             <p className="mt-3 text-[13px] text-muted">
               Notes on my startup journey.
             </p>
-            <ul className="mt-6 flex flex-col gap-3">
-              {posts.map((post) => (
-                <li key={post.slug}>
-                  <PostCard post={post} />
-                </li>
-              ))}
-            </ul>
+            <WritingList />
           </section>
 
           <section

@@ -1,3 +1,5 @@
+export const POSTS_PER_PAGE = 3;
+
 export type Post = {
   slug: string;
   title: string;
@@ -47,3 +49,26 @@ export const posts: Post[] = [
     publishedAt: "2025-08-03T00:00:00.000Z",
   },
 ];
+
+export function getSortedPosts() {
+  return [...posts].sort(
+    (a, b) => +new Date(b.publishedAt) - +new Date(a.publishedAt),
+  );
+}
+
+export function getPageCount() {
+  return Math.max(1, Math.ceil(getSortedPosts().length / POSTS_PER_PAGE));
+}
+
+export function getPostsPage(page: number) {
+  const sorted = getSortedPosts();
+  const totalPages = getPageCount();
+  const current = Math.min(Math.max(1, page), totalPages);
+  const start = (current - 1) * POSTS_PER_PAGE;
+
+  return {
+    items: sorted.slice(start, start + POSTS_PER_PAGE),
+    page: current,
+    totalPages,
+  };
+}
