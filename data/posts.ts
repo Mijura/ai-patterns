@@ -10,11 +10,28 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "we-all-look-the-same",
+    title: "We All Look the Same: The Side Effects of Vibe Coding",
+    href: "/writing/we-all-look-the-same",
+    description: "Vibe coding makes us faster — and more alike.",
+    image: "/writing/we-all-look-the-same/thumbnail-og.png",
+    imageAlt: "We All Look the Same: The Side Effects of Vibe Coding",
+    publishedAt: "2026-09-17T10:00:00.000Z",
+  },
+  {
+    slug: "the-beauty-of-designing-software",
+    title: "The Beauty of Designing Software",
+    href: "/writing/the-beauty-of-designing-software",
+    description: "The beauty of software is discovering concepts that were hidden.",
+    image: "/writing/the-beauty-of-designing-software/thumbnail-og.png",
+    imageAlt: "The Beauty of Designing Software",
+    publishedAt: "2026-07-15T10:00:00.000Z",
+  },
+  {
     slug: "genius-is-obsession",
     title: "Genius is Obsession",
     href: "/writing/genius-is-obsession",
-    description:
-      "A man reads Geroski. A boxer on TV says genius is obsession. He goes deeper into dominant design — and the world tells him to stop.",
+    description: "He goes deeper into dominant design — and the world tells him to stop.",
     image: "/writing/genius-is-obsession/chris-eubank.png",
     imageAlt:
       "Chris Eubank Sr mid-speech, hand raised, declaring with intensity",
@@ -24,8 +41,7 @@ export const posts: Post[] = [
     slug: "the-moment-of-joy",
     title: "The Moment of Joy",
     href: "/writing/the-moment-of-joy",
-    description:
-      "Discover the emotional core behind JigJoy's mission. From a co-founder's breakthrough moment to the universal joy of creation.",
+    description: "Every developer knows the euphoria of making something real.",
     image: "/writing/the-moment-of-joy/thumbnail-og.png",
     imageAlt: "The Moment of Joy",
     publishedAt: "2025-08-03T00:00:00.000Z",
