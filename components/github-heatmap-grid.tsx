@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { ContributionDay } from "@/lib/github-contributions";
 import {
   CONTRIBUTION_WINDOW_LABEL,
@@ -42,7 +42,22 @@ export function GitHubHeatmapGrid({
 }) {
   const weeks = groupContributionsIntoWeeks(contributions);
   const [activeDay, setActiveDay] = useState<ContributionDay | null>(null);
+  const scrollRef = useRef<HTMLDivElement>(null);
   const recentTotal = contributions.reduce((sum, day) => sum + day.count, 0);
+
+  useEffect(() => {
+    const element = scrollRef.current;
+    if (!element) {
+      return;
+    }
+
+    const scrollToLatestWeek = () => {
+      element.scrollLeft = element.scrollWidth;
+    };
+
+    scrollToLatestWeek();
+    requestAnimationFrame(scrollToLatestWeek);
+  }, [contributions]);
 
   return (
     <div className="mt-8">
@@ -73,7 +88,10 @@ export function GitHubHeatmapGrid({
             })}
           </div>
 
-          <div className="flex min-w-0 gap-[4px] overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <div
+            ref={scrollRef}
+            className="flex min-w-0 gap-[4px] overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          >
             {weeks.map((week, weekIndex) => (
               <div
                 key={`week-${weekIndex}`}

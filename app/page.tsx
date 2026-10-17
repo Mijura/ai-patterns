@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { CardLink } from "@/components/card-link";
+import { BookCard } from "@/components/book-card";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { ProfileAside } from "@/components/profile-aside";
 import { SectionLabel } from "@/components/section-label";
@@ -78,7 +78,7 @@ export default function Home() {
             <ul className="mt-6 flex flex-col gap-3">
               {books.map((book) => (
                 <li key={book.title}>
-                  <CardLink href={book.url} title={book.title} meta={book.author} external />
+                  <BookCard book={book} />
                 </li>
               ))}
             </ul>

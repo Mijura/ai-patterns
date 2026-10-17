@@ -13,15 +13,15 @@ export const books: Book[] = [
     author: "Eric Evans",
     url: "https://www.amazon.com/dp/0321125215",
     cover: "/books/domain-driven-design.jpg",
-    coverWidth: 356,
-    coverHeight: 500,
+    coverWidth: 377,
+    coverHeight: 499,
   },
   {
     title: "The Evolution of New Markets",
     author: "Paul Geroski",
     url: "https://www.amazon.com/dp/0199248893",
     cover: "/books/evolution-of-new-markets.jpg",
-    coverWidth: 314,
+    coverWidth: 319,
     coverHeight: 500,
   },
   {
@@ -29,7 +29,7 @@ export const books: Book[] = [
     author: "Jeffrey H. Rohlfs",
     url: "https://www.amazon.com/dp/0262681382",
     cover: "/books/bandwagon-effects.jpg",
-    coverWidth: 333,
+    coverWidth: 329,
     coverHeight: 500,
   },
 ];
