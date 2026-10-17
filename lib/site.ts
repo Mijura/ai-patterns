@@ -7,7 +7,6 @@ export const site = {
   twitter: "@Mijuraaa",
   sameAs: [
     "https://jigjoy.ai",
-    "https://jigjoy.ai/under-the-hood",
     "https://github.com/Mijura",
     "https://www.linkedin.com/in/miodrag-vilotijevic",
     "https://x.com/Mijuraaa",

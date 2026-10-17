@@ -89,31 +89,11 @@ export default function Home() {
           </section>
 
           <section
-            id="community"
-            className="scroll-mt-10 border-t border-line pt-10"
-            aria-labelledby="community-heading"
-          >
-            <SectionLabel id="community-heading" index="01">
-              Community
-            </SectionLabel>
-            <div className="mt-6">
-              <CardLink
-                href="https://jigjoy.ai/under-the-hood"
-                title="Under the Hood"
-                external
-              >
-                A developer community for AI agents. Meetups and hackathons,
-                online and offline.
-              </CardLink>
-            </div>
-          </section>
-
-          <section
             id="books"
             className="scroll-mt-10 border-t border-line pt-10"
             aria-labelledby="books-heading"
           >
-            <SectionLabel id="books-heading" index="02">
+            <SectionLabel id="books-heading" index="01">
               Books
             </SectionLabel>
             <p className="mt-3 text-[13px] text-muted">
@@ -133,7 +113,7 @@ export default function Home() {
             className="scroll-mt-10 border-t border-line pt-10"
             aria-labelledby="writing-heading"
           >
-            <SectionLabel id="writing-heading" index="03">
+            <SectionLabel id="writing-heading" index="02">
               Writing
             </SectionLabel>
             <p className="mt-3 text-[13px] text-muted">
@@ -147,7 +127,7 @@ export default function Home() {
             className="scroll-mt-10 border-t border-line pt-10"
             aria-labelledby="newsletter-heading"
           >
-            <SectionLabel id="newsletter-heading" index="04">
+            <SectionLabel id="newsletter-heading" index="03">
               Newsletter
             </SectionLabel>
             <p className="mt-3 text-[13px] text-muted">

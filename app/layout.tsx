@@ -31,9 +31,6 @@ export const metadata: Metadata = {
     "agent protocol",
     "JigJoy",
     "Mozaik",
-    "Under the Hood",
-    "developer community",
-    "AI hackathons",
     "startup",
   ],
   alternates: {

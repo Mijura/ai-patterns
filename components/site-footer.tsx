@@ -1,6 +1,5 @@
 const links = [
   { href: "https://jigjoy.ai", label: "JigJoy" },
-  { href: "https://jigjoy.ai/under-the-hood", label: "Under the Hood" },
   { href: "https://github.com/Mijura", label: "GitHub" },
   { href: "https://www.linkedin.com/in/miodrag-vilotijevic", label: "LinkedIn" },
   { href: "https://x.com/Mijuraaa", label: "X" },
