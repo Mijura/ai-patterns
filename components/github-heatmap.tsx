@@ -72,20 +72,20 @@ export function GitHubHeatmap() {
 export function GitHubHeatmapSkeleton() {
   return (
     <div className="mt-8" aria-hidden="true">
-      <div className="heatmap-panel">
+      <div>
         <div className="h-3 w-24 animate-pulse rounded bg-line/40" />
         <div className="mt-3 flex gap-2">
-          <div className="flex flex-col gap-[4px] py-[1px]">
+          <div className="flex flex-col gap-[3px] py-px">
             {Array.from({ length: 7 }, (_, index) => (
               <span
                 key={index}
-                className="h-[13px] w-6 animate-pulse rounded bg-line/30"
+                className="h-[11px] w-6 animate-pulse rounded bg-line/30"
               />
             ))}
           </div>
-          <div className="flex gap-[4px]">
+          <div className="flex gap-[3px]">
             {Array.from({ length: 14 }, (_, weekIndex) => (
-              <div key={weekIndex} className="flex flex-col gap-[4px]">
+              <div key={weekIndex} className="flex flex-col gap-[3px]">
                 {Array.from({ length: 7 }, (_, dayIndex) => (
                   <span
                     key={dayIndex}

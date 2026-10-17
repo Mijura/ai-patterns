@@ -78,80 +78,51 @@ input:focus-visible {
   transform: translate(2px, -1px);
 }
 
-.heatmap-panel {
-  border: 1px solid #34343c;
-  border-radius: 12px;
-  background: #111113;
-  padding: 0.95rem 1rem 1rem;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.04);
-}
-
 .heatmap-cell {
   display: block;
-  width: 13px;
-  height: 13px;
-  border-radius: 3px;
-  border: 1px solid transparent;
+  box-sizing: border-box;
+  width: 11px;
+  height: 11px;
+  border: 0;
+  border-radius: 2px;
   padding: 0;
   flex-shrink: 0;
-  transition:
-    transform 180ms ease,
-    background-color 180ms ease,
-    border-color 180ms ease,
-    box-shadow 180ms ease;
+  appearance: none;
+  cursor: default;
+}
+
+button.heatmap-cell {
+  cursor: pointer;
 }
 
 .heatmap-cell-empty {
   background: transparent;
-  border-color: transparent;
   pointer-events: none;
 }
 
 .heatmap-cell-0 {
-  background: #161b22;
-  border-color: #21262d;
+  background: #151517;
 }
 
 .heatmap-cell-1 {
-  background: #0e4429;
-  border-color: #0e4429;
+  background: #212b23;
 }
 
 .heatmap-cell-2 {
-  background: #006d32;
-  border-color: #006d32;
+  background: #2d4535;
 }
 
 .heatmap-cell-3 {
-  background: #26a641;
-  border-color: #26a641;
+  background: #3f6149;
 }
 
 .heatmap-cell-4 {
-  background: #39d353;
-  border-color: #39d353;
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12);
+  background: #579067;
 }
 
-.heatmap-cell:not(.heatmap-cell-empty):hover,
 .heatmap-cell:not(.heatmap-cell-empty):focus-visible {
-  transform: scale(1.22);
-  border-color: #8a8a86;
-  box-shadow:
-    0 0 0 1px rgb(237 237 236 / 0.12),
-    0 6px 14px -8px rgb(0 0 0 / 0.9);
-  z-index: 1;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .heatmap-cell {
-    transition: none;
-  }
-
-  .heatmap-cell:not(.heatmap-cell-empty):hover,
-  .heatmap-cell:not(.heatmap-cell-empty):focus-visible {
-    transform: none;
-  }
+  outline: 1px solid var(--ink);
+  outline-offset: 1px;
 }
 
 @media (prefers-reduced-motion: reduce) {
