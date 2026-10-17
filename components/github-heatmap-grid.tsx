@@ -71,7 +71,7 @@ export function GitHubHeatmapGrid({
 
         <div className="mt-3 flex gap-2">
           <div
-            className="grid shrink-0 grid-rows-7 gap-[3px] py-px font-mono text-[9px] leading-none text-muted"
+            className="grid shrink-0 grid-rows-7 gap-[4px] py-px font-mono text-[9px] leading-none text-muted"
             aria-hidden="true"
           >
             {Array.from({ length: 7 }, (_, row) => {
@@ -89,12 +89,12 @@ export function GitHubHeatmapGrid({
 
           <div
             ref={scrollRef}
-            className="flex min-w-0 gap-[3px] overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="flex min-w-0 gap-[4px] overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
           >
             {weeks.map((week, weekIndex) => (
               <div
                 key={`week-${weekIndex}`}
-                className="flex shrink-0 flex-col gap-[3px]"
+                className="flex shrink-0 flex-col gap-[4px]"
               >
                 {week.map((day, dayIndex) =>
                   day ? (

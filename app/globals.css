@@ -83,7 +83,7 @@ input:focus-visible {
   box-sizing: border-box;
   width: 11px;
   height: 11px;
-  border: 0;
+  border: 1px solid transparent;
   border-radius: 2px;
   padding: 0;
   flex-shrink: 0;
@@ -97,27 +97,33 @@ button.heatmap-cell {
 
 .heatmap-cell-empty {
   background: transparent;
+  border-color: transparent;
   pointer-events: none;
 }
 
 .heatmap-cell-0 {
-  background: #151517;
+  background: #101012;
+  border-color: #1c1c1e;
 }
 
 .heatmap-cell-1 {
-  background: #212b23;
+  background: #1c2b21;
+  border-color: #28362c;
 }
 
 .heatmap-cell-2 {
-  background: #2d4535;
+  background: #2a4535;
+  border-color: #355240;
 }
 
 .heatmap-cell-3 {
-  background: #3f6149;
+  background: #3a5c46;
+  border-color: #476d54;
 }
 
 .heatmap-cell-4 {
-  background: #579067;
+  background: #4f8260;
+  border-color: #5c916e;
 }
 
 .heatmap-cell:not(.heatmap-cell-empty):focus-visible {

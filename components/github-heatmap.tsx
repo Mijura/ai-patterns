@@ -75,7 +75,7 @@ export function GitHubHeatmapSkeleton() {
       <div>
         <div className="h-3 w-24 animate-pulse rounded bg-line/40" />
         <div className="mt-3 flex gap-2">
-          <div className="flex flex-col gap-[3px] py-px">
+          <div className="flex flex-col gap-[4px] py-px">
             {Array.from({ length: 7 }, (_, index) => (
               <span
                 key={index}
@@ -83,9 +83,9 @@ export function GitHubHeatmapSkeleton() {
               />
             ))}
           </div>
-          <div className="flex gap-[3px]">
+          <div className="flex gap-[4px]">
             {Array.from({ length: 14 }, (_, weekIndex) => (
-              <div key={weekIndex} className="flex flex-col gap-[3px]">
+              <div key={weekIndex} className="flex flex-col gap-[4px]">
                 {Array.from({ length: 7 }, (_, dayIndex) => (
                   <span
                     key={dayIndex}
