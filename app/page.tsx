@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { CardLink } from "@/components/card-link";
 import { NewsletterForm } from "@/components/newsletter-form";
+import { ProfileAside } from "@/components/profile-aside";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { SocialIcons } from "@/components/social-icons";
 import { WritingList } from "@/components/writing-list";
 import { books } from "@/data/books";
 import { site } from "@/lib/site";
@@ -40,27 +39,7 @@ export default function Home() {
         id="top"
         className="mt-16 flex flex-col lg:mt-20 lg:grid lg:grid-cols-[minmax(220px,280px)_minmax(0,40rem)] lg:justify-between lg:gap-20"
       >
-        <aside className="lg:sticky lg:top-10 lg:self-start">
-          <Image
-            src="/miodrag.png"
-            alt="Miodrag Vilotijević"
-            width={112}
-            height={112}
-            priority
-            className="size-20 rounded-full object-cover ring-1 ring-line sm:size-24"
-          />
-          <h1
-            id="intro-heading"
-            className="mt-8 text-3xl leading-none tracking-tight sm:text-4xl"
-          >
-            Miodrag
-            <br />
-            Vilotijević
-          </h1>
-          <div className="mt-8 hidden lg:block">
-            <SocialIcons />
-          </div>
-        </aside>
+        <ProfileAside />
 
         <div className="mt-10 flex flex-col gap-16 lg:mt-0 lg:gap-20">
           <section aria-labelledby="intro-heading">
@@ -83,9 +62,6 @@ export default function Home() {
               </a>
               .
             </p>
-            <div className="mt-8 lg:hidden">
-              <SocialIcons />
-            </div>
           </section>
 
           <section
