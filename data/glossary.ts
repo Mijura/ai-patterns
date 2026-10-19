@@ -36,6 +36,15 @@ export const glossary: GlossaryEntry[] = [
     section: "inference",
   },
   {
+    slug: "context-window",
+    term: "Context Window",
+    seoTitle: "Agent Glossary - Context Window",
+    definition:
+      "The maximum number of tokens a model can process during generation, including input and output.",
+    href: "/agent-glossary/context-window",
+    section: "inference",
+  },
+  {
     slug: "tool-call",
     term: "Tool Call",
     seoTitle: "Agent Glossary - Tool Call",
