@@ -4,16 +4,16 @@ import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
-import { getGlossaryEntry } from "@/data/glossary";
+import { glossary } from "@/data/glossary";
 import { site } from "@/lib/site";
 
-const entry = getGlossaryEntry("context-items")!;
+const entry = glossary.find((item) => item.slug === "context-items")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: entry.seoTitle },
   description: DESCRIPTION,
   keywords: [
     "context items",

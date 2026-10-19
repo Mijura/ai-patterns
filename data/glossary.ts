@@ -6,6 +6,7 @@ export type GlossarySection = {
 export type GlossaryEntry = {
   slug: string;
   term: string;
+  seoTitle: string;
   definition: string;
   href: string;
   section: string;
@@ -19,6 +20,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "context",
     term: "Context",
+    seoTitle: "Agent Glossary - Context",
     definition:
       "The information available to a model when generating a response.",
     href: "/agent-glossary/context",
@@ -27,6 +29,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "context-items",
     term: "Context Items",
+    seoTitle: "Agent Glossary - Context Items",
     definition:
       "The individual pieces of information that make up a model's context.",
     href: "/agent-glossary/context-items",
@@ -35,13 +38,10 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "tool-call",
     term: "Tool Call",
+    seoTitle: "Agent Glossary - Tool Call",
     definition:
       "A directive issued by a model to execute a function with specific arguments.",
     href: "/agent-glossary/tool-call",
     section: "inference",
   },
 ];
-
-export function getGlossaryEntry(slug: string) {
-  return glossary.find((entry) => entry.slug === slug);
-}
