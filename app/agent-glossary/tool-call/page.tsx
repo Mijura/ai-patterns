@@ -12,6 +12,9 @@ const entry = getGlossaryEntry("tool-call")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const imageUrl = "/agent-glossary/tool-call/tool-call.jpg";
+const imageAlt =
+  "Diagram of a tool call: the client sends an inference request to the LLM, and the LLM returns a tool call directive to the client.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -42,12 +45,26 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "article",
+    images: [
+      {
+        url: imageUrl,
+        width: 1024,
+        height: 613,
+        alt: imageAlt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [
+      {
+        url: imageUrl,
+        alt: imageAlt,
+      },
+    ],
   },
 };
 
@@ -61,6 +78,7 @@ export default function ToolCallPage() {
           name: TITLE,
           description: DESCRIPTION,
           url: `${site.url}${canonical}`,
+          image: `${site.url}${imageUrl}`,
           inDefinedTermSet: `${site.url}/agent-glossary`,
         }}
       />
@@ -85,8 +103,8 @@ export default function ToolCallPage() {
 
           <figure className="my-10">
             <Image
-              src="/agent-glossary/tool-call/tool-call.jpg"
-              alt="Diagram of a tool call: the client sends an inference request to the LLM, and the LLM returns a tool call directive to the client."
+              src={imageUrl}
+              alt={imageAlt}
               width={1024}
               height={613}
               className="h-auto w-full rounded-lg"
