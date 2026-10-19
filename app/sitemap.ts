@@ -17,6 +17,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.8,
     })),
+    {
+      url: `${site.url}/agent-glossary`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
     ...glossary.map((entry) => ({
       url: `${site.url}${entry.href}`,
       lastModified: new Date(),

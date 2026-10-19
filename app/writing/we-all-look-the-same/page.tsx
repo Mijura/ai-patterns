@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
 
@@ -58,7 +57,7 @@ export const metadata: Metadata = {
 
 export default function WeAllLookTheSame() {
   return (
-    <div className="mx-auto flex min-h-dvh max-w-3xl flex-col px-6 py-8 sm:px-8 lg:py-10">
+    <>
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -84,9 +83,7 @@ export default function WeAllLookTheSame() {
           },
         }}
       />
-      <SiteHeader />
-
-      <article className="mt-16 sm:mt-20">
+      <article>
         <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
@@ -206,6 +203,6 @@ export default function WeAllLookTheSame() {
 
       <NewsletterSignup />
       <SiteFooter />
-    </div>
+    </>
   );
 }

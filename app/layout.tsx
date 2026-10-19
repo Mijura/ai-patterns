@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { JsonLd } from "@/components/json-ld";
+import { SiteColumns } from "@/components/site-columns";
+import { SiteHeader } from "@/components/site-header";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -87,7 +89,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             ],
           }}
         />
-        {children}
+        <div className="mx-auto flex min-h-dvh max-w-6xl flex-col px-6 py-8 sm:px-8 lg:px-10 lg:py-10">
+          <SiteHeader />
+          <SiteColumns>{children}</SiteColumns>
+        </div>
       </body>
     </html>
   );

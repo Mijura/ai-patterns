@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
+import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { getGlossaryEntry } from "@/data/glossary";
 import { site } from "@/lib/site";
 
-const entry = getGlossaryEntry("context")!;
+const entry = getGlossaryEntry("context-items")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
@@ -17,17 +16,16 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
-    "LLM context",
-    "AI agent context",
     "context items",
-    "context window",
     "system message",
     "developer message",
+    "user message",
     "tool call",
     "function call",
-    "reasoning models",
-    "working memory",
-    "agent memory",
+    "tool call output",
+    "reasoning",
+    "model message",
+    "LLM context",
     "AI agents",
   ],
   authors: [{ name: site.name, url: site.url }],
@@ -86,9 +84,9 @@ const items = [
   },
 ];
 
-export default function ContextPage() {
+export default function ContextItemsPage() {
   return (
-    <div className="mx-auto flex min-h-dvh max-w-3xl flex-col px-6 py-8 sm:px-8 lg:py-10">
+    <>
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -96,26 +94,28 @@ export default function ContextPage() {
           name: TITLE,
           description: DESCRIPTION,
           url: `${site.url}${canonical}`,
-          inDefinedTermSet: `${site.url}/#glossary`,
+          inDefinedTermSet: `${site.url}/agent-glossary`,
         }}
       />
-      <SiteHeader />
-
-      <article className="mt-16 sm:mt-20">
+      <article>
+        <Breadcrumb
+          items={[
+            { label: "Homepage", href: "/" },
+            { label: "Agent Glossary", href: "/agent-glossary" },
+            { label: TITLE, href: canonical },
+          ]}
+        />
         <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
 
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
-            Context is the information available to a model during a generation,
-            including instructions, messages, tool interactions, and reasoning
-            state.
+            Context items are the individual pieces of information that make up
+            a model&apos;s context.
           </p>
 
-          <p className="mb-6">Context is composed of context items:</p>
-
-          <div className="mb-6 overflow-hidden rounded-sm border border-white/25">
+          <div className="overflow-hidden rounded-sm border border-white/25">
             <table className="w-full border-collapse text-left text-[15px]">
               <thead>
                 <tr className="bg-white/5 font-mono text-[11px] tracking-[0.18em] text-muted uppercase">
@@ -157,41 +157,27 @@ export default function ContextPage() {
             </table>
           </div>
 
-          <p className="mb-6">
-            <strong className="font-medium text-ink">Reasoning models</strong>{" "}
-            spend additional computation generating intermediate reasoning
-            before answering or calling tools, making them useful for complex
-            planning, coding, mathematics, and decisions involving multiple
-            constraints; this can increase latency and token usage.
-            Reasoning-capable APIs can return Reasoning items, while{" "}
-            <strong className="font-medium text-ink">
-              non-reasoning models
-            </strong>{" "}
-            do not produce these dedicated items; their exact representation
-            depends on the provider.
+          <p className="mt-6">
+            Each provider has its own representation of these context items, and
+            some unify the system message and the developer message into a
+            single item.
           </p>
 
-          <figure className="my-10">
-            <Image
-              src="/glossary/context/llm-context.jpg"
-              alt="Diagram of LLM context: system message, developer message, user message, function call, function call output, reasoning, and model message, grouped into developer-provided and model-generated items."
-              width={1024}
-              height={642}
-              className="h-auto w-full rounded-lg"
-            />
-          </figure>
-
-          <p>
-            Context represents{" "}
-            <strong className="font-medium text-ink">working memory</strong>,
-            while agent memory provides long-term storage, including episodic
-            memory of past experiences.
+          <p className="mt-6">
+            Read more about a{" "}
+            <Link
+              href="/agent-glossary/context"
+              className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            >
+              model&apos;s context
+            </Link>
+            .
           </p>
         </div>
 
         <p className="mt-16">
           <Link
-            href="/#glossary"
+            href="/agent-glossary"
             className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
           >
             Back to the glossary
@@ -201,6 +187,6 @@ export default function ContextPage() {
 
       <NewsletterSignup />
       <SiteFooter />
-    </div>
+    </>
   );
 }

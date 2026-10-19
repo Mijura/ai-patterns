@@ -2,9 +2,9 @@ import Image from "next/image";
 import { GitHubHeatmap } from "@/components/github-heatmap";
 import { SocialIcons } from "@/components/social-icons";
 
-export function ProfileAside() {
+export function ProfileAside({ className }: { className?: string }) {
   return (
-    <aside className="lg:sticky lg:top-10 lg:self-start">
+    <aside className={`lg:sticky lg:top-10 lg:self-start ${className ?? ""}`}>
       <Image
         src="/miodrag.png"
         alt="Miodrag Vilotijević"

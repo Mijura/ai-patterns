@@ -1,0 +1,148 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { Breadcrumb } from "@/components/breadcrumb";
+import { JsonLd } from "@/components/json-ld";
+import { NewsletterSignup } from "@/components/newsletter-signup";
+import { SiteFooter } from "@/components/site-footer";
+import { getGlossaryEntry } from "@/data/glossary";
+import { site } from "@/lib/site";
+
+const entry = getGlossaryEntry("context")!;
+const TITLE = entry.term;
+const DESCRIPTION = entry.definition;
+const canonical = entry.href;
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "LLM context",
+    "AI agent context",
+    "context window",
+    "reasoning models",
+    "working memory",
+    "agent memory",
+    "AI agents",
+  ],
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: {
+    canonical,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: canonical,
+    siteName: site.name,
+    locale: "en_US",
+    type: "article",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    creator: site.twitter,
+  },
+};
+
+export default function ContextPage() {
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "DefinedTerm",
+          name: TITLE,
+          description: DESCRIPTION,
+          url: `${site.url}${canonical}`,
+          inDefinedTermSet: `${site.url}/agent-glossary`,
+        }}
+      />
+      <article>
+        <Breadcrumb
+          items={[
+            { label: "Homepage", href: "/" },
+            { label: "Agent Glossary", href: "/agent-glossary" },
+            { label: TITLE, href: canonical },
+          ]}
+        />
+        <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
+          {TITLE}
+        </h1>
+
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+          <p className="mb-6">
+            Context is the information available to a model during a generation,
+            including instructions, messages, tool interactions, and reasoning
+            state.
+          </p>
+
+          <p className="mb-6">
+            Context is composed of context items: system message, developer
+            message, user message, tool call, tool call output, reasoning, and
+            model message.
+          </p>
+
+          <figure className="my-10">
+            <Image
+              src="/glossary/context/llm-context.jpg"
+              alt="Diagram of LLM context: system message, developer message, user message, function call, function call output, reasoning, and model message, grouped into developer-provided and model-generated items."
+              width={1024}
+              height={642}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mb-6">
+            <strong className="font-medium text-ink">Reasoning models</strong>{" "}
+            spend additional computation generating intermediate reasoning
+            before answering or calling tools, making them useful for complex
+            planning, coding, mathematics, and decisions involving multiple
+            constraints; this can increase latency and token usage.
+            Reasoning-capable APIs can return Reasoning items, while{" "}
+            <strong className="font-medium text-ink">
+              non-reasoning models
+            </strong>{" "}
+            do not produce these dedicated items; their exact representation
+            depends on the provider.
+          </p>
+
+          <p className="mb-6">
+            Context represents{" "}
+            <strong className="font-medium text-ink">working memory</strong>,
+            while agent memory provides long-term storage, including episodic
+            memory of past experiences.
+          </p>
+
+          <p>
+            The role of each item is described in{" "}
+            <Link
+              href="/agent-glossary/context-items"
+              className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            >
+              context items
+            </Link>
+            .
+          </p>
+        </div>
+
+        <p className="mt-16">
+          <Link
+            href="/agent-glossary"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+          >
+            Back to the glossary
+          </Link>
+        </p>
+      </article>
+
+      <NewsletterSignup />
+      <SiteFooter />
+    </>
+  );
+}

@@ -1,9 +1,19 @@
+export type GlossarySection = {
+  slug: string;
+  title: string;
+};
+
 export type GlossaryEntry = {
   slug: string;
   term: string;
   definition: string;
   href: string;
+  section: string;
 };
+
+export const glossarySections: GlossarySection[] = [
+  { slug: "inference", title: "Inference" },
+];
 
 export const glossary: GlossaryEntry[] = [
   {
@@ -11,7 +21,16 @@ export const glossary: GlossaryEntry[] = [
     term: "Context",
     definition:
       "The information available to a model when generating a response.",
-    href: "/glossary/context",
+    href: "/agent-glossary/context",
+    section: "inference",
+  },
+  {
+    slug: "context-items",
+    term: "Context Items",
+    definition:
+      "The individual pieces of information that make up a model's context.",
+    href: "/agent-glossary/context-items",
+    section: "inference",
   },
 ];
 
