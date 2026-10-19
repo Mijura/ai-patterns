@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -172,6 +173,15 @@ export default function ContextPage() {
             long-term storage, including episodic memory of past experiences.
           </p>
         </div>
+
+        <p className="mt-16">
+          <Link
+            href="/#glossary"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+          >
+            Back to the glossary
+          </Link>
+        </p>
       </article>
 
       <SiteFooter />
