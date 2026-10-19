@@ -13,7 +13,7 @@ export function GlossaryList() {
           <dt className="inline">
             <Link
               href={entry.href}
-              className="text-muted underline decoration-muted/40 underline-offset-4 hover:text-ink hover:decoration-ink"
+              className="text-white underline decoration-white/25 underline-offset-4 hover:decoration-white"
             >
               {entry.term}
             </Link>

@@ -51,7 +51,7 @@ export default function Home() {
             <SectionLabel id="glossary-heading" index="01">
               Agent Glossary
             </SectionLabel>
-            <p className="mt-3 max-w-xl text-[13px] text-muted">
+            <p className="mt-3 max-w-xl text-[13px] text-muted italic">
               A growing collection of concise explanations for the concepts
               behind AI agents.
             </p>
@@ -66,7 +66,7 @@ export default function Home() {
             <SectionLabel id="newsletter-heading" index="02">
               Newsletter
             </SectionLabel>
-            <p className="mt-3 text-[13px] text-muted">
+            <p className="mt-3 text-[13px] text-muted italic">
               Get new glossary entries and AI system patterns in your inbox.
             </p>
             <NewsletterForm />
@@ -80,7 +80,7 @@ export default function Home() {
             <SectionLabel id="writing-heading" index="03">
               Writing
             </SectionLabel>
-            <p className="mt-3 text-[13px] text-muted">
+            <p className="mt-3 text-[13px] text-muted italic">
               Notes on my startup journey.
             </p>
             <WritingList />
@@ -94,7 +94,7 @@ export default function Home() {
             <SectionLabel id="books-heading" index="04">
               Books
             </SectionLabel>
-            <p className="mt-3 text-[13px] text-muted">
+            <p className="mt-3 text-[13px] text-muted italic">
               The books that most influence who I am as a startup founder.
             </p>
             <ul className="mt-6 flex flex-col gap-3">
