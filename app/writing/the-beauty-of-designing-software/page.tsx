@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd } from "@/components/json-ld";
+import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { posts } from "@/data/posts";
@@ -58,7 +59,7 @@ export const metadata: Metadata = {
 
 export default function TheBeautyOfDesigningSoftware() {
   return (
-    <div className="mx-auto flex min-h-dvh max-w-2xl flex-col px-6 py-8 sm:px-8 lg:py-10">
+    <div className="mx-auto flex min-h-dvh max-w-3xl flex-col px-6 py-8 sm:px-8 lg:py-10">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -176,6 +177,7 @@ export default function TheBeautyOfDesigningSoftware() {
         </div>
       </article>
 
+      <NewsletterSignup />
       <SiteFooter />
     </div>
   );

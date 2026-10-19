@@ -58,7 +58,7 @@ export function NewsletterForm() {
           value={email}
           onChange={(event) => setEmail(event.target.value)}
           placeholder="you@email.com"
-          className="h-12 w-full rounded-lg border border-white/25 bg-transparent px-3 text-[15px] text-ink placeholder:text-muted/60"
+          className="h-10 w-full rounded-lg border border-white/25 bg-transparent px-3 text-[15px] text-ink placeholder:text-muted/60"
         />
         <input
           name="company"
@@ -71,7 +71,7 @@ export function NewsletterForm() {
         <button
           type="submit"
           disabled={status === "loading"}
-          className="h-12 shrink-0 text-[13px] text-ink disabled:opacity-60"
+          className="h-10 shrink-0 text-[13px] text-ink disabled:opacity-60"
         >
           {status === "loading" ? "Sending…" : "Subscribe"}
         </button>

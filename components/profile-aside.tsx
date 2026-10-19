@@ -27,6 +27,8 @@ export function ProfileAside() {
         the co-founder of{" "}
         <a
           href="https://jigjoy.ai"
+          target="_blank"
+          rel="noopener noreferrer"
           className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
         >
           JigJoy
@@ -34,6 +36,8 @@ export function ProfileAside() {
         , where this work lives as{" "}
         <a
           href="https://mozaik.jigjoy.ai"
+          target="_blank"
+          rel="noopener noreferrer"
           className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
         >
           Mozaik
