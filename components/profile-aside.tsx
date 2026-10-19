@@ -21,6 +21,25 @@ export function ProfileAside() {
         <br />
         Vilotijević
       </h1>
+      <p className="mt-5 text-[15px] leading-relaxed text-muted">
+        I&apos;m building a protocol and network for AI agents — so agents on
+        remote machines can connect and act intelligently together. I&apos;m
+        the co-founder of{" "}
+        <a
+          href="https://jigjoy.ai"
+          className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+        >
+          JigJoy
+        </a>
+        , where this work lives as{" "}
+        <a
+          href="https://mozaik.jigjoy.ai"
+          className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+        >
+          Mozaik
+        </a>
+        .
+      </p>
       <div className="mt-8">
         <SocialIcons />
       </div>

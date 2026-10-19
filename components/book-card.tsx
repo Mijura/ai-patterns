@@ -21,7 +21,7 @@ export function BookCard({ book }: { book: Book }) {
         </div>
         <div className="min-w-0 flex-1">
           <div className="flex items-start justify-between gap-4">
-            <h3 className="text-[17px] leading-snug tracking-tight">
+            <h3 className="text-[17px] leading-snug tracking-tight text-muted">
               {book.title}
             </h3>
             <span className="card-arrow mt-1 shrink-0 font-mono text-[11px] text-muted">

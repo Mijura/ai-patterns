@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BookCard } from "@/components/book-card";
+import { GlossaryList } from "@/components/glossary-list";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { ProfileAside } from "@/components/profile-aside";
 import { SectionLabel } from "@/components/section-label";
@@ -42,26 +43,47 @@ export default function Home() {
         <ProfileAside />
 
         <div className="mt-10 flex flex-col gap-16 lg:mt-0 lg:gap-20">
-          <section aria-labelledby="intro-heading">
-            <p className="max-w-xl text-[16px] leading-relaxed text-muted">
-              I&apos;m building a protocol and network for AI agents — so
-              agents on remote machines can connect and act intelligently
-              together. I&apos;m the co-founder of{" "}
-              <a
-                href="https://jigjoy.ai"
-                className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
-              >
-                JigJoy
-              </a>
-              , where this work lives as{" "}
-              <a
-                href="https://mozaik.jigjoy.ai"
-                className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
-              >
-                Mozaik
-              </a>
-              .
+          <section
+            id="glossary"
+            className="scroll-mt-10"
+            aria-labelledby="glossary-heading"
+          >
+            <SectionLabel id="glossary-heading" index="01">
+              Agent Glossary
+            </SectionLabel>
+            <p className="mt-3 max-w-xl text-[13px] text-muted">
+              A growing collection of concise explanations for the concepts
+              behind AI agents.
             </p>
+            <GlossaryList />
+          </section>
+
+          <section
+            id="newsletter"
+            className="scroll-mt-10 border-t border-line pt-10"
+            aria-labelledby="newsletter-heading"
+          >
+            <SectionLabel id="newsletter-heading" index="02">
+              Newsletter
+            </SectionLabel>
+            <p className="mt-3 text-[13px] text-muted">
+              Get new glossary entries and AI system patterns in your inbox.
+            </p>
+            <NewsletterForm />
+          </section>
+
+          <section
+            id="writing"
+            className="scroll-mt-10 border-t border-line pt-10"
+            aria-labelledby="writing-heading"
+          >
+            <SectionLabel id="writing-heading" index="03">
+              Writing
+            </SectionLabel>
+            <p className="mt-3 text-[13px] text-muted">
+              Notes on my startup journey.
+            </p>
+            <WritingList />
           </section>
 
           <section
@@ -69,7 +91,7 @@ export default function Home() {
             className="scroll-mt-10 border-t border-line pt-10"
             aria-labelledby="books-heading"
           >
-            <SectionLabel id="books-heading" index="01">
+            <SectionLabel id="books-heading" index="04">
               Books
             </SectionLabel>
             <p className="mt-3 text-[13px] text-muted">
@@ -82,34 +104,6 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-          </section>
-
-          <section
-            id="writing"
-            className="scroll-mt-10 border-t border-line pt-10"
-            aria-labelledby="writing-heading"
-          >
-            <SectionLabel id="writing-heading" index="02">
-              Writing
-            </SectionLabel>
-            <p className="mt-3 text-[13px] text-muted">
-              Notes on my startup journey.
-            </p>
-            <WritingList />
-          </section>
-
-          <section
-            id="newsletter"
-            className="scroll-mt-10 border-t border-line pt-10"
-            aria-labelledby="newsletter-heading"
-          >
-            <SectionLabel id="newsletter-heading" index="03">
-              Newsletter
-            </SectionLabel>
-            <p className="mt-3 text-[13px] text-muted">
-              Occasional notes on my startup journey.
-            </p>
-            <NewsletterForm />
           </section>
 
           <SiteFooter />

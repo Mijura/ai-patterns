@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { glossary } from "@/data/glossary";
 import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
 
@@ -15,6 +16,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: post.publishedAt,
       changeFrequency: "yearly" as const,
       priority: 0.8,
+    })),
+    ...glossary.map((entry) => ({
+      url: `${site.url}${entry.href}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
     })),
   ];
 }

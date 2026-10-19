@@ -1,8 +1,9 @@
 import Link from "next/link";
 
 const links = [
-  { href: "/#books", label: "Books" },
+  { href: "/#glossary", label: "Agent Glossary" },
   { href: "/#writing", label: "Writing" },
+  { href: "/#books", label: "Books" },
 ];
 
 export function SiteHeader() {

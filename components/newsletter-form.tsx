@@ -45,7 +45,7 @@ export function NewsletterForm() {
 
   return (
     <form onSubmit={onSubmit} className="mt-8">
-      <div className="flex items-end gap-4 border-b border-line">
+      <div className="flex items-center gap-4">
         <label className="sr-only" htmlFor="newsletter-email">
           Email
         </label>
@@ -58,7 +58,7 @@ export function NewsletterForm() {
           value={email}
           onChange={(event) => setEmail(event.target.value)}
           placeholder="you@email.com"
-          className="h-12 w-full bg-transparent text-[15px] text-ink outline-none placeholder:text-muted/60"
+          className="h-12 w-full rounded-lg border border-white/25 bg-transparent px-3 text-[15px] text-ink placeholder:text-muted/60"
         />
         <input
           name="company"
