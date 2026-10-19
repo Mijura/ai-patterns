@@ -14,6 +14,16 @@ const nextConfig: NextConfig = {
         destination: "/agent-glossary/:path*",
         permanent: true,
       },
+      {
+        source: "/writing",
+        destination: "/#blog",
+        permanent: true,
+      },
+      {
+        source: "/writing/:path*",
+        destination: "/blog/:path*",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,

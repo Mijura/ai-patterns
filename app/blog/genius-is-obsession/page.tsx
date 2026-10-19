@@ -108,7 +108,7 @@ export default function GeniusIsObsession() {
 
         <figure className="my-10">
           <Image
-            src="/writing/genius-is-obsession/chris-eubank.png"
+            src="/blog/genius-is-obsession/chris-eubank.png"
             alt="Chris Eubank Sr mid-speech, hand raised, declaring with intensity"
             width={1024}
             height={576}
@@ -133,7 +133,7 @@ export default function GeniusIsObsession() {
 
         <figure className="my-10">
           <Image
-            src="/writing/genius-is-obsession/chris-eubank-win.png"
+            src="/blog/genius-is-obsession/chris-eubank-win.png"
             alt="Chris Eubank in the ring on the night he fought Nigel Benn"
             width={639}
             height={639}

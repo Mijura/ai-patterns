@@ -68,12 +68,12 @@ export default function Home() {
       </section>
 
       <section
-        id="writing"
+        id="blog"
         className="scroll-mt-10 border-t border-line pt-10"
-        aria-labelledby="writing-heading"
+        aria-labelledby="blog-heading"
       >
-        <SectionLabel id="writing-heading" index="03">
-          Writing
+        <SectionLabel id="blog-heading" index="03">
+          Blog
         </SectionLabel>
         <p className="mt-3 text-[13px] text-muted italic">
           Notes on my startup journey.

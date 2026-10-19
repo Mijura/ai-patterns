@@ -155,7 +155,7 @@ export default function TheMomentOfJoy() {
 
         <figure className="my-10">
           <Image
-            src="/writing/the-moment-of-joy/filesystem.png"
+            src="/blog/the-moment-of-joy/filesystem.png"
             alt="Tree view interface showing nested folders"
             width={500}
             height={500}

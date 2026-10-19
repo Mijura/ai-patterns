@@ -1,0 +1,144 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { Breadcrumb } from "@/components/breadcrumb";
+import { JsonLd } from "@/components/json-ld";
+import { NewsletterSignup } from "@/components/newsletter-signup";
+import { SiteFooter } from "@/components/site-footer";
+import { getGlossaryEntry } from "@/data/glossary";
+import { site } from "@/lib/site";
+
+const entry = getGlossaryEntry("tool-call")!;
+const TITLE = entry.term;
+const DESCRIPTION = entry.definition;
+const canonical = entry.href;
+
+export const metadata: Metadata = {
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "tool call",
+    "function call",
+    "tool definitions",
+    "call ID",
+    "tool call output",
+    "agent autonomy",
+    "AI agents",
+    "LLM",
+  ],
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: {
+    canonical,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: canonical,
+    siteName: site.name,
+    locale: "en_US",
+    type: "article",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    creator: site.twitter,
+  },
+};
+
+export default function ToolCallPage() {
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "DefinedTerm",
+          name: TITLE,
+          description: DESCRIPTION,
+          url: `${site.url}${canonical}`,
+          inDefinedTermSet: `${site.url}/agent-glossary`,
+        }}
+      />
+      <article>
+        <Breadcrumb
+          items={[
+            { label: "Homepage", href: "/" },
+            { label: "Agent Glossary", href: "/agent-glossary" },
+            { label: TITLE, href: canonical },
+          ]}
+        />
+        <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
+          {TITLE}
+        </h1>
+
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+          <p className="mb-6">
+            A tool call or function call is a directive issued by a large
+            language model to execute a function with specific arguments, to
+            obtain information or perform an action.
+          </p>
+
+          <figure className="my-10">
+            <Image
+              src="/agent-glossary/tool-call/tool-call.jpg"
+              alt="Diagram of a tool call: the client sends an inference request to the LLM, and the LLM returns a tool call directive to the client."
+              width={1024}
+              height={613}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mb-6">
+            The developer tells the model which functions it can request by
+            providing tool definitions. Each definition describes the
+            function&apos;s name, purpose, and parameters, including what each
+            parameter means.
+          </p>
+
+          <p className="mb-6">
+            The model returns the function name, concrete arguments, and a call
+            ID identifying the call.
+          </p>
+
+          <p className="mb-6">
+            The client executes the tool locally or remotely. In the next
+            inference request, the developer provides the tool call output item
+            alongside the matching call ID, so the model can connect the result
+            to the original call and continue reasoning, request more tools, or
+            provide a final answer.
+          </p>
+
+          <p className="mb-6">
+            The model may request multiple function calls in one response or
+            across successive requests to complete a task.
+          </p>
+
+          <p>
+            Tool calls are a key step toward{" "}
+            <strong className="font-medium text-ink">agent autonomy</strong>,
+            allowing agents to request actions such as using a computer,
+            browsing the internet, or executing other available functions as
+            needed to complete a task.
+          </p>
+        </div>
+
+        <p className="mt-16">
+          <Link
+            href="/agent-glossary"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+          >
+            Back to the glossary
+          </Link>
+        </p>
+      </article>
+
+      <NewsletterSignup />
+      <SiteFooter />
+    </>
+  );
+}

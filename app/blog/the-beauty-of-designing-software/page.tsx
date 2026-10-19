@@ -149,7 +149,7 @@ export default function TheBeautyOfDesigningSoftware() {
 
         <figure className="my-10">
           <Image
-            src="/writing/the-beauty-of-designing-software/composition-viii.png"
+            src="/blog/the-beauty-of-designing-software/composition-viii.png"
             alt="Composition VIII by Wassily Kandinsky — geometric abstractions, colors, and shapes composed into one coherent work"
             width={1024}
             height={709}
