@@ -45,6 +45,15 @@ export const glossary: GlossaryEntry[] = [
     section: "inference",
   },
   {
+    slug: "model",
+    term: "Model",
+    seoTitle: "Agent Glossary - Model",
+    definition:
+      "A trained AI system that generates content from the context it receives.",
+    href: "/agent-glossary/model",
+    section: "inference",
+  },
+  {
     slug: "assistant-message",
     term: "Assistant Message",
     seoTitle: "Agent Glossary - Assistant Message",
