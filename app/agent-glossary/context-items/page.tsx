@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     "tool call output",
     "reasoning",
     "model message",
+    "streaming",
     "LLM context",
     "AI agents",
   ],
@@ -161,6 +162,18 @@ export default function ContextItemsPage() {
             Each provider has its own representation of these context items, and
             some unify the system message and the developer message into a
             single item.
+          </p>
+
+          <p className="mt-6">
+            Some model providers support{" "}
+            <strong className="font-medium text-ink">streaming</strong>,
+            delivering context items incrementally as they are generated
+            instead of waiting for the complete response.
+          </p>
+
+          <p className="mt-6">
+            This allows applications to display text as it arrives or react to
+            events before the full response is available.
           </p>
 
           <p className="mt-6">
