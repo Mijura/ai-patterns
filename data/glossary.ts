@@ -45,6 +45,15 @@ export const glossary: GlossaryEntry[] = [
     section: "inference",
   },
   {
+    slug: "model-answer",
+    term: "Model Answer",
+    seoTitle: "Agent Glossary - Model Answer",
+    definition:
+      "A context item containing the model's final response to the user.",
+    href: "/agent-glossary/model-answer",
+    section: "inference",
+  },
+  {
     slug: "reasoning",
     term: "Reasoning",
     seoTitle: "Agent Glossary - Reasoning",
