@@ -83,15 +83,14 @@ export default function ContextPage() {
           </p>
 
           <p className="mb-6">
-            Context is composed of context items: system message, developer
-            message, user message, tool call, tool call output, reasoning, and
-            model message.
+            Context is composed of context items: system prompt, user prompt,
+            tool call, tool call output, reasoning, and assistant message.
           </p>
 
           <figure className="my-10">
             <Image
               src="/agent-glossary/context/llm-context.jpg"
-              alt="Diagram of LLM context: system message, developer message, user message, function call, function call output, reasoning, and model message, grouped into developer-provided and model-generated items."
+              alt="Diagram of LLM context: system prompt, user prompt, function call, function call output, reasoning, and assistant message, grouped into developer-provided and model-generated items."
               width={1024}
               height={642}
               className="h-auto w-full rounded-lg"

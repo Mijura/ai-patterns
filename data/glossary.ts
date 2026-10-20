@@ -45,12 +45,12 @@ export const glossary: GlossaryEntry[] = [
     section: "inference",
   },
   {
-    slug: "model-answer",
-    term: "Model Answer",
-    seoTitle: "Agent Glossary - Model Answer",
+    slug: "assistant-message",
+    term: "Assistant Message",
+    seoTitle: "Agent Glossary - Assistant Message",
     definition:
       "A context item containing the model's final response to the user.",
-    href: "/agent-glossary/model-answer",
+    href: "/agent-glossary/assistant-message",
     section: "inference",
   },
   {
@@ -63,6 +63,15 @@ export const glossary: GlossaryEntry[] = [
     section: "inference",
   },
   {
+    slug: "system-prompt",
+    term: "System Prompt",
+    seoTitle: "Agent Glossary - System Prompt",
+    definition:
+      "Additional context that describes how the agent should behave.",
+    href: "/agent-glossary/system-prompt",
+    section: "inference",
+  },
+  {
     slug: "tool-call",
     term: "Tool Call",
     seoTitle: "Agent Glossary - Tool Call",
@@ -72,12 +81,12 @@ export const glossary: GlossaryEntry[] = [
     section: "inference",
   },
   {
-    slug: "user-message",
-    term: "User Message",
-    seoTitle: "Agent Glossary - User Message",
+    slug: "user-prompt",
+    term: "User Prompt",
+    seoTitle: "Agent Glossary - User Prompt",
     definition:
       "Input provided to a model by a user or an application.",
-    href: "/agent-glossary/user-message",
+    href: "/agent-glossary/user-prompt",
     section: "inference",
   },
 ];

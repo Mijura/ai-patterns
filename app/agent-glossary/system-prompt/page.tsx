@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { glossary } from "@/data/glossary";
 import { site } from "@/lib/site";
 
-const entry = glossary.find((item) => item.slug === "model-answer")!;
+const entry = glossary.find((item) => item.slug === "system-prompt")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
@@ -16,10 +16,10 @@ export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
   description: DESCRIPTION,
   keywords: [
-    "model answer",
-    "context item",
-    "tool call",
-    "conversation context",
+    "system prompt",
+    "system message",
+    "developer message",
+    "agent behavior",
     "LLM",
     "AI agents",
   ],
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ModelAnswerPage() {
+export default function SystemPromptPage() {
   return (
     <>
       <JsonLd
@@ -75,21 +75,16 @@ export default function ModelAnswerPage() {
 
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
-            A model answer is a context item containing the model&apos;s final
-            response to the user. It may provide a result, explain something,
-            or ask for clarification.
-          </p>
-
-          <p className="mb-6">
-            The model can produce an answer directly or after requesting tool
-            calls and processing their results. Depending on the model, the
-            answer may contain text, images, audio, or other supported content.
+            A system prompt is additional context that describes how the agent
+            should behave.
           </p>
 
           <p>
-            The answer becomes part of the conversation context and can be
-            included in future requests so the model knows what it previously
-            communicated.
+            Some providers split this into a{" "}
+            <strong className="font-medium text-ink">developer message</strong>{" "}
+            and a{" "}
+            <strong className="font-medium text-ink">system message</strong>.
+            Others include only a system message.
           </p>
         </div>
 

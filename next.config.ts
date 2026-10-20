@@ -24,6 +24,16 @@ const nextConfig: NextConfig = {
         destination: "/blog/:path*",
         permanent: true,
       },
+      {
+        source: "/agent-glossary/user-message",
+        destination: "/agent-glossary/user-prompt",
+        permanent: true,
+      },
+      {
+        source: "/agent-glossary/model-answer",
+        destination: "/agent-glossary/assistant-message",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,

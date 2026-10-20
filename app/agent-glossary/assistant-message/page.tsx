@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { glossary } from "@/data/glossary";
 import { site } from "@/lib/site";
 
-const entry = glossary.find((item) => item.slug === "user-message")!;
+const entry = glossary.find((item) => item.slug === "assistant-message")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
@@ -16,11 +16,12 @@ export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
   description: DESCRIPTION,
   keywords: [
-    "user message",
-    "prompt",
+    "assistant message",
+    "model answer",
+    "context item",
+    "tool call",
+    "conversation context",
     "LLM",
-    "conversation history",
-    "system instructions",
     "AI agents",
   ],
   authors: [{ name: site.name, url: site.url }],
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function UserMessagePage() {
+export default function AssistantMessagePage() {
   return (
     <>
       <JsonLd
@@ -75,19 +76,23 @@ export default function UserMessagePage() {
 
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
-            A user message is input provided to a model by a user or an
-            application. It can contain instructions, questions, text, images,
-            or other supported content.
+            An assistant message or{" "}
+            <strong className="font-medium text-ink">model answer</strong> is a
+            context item containing the model&apos;s final response to the
+            user. It may provide a result, explain something, or ask for
+            clarification.
           </p>
 
           <p className="mb-6">
-            For example: “Summarize this document in three sentences.”
+            The model can produce an answer directly or after requesting tool
+            calls and processing their results. Depending on the model, the
+            answer may contain text, images, audio, or other supported content.
           </p>
 
           <p>
-            The term prompt often refers to this message, but it can also mean
-            the broader input sent to the model, including system instructions
-            and conversation history.
+            The answer becomes part of the conversation context and can be
+            included in future requests so the model knows what it previously
+            communicated.
           </p>
         </div>
 
