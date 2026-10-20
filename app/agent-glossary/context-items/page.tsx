@@ -167,8 +167,8 @@ export default function ContextItemsPage() {
           <p className="mt-6">
             Some model providers support{" "}
             <strong className="font-medium text-ink">streaming</strong>,
-            delivering context items incrementally as they are generated
-            instead of waiting for the complete response.
+            delivering context items incrementally as they are generated instead
+            of waiting for the complete response.
           </p>
 
           <p className="mt-6">
