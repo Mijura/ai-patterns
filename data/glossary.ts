@@ -104,7 +104,7 @@ export const glossary: GlossaryEntry[] = [
     term: "Agent",
     seoTitle: "Agent Glossary - Agent",
     definition:
-      "A software component that controls how an agent loop progresses.",
+      "A software system that controls how an inference request is composed during loop execution.",
     href: "/agent-glossary/agent",
     section: "agent-fundamentals",
   },

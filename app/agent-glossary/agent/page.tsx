@@ -76,14 +76,15 @@ export default function AgentPage() {
 
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
-            An agent is a software component that controls how an{" "}
+            An agent is a software system that controls how an inference
+            request is composed during{" "}
             <Link
               href="/agent-glossary/agent-loop"
               className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
             >
-              agent loop
+              loop
             </Link>{" "}
-            progresses.
+            execution.
           </p>
 
           <p className="mb-6">
