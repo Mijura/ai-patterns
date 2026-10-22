@@ -1,0 +1,123 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Breadcrumb } from "@/components/breadcrumb";
+import { JsonLd } from "@/components/json-ld";
+import { NewsletterSignup } from "@/components/newsletter-signup";
+import { SiteFooter } from "@/components/site-footer";
+import { glossary } from "@/data/glossary";
+import { site } from "@/lib/site";
+
+const entry = glossary.find((item) => item.slug === "agent")!;
+const TITLE = entry.term;
+const DESCRIPTION = entry.definition;
+const canonical = entry.href;
+
+export const metadata: Metadata = {
+  title: { absolute: entry.seoTitle },
+  description: DESCRIPTION,
+  keywords: [
+    "AI agent",
+    "agent loop",
+    "human-in-the-loop",
+    "handoff",
+    "agent memory",
+    "AI agents",
+    "LLM",
+  ],
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  alternates: {
+    canonical,
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    title: TITLE,
+    description: DESCRIPTION,
+    url: canonical,
+    siteName: site.name,
+    locale: "en_US",
+    type: "article",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    creator: site.twitter,
+  },
+};
+
+export default function AgentPage() {
+  return (
+    <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "DefinedTerm",
+          name: TITLE,
+          description: DESCRIPTION,
+          url: `${site.url}${canonical}`,
+          inDefinedTermSet: `${site.url}/agent-glossary`,
+        }}
+      />
+      <article>
+        <Breadcrumb
+          items={[
+            { label: "Homepage", href: "/" },
+            { label: "Agent Glossary", href: "/agent-glossary" },
+            { label: TITLE, href: canonical },
+          ]}
+        />
+        <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
+          {TITLE}
+        </h1>
+
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+          <p className="mb-6">
+            An agent is a software component that controls how an{" "}
+            <Link
+              href="/agent-glossary/agent-loop"
+              className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            >
+              agent loop
+            </Link>{" "}
+            progresses.
+          </p>
+
+          <p className="mb-6">
+            It prepares the inference requests sent to the model, combining
+            instructions, available tool definitions, and context from the
+            loop. The model&apos;s output then informs the next step: execute
+            tools, request another inference, or finish the task.
+          </p>
+
+          <p className="mb-6">
+            The agent can also request a human decision through
+            human-in-the-loop or transfer responsibility to another agent
+            through a handoff.
+          </p>
+
+          <p>
+            An agent can maintain memory across tasks. The context belongs to
+            the loop, while relevant information from the agent&apos;s memory
+            can be added to that context for use during inference.
+          </p>
+        </div>
+
+        <p className="mt-16">
+          <Link
+            href="/agent-glossary"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+          >
+            Back to the glossary
+          </Link>
+        </p>
+      </article>
+
+      <NewsletterSignup />
+      <SiteFooter />
+    </>
+  );
+}

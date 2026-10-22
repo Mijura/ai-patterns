@@ -13,7 +13,8 @@ export type GlossaryEntry = {
 };
 
 export const glossarySections: GlossarySection[] = [
-  { slug: "inference", title: "Inference" },
+  { slug: "agent-fundamentals", title: "Agent Fundamentals" },
+  { slug: "inference", title: "LLM Fundamentals" },
 ];
 
 export const glossary: GlossaryEntry[] = [
@@ -97,5 +98,23 @@ export const glossary: GlossaryEntry[] = [
       "Input provided to a model by a user or an application.",
     href: "/agent-glossary/user-prompt",
     section: "inference",
+  },
+  {
+    slug: "agent",
+    term: "Agent",
+    seoTitle: "Agent Glossary - Agent",
+    definition:
+      "A software component that controls how an agent loop progresses.",
+    href: "/agent-glossary/agent",
+    section: "agent-fundamentals",
+  },
+  {
+    slug: "agent-loop",
+    term: "Agent Loop",
+    seoTitle: "Agent Glossary - Agent Loop",
+    definition:
+      "A repeated cycle of inference, tool execution, and feedback through which an agent works toward a goal.",
+    href: "/agent-glossary/agent-loop",
+    section: "agent-fundamentals",
   },
 ];
