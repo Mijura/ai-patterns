@@ -76,15 +76,21 @@ export default function AgentPage() {
 
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
-            An agent is a software system that controls how an inference
-            request is composed during{" "}
+            An AI agent is an artificial intelligence system that can
+            understand a goal, make decisions, use tools, and take actions to
+            accomplish a task with minimal human intervention.
+          </p>
+
+          <p className="mb-6">
+            The process of making decisions iteratively by getting a response
+            repeatedly from the model is called an{" "}
             <Link
               href="/agent-glossary/agent-loop"
               className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
             >
-              loop
-            </Link>{" "}
-            execution.
+              agent loop
+            </Link>
+            .
           </p>
 
           <p className="mb-6">

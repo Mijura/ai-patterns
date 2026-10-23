@@ -104,7 +104,7 @@ export const glossary: GlossaryEntry[] = [
     term: "Agent",
     seoTitle: "Agent Glossary - Agent",
     definition:
-      "A software system that controls how an inference request is composed during loop execution.",
+      "An artificial intelligence system that can understand a goal, make decisions, use tools, and take actions to accomplish a task with minimal human intervention.",
     href: "/agent-glossary/agent",
     section: "agent-fundamentals",
   },
