@@ -41,10 +41,29 @@ export default function Home() {
           Agent Glossary
         </SectionLabel>
         <p className="mt-3 max-w-xl text-[13px] text-muted italic">
-          I&apos;m collecting patterns and terms for AI systems, and sharing
-          them{" "}
+          I&apos;m collecting terms for AI systems, and sharing them{" "}
           <Link
             href="/agent-glossary"
+            className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+          >
+            here
+          </Link>
+          .
+        </p>
+      </section>
+
+      <section
+        id="patterns"
+        className="scroll-mt-10 border-t border-line pt-10"
+        aria-labelledby="patterns-heading"
+      >
+        <SectionLabel id="patterns-heading" index="02">
+          Patterns
+        </SectionLabel>
+        <p className="mt-3 max-w-xl text-[13px] text-muted italic">
+          I&apos;m collecting design patterns for AI systems, and sharing them{" "}
+          <Link
+            href="/patterns"
             className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
           >
             here
@@ -58,7 +77,7 @@ export default function Home() {
         className="scroll-mt-10 border-t border-line pt-10"
         aria-labelledby="newsletter-heading"
       >
-        <SectionLabel id="newsletter-heading" index="02">
+        <SectionLabel id="newsletter-heading" index="03">
           Newsletter
         </SectionLabel>
         <p className="mt-3 text-[13px] text-muted italic">
@@ -72,7 +91,7 @@ export default function Home() {
         className="scroll-mt-10 border-t border-line pt-10"
         aria-labelledby="blog-heading"
       >
-        <SectionLabel id="blog-heading" index="03">
+        <SectionLabel id="blog-heading" index="04">
           Blog
         </SectionLabel>
         <p className="mt-3 text-[13px] text-muted italic">
@@ -86,7 +105,7 @@ export default function Home() {
         className="scroll-mt-10 border-t border-line pt-10"
         aria-labelledby="books-heading"
       >
-        <SectionLabel id="books-heading" index="04">
+        <SectionLabel id="books-heading" index="05">
           Books
         </SectionLabel>
         <p className="mt-3 text-[13px] text-muted italic">

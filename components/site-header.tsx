@@ -2,6 +2,7 @@ import Link from "next/link";
 
 const links = [
   { href: "/agent-glossary", label: "Agent Glossary" },
+  { href: "/patterns", label: "Patterns" },
   { href: "/#blog", label: "Blog" },
   { href: "/#books", label: "Books" },
 ];
@@ -15,7 +16,7 @@ export function SiteHeader() {
       >
         MV
       </Link>
-      <nav className="flex gap-5 text-[13px] text-muted">
+      <nav className="flex flex-wrap justify-end gap-x-5 gap-y-1 text-[13px] text-muted">
         {links.map((link) => (
           <Link key={link.href} href={link.href} className="hover:text-ink">
             {link.label}
