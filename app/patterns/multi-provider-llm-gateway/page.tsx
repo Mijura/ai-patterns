@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/breadcrumb";
+import { CodeBlock } from "@/components/code-block";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
@@ -23,9 +24,6 @@ const thumbnailAlt =
 const imageUrl = "/patterns/multi-provider-llm-gateway/class-diagram.jpg";
 const imageAlt =
   "Class diagram of the multi-provider LLM gateway. DefaultInferenceRunner implements InferenceRunner, selects GenerativeModel instances, and validates requests with InferenceRequestValidator. Each GenerativeModel has one InferenceEndpoint. OpenAIResponses and AnthropicMessages implement InferenceEndpoint, which delegates translation to InferenceEndpointMapper.";
-const excerptUrl = "/patterns/multi-provider-llm-gateway/run-excerpt.jpg";
-const excerptAlt =
-  "TypeScript excerpt of DefaultInferenceRunner.run. It finds a GenerativeModel by name, throws if the model is unsupported, validates the request, and returns model.endpoint.infer(input).";
 
 export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
@@ -302,15 +300,20 @@ export default function MultiProviderLlmGatewayPage() {
             The essential collaboration is shown below. This is a condensed
             excerpt; constructor dependencies and streaming are omitted.
           </p>
-          <figure className="my-8">
-            <Image
-              src={excerptUrl}
-              alt={excerptAlt}
-              width={1024}
-              height={470}
-              className="h-auto w-full rounded-lg"
-            />
-          </figure>
+          <CodeBlock>
+            {`async run(input: InferenceRequest): Promise<InferenceResult> {
+  const model = this.supportedModels.find(
+    candidate => candidate.specification.name === input.model,
+  );
+
+  if (!model) {
+    throw new Error(\`Unsupported model: \${input.model}\`);
+  }
+
+  this.requestValidator.validate(input, model.specification);
+  return model.endpoint.infer(input);
+}`}
+          </CodeBlock>
           <p className="mt-4">
             Endpoints such as{" "}
             <code className="font-mono text-[13px] text-ink">

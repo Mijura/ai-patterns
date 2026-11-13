@@ -19,6 +19,8 @@ export const metadata: Metadata = {
     "AI system patterns",
     "design patterns",
     "LLM gateway",
+    "loop breakpoint",
+    "agent loop",
     "AI agents",
     "Miodrag Vilotijević",
   ],
