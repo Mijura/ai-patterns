@@ -12,6 +12,17 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "domain-distillation",
+    title: "Domain Distillation: Rethinking AI Agent Architecture",
+    href: "/blog/domain-distillation",
+    description:
+      "How we went from a monolithic multi-agent runtime to an interruptible agent harness and a network connecting AI agents across machines.",
+    image: "/blog/domain-distillation/thumbnail-og.png",
+    imageAlt:
+      "One outlined panel dividing into two, with a breakpoint on a loop",
+    publishedAt: "2026-11-15T10:00:00.000Z",
+  },
+  {
     slug: "we-all-look-the-same",
     title: "We All Look the Same: The Side Effects of Vibe Coding",
     href: "/blog/we-all-look-the-same",

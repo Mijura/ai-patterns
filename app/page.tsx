@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BookCard } from "@/components/book-card";
+import { DiscordCommunity } from "@/components/discord-community";
 import { NewsletterForm } from "@/components/newsletter-form";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
@@ -71,6 +72,8 @@ export default function Home() {
           .
         </p>
       </section>
+
+      <DiscordCommunity />
 
       <section
         id="newsletter"
