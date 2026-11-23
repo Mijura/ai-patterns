@@ -457,17 +457,28 @@ class ReconsiderEdit implements CommandContract<EditInput, EditDirective> {
             6. Evaluate at the decision point
           </h3>
           <CodeBlock>
-            {`const directive = await applyPolicy(editPolicy, {
-    path: "src/agent.ts",
-    readRevision: "r17",
-    currentRevision: "r18",
-})
-// { type: "reconsider-edit", path: "src/agent.ts" }`}
+            {`const rule = await this.ruleEvaluator.findMatchingRule(policy, state)
+if (!rule) {
+    return undefined
+}
+
+const inputResolver = this.inputResolverRegistry.get(rule.getInput())
+if (!inputResolver) {
+    throw new Error(\`Input \${rule.getInput()} not found\`)
+}
+
+const input = await inputResolver.resolve(state)
+const command = this.commandRegistry.get(rule.getCommand())
+if (!command) {
+    return undefined
+}
+return await command.invoke(input)`}
           </CodeBlock>
           <p className="mt-4">
-            Load the module containing the decorated classes before calling{" "}
-            <InlineCode>applyPolicy</InlineCode> so the engine can resolve the
-            names in the policy.
+            Evaluation finds the rule whose condition holds, resolves that
+            rule&apos;s input, and invokes its command. A missing input resolver
+            is an error. No matching rule, or a command that is not registered,
+            means there is nothing to apply.
           </p>
 
           <SectionHeading id="example">Example</SectionHeading>
