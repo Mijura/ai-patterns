@@ -286,9 +286,6 @@ export default function BehaviorRulesPage() {
                 <tr className="border-b border-line align-top">
                   <th scope="row" className="py-3 pr-4 font-bold text-ink">
                     Input resolver
-                    <span className="mt-1 block font-mono text-[12px] font-normal text-muted">
-                      InputResolver
-                    </span>
                   </th>
                   <td className="py-3">
                     Maps the current agent context to the input expected by the
