@@ -8,11 +8,19 @@ export type PatternEntry = {
 
 export const patterns: PatternEntry[] = [
   {
+    slug: "behavior-rules",
+    name: "Behavior Rules",
+    seoTitle: "Patterns - Behavior Rules",
+    summary:
+      "A behavioral design pattern that lets an AI agent switch between behaviors at runtime as its context changes.",
+    href: "/patterns/behavior-rules",
+  },
+  {
     slug: "loop-breakpoint",
     name: "Loop Breakpoint",
     seoTitle: "Patterns - Loop Breakpoint",
     summary:
-      "Introduce explicit execution boundaries into an AI agent loop, allowing the agent to evaluate each instruction before execution and determine how the loop should advance.",
+      "A behavioral design pattern for evaluating each instruction before an agent loop advances.",
     href: "/patterns/loop-breakpoint",
   },
   {
@@ -20,7 +28,7 @@ export const patterns: PatternEntry[] = [
     name: "Multi-provider LLM Gateway",
     seoTitle: "Patterns - Multi-provider LLM Gateway",
     summary:
-      "Provide a uniform interface for invoking language models from different providers, while isolating provider-specific protocols and preserving explicit differences in model capabilities.",
+      "An integration pattern that provides a uniform interface for invoking language models from different providers.",
     href: "/patterns/multi-provider-llm-gateway",
   },
 ];

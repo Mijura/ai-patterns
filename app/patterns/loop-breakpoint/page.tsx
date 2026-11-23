@@ -149,7 +149,11 @@ export default function LoopBreakpointPage() {
           <SectionHeading id="intent" className="mt-0">
             Intent
           </SectionHeading>
-          <p className="mt-4">{DESCRIPTION}</p>
+          <p className="mt-4">
+            Introduce explicit execution boundaries into an AI agent loop,
+            allowing the agent to evaluate each instruction before execution
+            and determine how the loop should advance.
+          </p>
 
           <SectionHeading id="problem">Problem</SectionHeading>
           <p className="mt-4">

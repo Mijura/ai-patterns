@@ -125,8 +125,7 @@ export default function MultiProviderLlmGatewayPage() {
           {TITLE}
         </h1>
         <p className="mt-6 text-[13px] text-muted italic">
-          An integration pattern composed of a common inference interface,
-          provider adapters, and model capability validation.
+          {DESCRIPTION}
         </p>
 
         <figure className="mt-10">
@@ -144,7 +143,11 @@ export default function MultiProviderLlmGatewayPage() {
           <SectionHeading id="intent" className="mt-0">
             Intent
           </SectionHeading>
-          <p className="mt-4">{DESCRIPTION}</p>
+          <p className="mt-4">
+            Provide a uniform interface for invoking language models from
+            different providers, while isolating provider-specific protocols
+            and preserving explicit differences in model capabilities.
+          </p>
 
           <SectionHeading id="applicability">Applicability</SectionHeading>
           <p className="mt-4">Use this pattern when:</p>
