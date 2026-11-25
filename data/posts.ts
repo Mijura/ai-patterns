@@ -12,6 +12,16 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "memory-benchmark",
+    title: "Preload or Tool Call? Benchmarking How Memory Reaches an AI Agent",
+    href: "/blog/memory-benchmark",
+    description:
+      "Three Haiku agents, 300 runs: what memory buys once a fact leaves the context window, and what preloading and MCP tool calls each cost in latency and tokens.",
+    image: "/blog/memory-benchmark/thumbnail-og.png",
+    imageAlt: "Accuracy chart showing no memory dropping to zero after 4k tokens",
+    publishedAt: "2026-11-25T10:00:00.000Z",
+  },
+  {
     slug: "domain-distillation",
     title: "Domain Distillation: Rethinking AI Agent Architecture",
     href: "/blog/domain-distillation",
