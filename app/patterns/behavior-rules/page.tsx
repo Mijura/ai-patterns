@@ -132,17 +132,6 @@ export default function BehaviorRulesPage() {
         </h1>
         <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <figure className="mt-10">
-          <Image
-            src={thumbnailUrl}
-            alt={thumbnailAlt}
-            width={1398}
-            height={380}
-            priority
-            className="h-auto w-full rounded-lg"
-          />
-        </figure>
-
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <SectionHeading id="intent" className="mt-0">
             Intent

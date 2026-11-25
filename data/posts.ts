@@ -16,7 +16,7 @@ export const posts: Post[] = [
     title: "Preload or Tool Call? Benchmarking How Memory Reaches an AI Agent",
     href: "/blog/memory-benchmark",
     description:
-      "Three Haiku agents, 300 runs: what memory buys once a fact leaves the context window, and what preloading and MCP tool calls each cost in latency and tokens.",
+      "When does an AI agent actually need memory? I tested three agents on the same question to find out, and compared two ways of giving them memory: handing it over before every call, or letting the agent look things up itself.",
     image: "/blog/memory-benchmark/thumbnail-og.png",
     imageAlt: "Accuracy chart showing no memory dropping to zero after 4k tokens",
     publishedAt: "2026-11-25T10:00:00.000Z",
