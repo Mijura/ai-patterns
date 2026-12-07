@@ -937,6 +937,17 @@ loop.resolveBreakpoint(pending)`}
               authorization, resource allocation, conflict detection, and human
               approval handlers.
             </li>
+            <li>
+              <span className="text-ink">
+                <Link href="/patterns/agent-checkpoints" className={textLink}>
+                  Agent Checkpoints
+                </Link>.
+              </span>{" "}
+              Records each inference and tool call on an agent, and keeps a
+              cursor so execution can undo or redo. A breakpoint is the
+              boundary before an instruction runs. A checkpoint is the request
+              or the result that was recorded.
+            </li>
           </ul>
 
           <SectionHeading id="conclusion">Conclusion</SectionHeading>
