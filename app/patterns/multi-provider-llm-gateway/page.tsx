@@ -18,7 +18,7 @@ const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/patterns/multi-provider-llm-gateway/thumbnail.jpg";
+const thumbnailUrl = "/patterns/multi-provider-llm-gateway/thumbnail.png";
 const thumbnailAlt =
   "A client sends an inference request to an LLM gateway, which routes it to OpenAI, Anthropic, or Gemini.";
 const imageUrl = "/patterns/multi-provider-llm-gateway/class-diagram.jpg";
