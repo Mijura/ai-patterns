@@ -244,28 +244,10 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
           </figure>
 
           <p className="mt-4">
-            Several startups, like{" "}
-            <a
-              href="https://lovable.dev"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={textLink}
-            >
-              Lovable
-            </a>{" "}
-            and{" "}
-            <a
-              href="https://bolt.new"
-              target="_blank"
-              rel="noopener noreferrer"
-              className={textLink}
-            >
-              Bolt.new
-            </a>
-            , entered this space before us, and it was hard to compete with
-            them. And we decided to make a pivot. But decision mostly come from
-            lack of the connection with the persona from which we were building
-            solution.
+            Several startups, like Lovable and Bolt.new, entered this space
+            before us, and it was hard to compete with them. And we decided to
+            make a pivot. But decision mostly come from lack of the connection
+            with the persona from which we were building solution.
           </p>
 
           <p className="mt-4">
