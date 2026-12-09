@@ -12,6 +12,18 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "applying-domain-driven-design-to-agent-collaboration",
+    title: "Applying Domain-Driven Design to Agent Collaboration",
+    href: "/blog/applying-domain-driven-design-to-agent-collaboration",
+    description:
+      "How understanding a domain, not the technology, decides where a system should be split.",
+    image:
+      "/blog/applying-domain-driven-design-to-agent-collaboration/thumbnail-og.png",
+    imageAlt:
+      "Agent loop from user input through model inference to an agent response or tool calls",
+    publishedAt: "2026-12-09T10:00:00.000Z",
+  },
+  {
     slug: "memory-benchmark",
     title: "Preload or Tool Call? Benchmarking How Memory Reaches an AI Agent",
     href: "/blog/memory-benchmark",

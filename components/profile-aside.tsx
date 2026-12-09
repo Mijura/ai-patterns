@@ -22,16 +22,23 @@ export function ProfileAside({ className }: { className?: string }) {
         Vilotijević
       </h1>
       <p className="mt-5 text-[15px] leading-relaxed text-muted">
-        I&apos;m building an IDE for multi-agent systems at{" "}
+        Building developer tools and frameworks for AI systems.{" "}
         <a
-          href="https://jigjoy.ai"
+          href="https://github.com/jigjoy-ai/mozaik-network"
           target="_blank"
           rel="noopener noreferrer"
           className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
         >
-          JigJoy
-        </a>
-        .
+          @mozaik_network
+        </a>{" "}
+        <a
+          href="https://hronika.io"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+        >
+          @hronika
+        </a>.
       </p>
       <div className="mt-8">
         <SocialIcons />
