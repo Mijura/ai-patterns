@@ -345,6 +345,29 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
             the history stays here.
           </p>
 
+          <SectionHeading id="the-database">The database</SectionHeading>
+
+          <p className="mt-4">
+            The catalog also shows the infrastructure behind the services. For
+            us, the database is DynamoDB.
+          </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/visualizing-hronika-architecture-with-eventcatalog/checkpoints-table.png"
+              alt="The checkpoints table in EventCatalog. The checkpoints service reads and writes a DynamoDB table."
+              width={1024}
+              height={627}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mt-4">
+            Agent History lives in one table. The checkpoints service is the
+            one that reads and writes it. Projects, agents, and their
+            checkpoints are stored there.
+          </p>
+
           <p className="mt-4">
             I would end this article with the last sentence of Eric Evans’
             book:
