@@ -244,6 +244,16 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
             and the SDK are Platform.
           </p>
 
+          <figure className="my-8">
+            <Image
+              src="/blog/visualizing-software-architecture-with-eventcatalog/checkpoints-overview.png"
+              alt="The checkpoints service in EventCatalog. The rest of Hronika calls into it, and the agent history stays in this one service."
+              width={1024}
+              height={886}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
           <SectionHeading id="memento">The Memento pattern</SectionHeading>
 
           <p className="mt-4">
@@ -324,16 +334,6 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
               alt="Ubiquitous language of the Agent History domain: Agent, Checkpoint, Cursor, Project, Save, Undo, and Redo."
               width={1024}
               height={621}
-              className="h-auto w-full rounded-lg"
-            />
-          </figure>
-
-          <figure className="my-8">
-            <Image
-              src="/blog/visualizing-software-architecture-with-eventcatalog/checkpoints-overview.png"
-              alt="The checkpoints service in EventCatalog. The rest of Hronika calls into it, and the agent history stays in this one service."
-              width={1024}
-              height={886}
               className="h-auto w-full rounded-lg"
             />
           </figure>
