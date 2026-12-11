@@ -9,7 +9,7 @@ import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
 
 const post = posts.find(
-  (item) => item.slug === "visualizing-hronika-architecture-with-eventcatalog",
+  (item) => item.slug === "visualizing-software-architecture-with-eventcatalog",
 )!;
 const TITLE = post.title;
 const DESCRIPTION = post.description;
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function VisualizingHronikaArchitectureWithEventCatalog() {
+export default function VisualizingSoftwareArchitectureWithEventCatalog() {
   return (
     <>
       <JsonLd
@@ -120,6 +120,7 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p>
@@ -162,7 +163,7 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
 
           <figure className="my-8">
             <Image
-              src="/blog/visualizing-hronika-architecture-with-eventcatalog/home.png"
+              src="/blog/visualizing-software-architecture-with-eventcatalog/home.png"
               alt="The EventCatalog dashboard for the JigJoy catalog, with domains, services, messages, flows, schemas, and teams."
               width={1024}
               height={609}
@@ -184,7 +185,7 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
 
           <figure className="my-8">
             <Image
-              src="/blog/visualizing-hronika-architecture-with-eventcatalog/domains.png"
+              src="/blog/visualizing-software-architecture-with-eventcatalog/domains.png"
               alt="Domains in the catalog: Agent History as the core domain, Identity as a supporting domain, and Platform as a generic domain."
               width={1024}
               height={388}
@@ -229,7 +230,7 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
 
           <figure className="my-8">
             <Image
-              src="/blog/visualizing-hronika-architecture-with-eventcatalog/services.png"
+              src="/blog/visualizing-software-architecture-with-eventcatalog/services.png"
               alt="Hronika services in the catalog. The checkpoints service belongs to Agent History. Accounts, the API gateway, the console, and the SDK belong to the other domains."
               width={1024}
               height={661}
@@ -332,7 +333,24 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
 
           <figure className="my-8">
             <Image
-              src="/blog/visualizing-hronika-architecture-with-eventcatalog/checkpoints-overview.png"
+              src="/blog/visualizing-software-architecture-with-eventcatalog/ubiquitous-language.png"
+              alt="Ubiquitous language of the Agent History domain: Agent, Checkpoint, Cursor, Project, Save, Undo, and Redo."
+              width={1024}
+              height={621}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mt-4">
+            The domain page in the catalog lists these words. An agent is a
+            list of checkpoints and a cursor. A checkpoint is one step, an
+            inference or a tool call. Undo moves the cursor back. Redo moves it
+            forward. Nothing is deleted.
+          </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/visualizing-software-architecture-with-eventcatalog/checkpoints-overview.png"
               alt="The checkpoints service in EventCatalog. The rest of Hronika calls into it, and the agent history stays in this one service."
               width={1024}
               height={886}
@@ -345,17 +363,68 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
             the history stays here.
           </p>
 
-          <SectionHeading id="the-database">The database</SectionHeading>
+          <SectionHeading id="use-cases">Use cases</SectionHeading>
 
           <p className="mt-4">
-            The catalog also shows the infrastructure behind the services. For
-            us, the database is DynamoDB.
+            In EventCatalog, use cases are called Flows. A flow is more
+            interactive than a diagram. It walks you through the whole path
+            from the user&apos;s point of view.
           </p>
 
           <figure className="my-8">
             <Image
-              src="/blog/visualizing-hronika-architecture-with-eventcatalog/checkpoints-table.png"
-              alt="The checkpoints table in EventCatalog. The checkpoints service reads and writes a DynamoDB table."
+              src="/blog/visualizing-software-architecture-with-eventcatalog/flows.png"
+              alt="Flows in the Hronika catalog: Get started, Save a checkpoint from the SDK, Sign in with a magic link, and Undo and redo an agent."
+              width={1024}
+              height={614}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mt-4">
+            One of them is getting started. A new user opens the welcome email,
+            gets a default project and an API key, and saves the first
+            checkpoint with the SDK. Another is signing in with a magic link.
+            Another is an agent calling <span className="font-mono text-[13px] text-ink">hronika.save()</span>.
+          </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/visualizing-software-architecture-with-eventcatalog/undo-and-redo.png"
+              alt="The Undo and redo an agent flow. The console steps through Undo and Redo until it reaches the chosen checkpoint."
+              width={1024}
+              height={616}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mt-4">
+            Undo and redo is the one I open when I want to see the product.
+            A developer moves an agent&apos;s cursor in the console. The flow
+            shows each step, which service it touches, and where it stops.
+          </p>
+
+          <SectionHeading id="the-infrastructure">The infrastructure</SectionHeading>
+
+          <p className="mt-4">
+            Hronika is a layered architecture. A use case goes through the
+            application layer, the domain, and the infrastructure. EventCatalog
+            shows that path, so you can see which part of a use case lives in
+            which layer.
+          </p>
+
+          <p className="mt-4">
+            Both microservices use DynamoDB, and both use a single-table
+            design. DynamoDB does not support joins. A single table lets us
+            keep related records together. In Agent History, projects, agents,
+            and checkpoints are all in one table, so the checkpoints service
+            can read them without a join.
+          </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/visualizing-software-architecture-with-eventcatalog/checkpoints-table.png"
+              alt="The checkpoints table in EventCatalog. The checkpoints service reads and writes one DynamoDB table."
               width={1024}
               height={627}
               className="h-auto w-full rounded-lg"
@@ -363,9 +432,28 @@ export default function VisualizingHronikaArchitectureWithEventCatalog() {
           </figure>
 
           <p className="mt-4">
-            Agent History lives in one table. The checkpoints service is the
-            one that reads and writes it. Projects, agents, and their
-            checkpoints are stored there.
+            Identity has its own infrastructure. Sign-in goes through Amazon
+            Cognito. In the catalog I can open the user pool and see every hook
+            we use for the magic link. One hook creates the challenge, another
+            checks the token, and the last one marks the email as verified on
+            the first sign-in.
+          </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/visualizing-software-architecture-with-eventcatalog/cognito.png"
+              alt="The Cognito user pool in EventCatalog, with the Lambda hooks the accounts service uses for magic-link sign-in."
+              width={1024}
+              height={612}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
+          <p className="mt-4">
+            This is why I keep coming back to EventCatalog. It is a powerful
+            tool for visualizing every corner of the architecture. The domain
+            language, the use cases, the services, the database, and Cognito
+            are all in one place.
           </p>
 
           <p className="mt-4">

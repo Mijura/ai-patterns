@@ -34,6 +34,11 @@ const nextConfig: NextConfig = {
         destination: "/agent-glossary/assistant-message",
         permanent: true,
       },
+      {
+        source: "/blog/visualizing-hronika-architecture-with-eventcatalog",
+        destination: "/blog/visualizing-software-architecture-with-eventcatalog",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,
