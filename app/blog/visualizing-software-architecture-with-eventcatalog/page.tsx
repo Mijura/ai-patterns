@@ -318,19 +318,6 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
             the cursor back through that history.
           </p>
 
-          <p className="mt-4">
-            And this is also why Agent History is a better name than Agent
-            Checkpoints. A checkpoint is a single step. The domain is the
-            history of those steps. If I use Agent Checkpoints for the domain, I
-            use one word for two things, and the language stops being clear.
-          </p>
-
-          <p className="mt-4">
-            We already used these words while building Hronika. Seeing the
-            domains next to each other just made it clear that my name for the
-            core was a bit off.
-          </p>
-
           <figure className="my-8">
             <Image
               src="/blog/visualizing-software-architecture-with-eventcatalog/ubiquitous-language.png"
@@ -341,13 +328,6 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
             />
           </figure>
 
-          <p className="mt-4">
-            The domain page in the catalog lists these words. An agent is a
-            list of checkpoints and a cursor. A checkpoint is one step, an
-            inference or a tool call. Undo moves the cursor back. Redo moves it
-            forward. Nothing is deleted.
-          </p>
-
           <figure className="my-8">
             <Image
               src="/blog/visualizing-software-architecture-with-eventcatalog/checkpoints-overview.png"
@@ -357,11 +337,6 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
               className="h-auto w-full rounded-lg"
             />
           </figure>
-
-          <p className="mt-4">
-            This is the checkpoints service. The rest of Hronika calls it, and
-            the history stays here.
-          </p>
 
           <SectionHeading id="use-cases">Use cases</SectionHeading>
 
