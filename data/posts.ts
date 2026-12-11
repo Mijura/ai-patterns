@@ -12,6 +12,18 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "visualizing-hronika-architecture-with-eventcatalog",
+    title: "Visualizing Hronika Architecture with EventCatalog",
+    href: "/blog/visualizing-hronika-architecture-with-eventcatalog",
+    description:
+      "I put Hronika into EventCatalog, and it helped me find a better name for the core domain.",
+    image:
+      "/blog/visualizing-hronika-architecture-with-eventcatalog/thumbnail-og.png",
+    imageAlt:
+      "EventCatalog open on the JigJoy catalog for the Hronika architecture",
+    publishedAt: "2026-12-11T10:00:00.000Z",
+  },
+  {
     slug: "applying-domain-driven-design-to-agent-collaboration",
     title: "Applying Domain-Driven Design to Agent Collaboration",
     href: "/blog/applying-domain-driven-design-to-agent-collaboration",
