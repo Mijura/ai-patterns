@@ -452,8 +452,8 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
           <p className="mt-4">
             This is why I keep coming back to EventCatalog. It is a powerful
             tool for visualizing every corner of the architecture. The domain
-            language, the use cases, the services, the database, and Cognito
-            are all in one place.
+            language, the use cases, the services, and the infrastructure are
+            all in one place.
           </p>
 
           <p className="mt-4">
