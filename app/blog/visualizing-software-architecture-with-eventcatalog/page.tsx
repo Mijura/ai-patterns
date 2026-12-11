@@ -357,10 +357,8 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
           </figure>
 
           <p className="mt-4">
-            One of them is getting started. A new user opens the welcome email,
-            gets a default project and an API key, and saves the first
-            checkpoint with the SDK. Another is signing in with a magic link.
-            Another is an agent calling <span className="font-mono text-[13px] text-ink">hronika.save()</span>.
+            Let&apos;s take a look at the undo and redo flow. You can inspect
+            the whole flow there, step by step.
           </p>
 
           <figure className="my-8">
@@ -372,12 +370,6 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
               className="h-auto w-full rounded-lg"
             />
           </figure>
-
-          <p className="mt-4">
-            Undo and redo is the one I open when I want to see the product.
-            A developer moves an agent&apos;s cursor in the console. The flow
-            shows each step, which service it touches, and where it stops.
-          </p>
 
           <SectionHeading id="the-infrastructure">The infrastructure</SectionHeading>
 
