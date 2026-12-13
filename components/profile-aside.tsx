@@ -24,6 +24,14 @@ export function ProfileAside({ className }: { className?: string }) {
       <p className="mt-5 text-[15px] leading-relaxed text-muted">
         Building developer tools and frameworks for AI systems.{" "}
         <a
+          href="https://github.com/jigjoy-ai/mozaik-agent"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+        >
+          @mozaik_agent
+        </a>{" "}
+        <a
           href="https://github.com/jigjoy-ai/mozaik-network"
           target="_blank"
           rel="noopener noreferrer"
