@@ -8,6 +8,7 @@ export type Post = {
   image: string;
   imageAlt: string;
   publishedAt: string;
+  pinned?: boolean;
 };
 
 export const posts: Post[] = [
@@ -21,6 +22,7 @@ export const posts: Post[] = [
     imageAlt:
       "Abstract architectural drawing of hatched blocks arranged in linear, central, axial, grid, radial and clustered patterns",
     publishedAt: "2026-12-13T10:00:00.000Z",
+    pinned: true,
   },
   {
     slug: "visualizing-software-architecture-with-eventcatalog",
@@ -109,8 +111,14 @@ export const posts: Post[] = [
   },
 ];
 
+export function getPinnedPosts() {
+  return posts.filter((post) => post.pinned);
+}
+
 export function getSortedPosts() {
-  return [...posts].sort(
+  return posts
+    .filter((post) => !post.pinned)
+    .sort(
     (a, b) => +new Date(b.publishedAt) - +new Date(a.publishedAt),
   );
 }
