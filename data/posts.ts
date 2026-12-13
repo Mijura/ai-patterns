@@ -12,6 +12,17 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "the-brief-history-of-software-architecture",
+    title: "The Brief History of Software Architecture",
+    href: "/blog/the-brief-history-of-software-architecture",
+    description:
+      "How Christopher Alexander's A Pattern Language shaped software architecture: the Gang of Four, POSA, Fowler, Domain-Driven Design, microservices and AI agent patterns.",
+    image: "/blog/the-brief-history-of-software-architecture/thumbnail-og.png",
+    imageAlt:
+      "Abstract architectural drawing of hatched blocks arranged in linear, central, axial, grid, radial and clustered patterns",
+    publishedAt: "2026-12-13T10:00:00.000Z",
+  },
+  {
     slug: "visualizing-software-architecture-with-eventcatalog",
     title: "Visualizing Software Architecture with EventCatalog",
     href: "/blog/visualizing-software-architecture-with-eventcatalog",
@@ -42,7 +53,8 @@ export const posts: Post[] = [
     description:
       "When does an AI agent actually need memory? I tested three agents on the same question to find out, and compared two ways of giving them memory: handing it over before every call, or letting the agent look things up itself.",
     image: "/blog/memory-benchmark/thumbnail-og.png",
-    imageAlt: "Accuracy chart showing no memory dropping to zero after 4k tokens",
+    imageAlt:
+      "Accuracy chart showing no memory dropping to zero after 4k tokens",
     publishedAt: "2026-11-25T10:00:00.000Z",
   },
   {
@@ -69,7 +81,8 @@ export const posts: Post[] = [
     slug: "the-beauty-of-designing-software",
     title: "The Beauty of Designing Software",
     href: "/blog/the-beauty-of-designing-software",
-    description: "The beauty of software is discovering concepts that were hidden.",
+    description:
+      "The beauty of software is discovering concepts that were hidden.",
     image: "/blog/the-beauty-of-designing-software/thumbnail-og.png",
     imageAlt: "The Beauty of Designing Software",
     publishedAt: "2026-07-15T10:00:00.000Z",
@@ -78,7 +91,8 @@ export const posts: Post[] = [
     slug: "genius-is-obsession",
     title: "Genius is Obsession",
     href: "/blog/genius-is-obsession",
-    description: "He goes deeper into dominant design — and the world tells him to stop.",
+    description:
+      "He goes deeper into dominant design — and the world tells him to stop.",
     image: "/blog/genius-is-obsession/chris-eubank.png",
     imageAlt:
       "Chris Eubank Sr mid-speech, hand raised, declaring with intensity",
