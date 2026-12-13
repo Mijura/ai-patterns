@@ -1042,6 +1042,21 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             creator of Responsibility-Driven Design.
           </p>
           <p className="mt-4">
+            As{" "}
+            <a
+              href="https://wirfs-brock.com/rebecca/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={textLink}
+            >
+              she puts it
+            </a>
+            , she started the x-Driven Design meme by accident. Many of the
+            names we use today, such as Test-Driven Development, Domain-Driven
+            Design and Behavior-Driven Development, follow the pattern she
+            introduced.
+          </p>
+          <p className="mt-4">
             Her work focuses on the responsibilities of objects, their
             collaboration and the way we think about software design.
           </p>
