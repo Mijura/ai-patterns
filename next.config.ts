@@ -39,6 +39,11 @@ const nextConfig: NextConfig = {
         destination: "/blog/visualizing-software-architecture-with-eventcatalog",
         permanent: true,
       },
+      {
+        source: "/patterns/agent-checkpoints",
+        destination: "/patterns/loop-checkpoints",
+        permanent: true,
+      },
     ];
   },
   cacheComponents: true,

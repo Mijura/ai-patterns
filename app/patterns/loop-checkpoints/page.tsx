@@ -9,25 +9,25 @@ import { SiteFooter } from "@/components/site-footer";
 import { patterns } from "@/data/patterns";
 import { site } from "@/lib/site";
 
-const entry = patterns.find((item) => item.slug === "agent-checkpoints")!;
+const entry = patterns.find((item) => item.slug === "loop-checkpoints")!;
 const TITLE = entry.name;
 const DESCRIPTION = entry.summary;
 const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/patterns/agent-checkpoints/thumbnail.png";
+const thumbnailUrl = "/patterns/loop-checkpoints/thumbnail.png";
 const thumbnailAlt =
   "A checkpoint history for a coding agent. It read an issue, planned a fix, a failed edit of login.ts is dimmed, then a second attempt edited session.ts, tests passed, and a pull request was opened.";
-const classDiagramUrl = "/patterns/agent-checkpoints/class-diagram.png";
+const classDiagramUrl = "/patterns/loop-checkpoints/class-diagram.png";
 const classDiagramAlt =
-  "Class diagram of the Agent Checkpoint pattern. The agent creates a checkpoint and can restore one. CheckpointHistory contains checkpoints and a cursor, and can append, undo, redo, and read the current checkpoint. A checkpoint has an id, a type, and parameters or a result.";
+  "Class diagram of the Loop Checkpoint pattern. The agent creates a checkpoint and can restore one. CheckpointHistory contains checkpoints and a cursor, and can append, undo, redo, and read the current checkpoint. A checkpoint has an id, a type, and parameters or a result.";
 
 export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
   description: DESCRIPTION,
   keywords: [
-    "agent checkpoints",
+    "loop checkpoints",
     "version control for AI agents",
     "AI agents",
     "Hronika",
@@ -96,7 +96,7 @@ function InlineCode({ children }: { children: React.ReactNode }) {
   return <code className="font-mono text-[13px] text-ink">{children}</code>;
 }
 
-export default function AgentCheckpointsPage() {
+export default function LoopCheckpointsPage() {
   return (
     <>
       <JsonLd
@@ -224,7 +224,7 @@ export default function AgentCheckpointsPage() {
 
           <SectionHeading id="solution">Solution</SectionHeading>
           <p className="mt-4">
-            The Agent Checkpoint pattern records every inference and every tool
+            The Loop Checkpoint pattern records every inference and every tool
             call as a checkpoint on an agent, and keeps a cursor on the current
             one.
           </p>
@@ -628,7 +628,7 @@ const again = agent.redo()`}
 
           <SectionHeading id="applicability">Applicability</SectionHeading>
           <p className="mt-4">
-            Use Agent Checkpoints when an agent&apos;s context is part of the
+            Use Loop Checkpoints when an agent&apos;s context is part of the
             work product, and execution must be able to return to a precise
             earlier state.
           </p>

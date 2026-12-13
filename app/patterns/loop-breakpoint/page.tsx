@@ -939,8 +939,8 @@ loop.resolveBreakpoint(pending)`}
             </li>
             <li>
               <span className="text-ink">
-                <Link href="/patterns/agent-checkpoints" className={textLink}>
-                  Agent Checkpoints
+                <Link href="/patterns/loop-checkpoints" className={textLink}>
+                  Loop Checkpoints
                 </Link>.
               </span>{" "}
               Records each inference and tool call on an agent, and keeps a

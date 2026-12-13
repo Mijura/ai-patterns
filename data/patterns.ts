@@ -8,12 +8,12 @@ export type PatternEntry = {
 
 export const patterns: PatternEntry[] = [
   {
-    slug: "agent-checkpoints",
-    name: "Agent Checkpoints",
-    seoTitle: "Patterns - Agent Checkpoints",
+    slug: "loop-checkpoints",
+    name: "Loop Checkpoints",
+    seoTitle: "Patterns - Loop Checkpoints",
     summary:
       "A behavioral design pattern that gives AI agents version control over their execution.",
-    href: "/patterns/agent-checkpoints",
+    href: "/patterns/loop-checkpoints",
   },
   {
     slug: "behavior-rules",

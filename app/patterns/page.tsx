@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     "behavior rules",
     "rule engine",
     "loop breakpoint",
-    "agent checkpoints",
+    "loop checkpoints",
     "version control",
     "agent loop",
     "AI agents",
