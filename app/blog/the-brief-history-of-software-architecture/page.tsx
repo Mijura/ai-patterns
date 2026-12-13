@@ -1539,7 +1539,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             </li>
             <li>
               <Link href="/patterns" className={textLink}>
-                Agentic Systems Design Patterns — Miodrag Vilotijević
+                Pattern Language for Agentic Systems — Miodrag Vilotijević
               </Link>
             </li>
           </ul>
