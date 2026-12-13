@@ -536,6 +536,13 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             Alexander&apos;s original philosophy.
           </p>
           <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/software-architecture-shaw-garlan.jpg"
+              alt="Software Architecture: Perspectives on an Emerging Discipline"
+              width={770}
+              height={1000}
+              className="mx-auto h-auto w-full max-w-sm rounded-lg"
+            />
             <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Software Architecture: Perspectives on an Emerging Discipline
