@@ -45,7 +45,7 @@ export const posts: Post[] = [
     image:
       "/blog/applying-domain-driven-design-to-agent-collaboration/thumbnail-og.png",
     imageAlt:
-      "Agent loop from user input through model inference to an agent response or tool calls",
+      "Agent loop: context preparation leads to an inference request, which either ends as a model answer or calls a tool that points back to the inference request",
     publishedAt: "2026-12-09T10:00:00.000Z",
   },
   {
