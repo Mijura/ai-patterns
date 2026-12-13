@@ -648,8 +648,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               <Image
                 src="/blog/the-brief-history-of-software-architecture/domain-driven-design.jpg"
                 alt="Domain-Driven Design: Tackling Complexity in the Heart of Software"
-                width={1200}
-                height={1200}
+                width={296}
+                height={391}
                 className="h-auto w-full rounded-lg"
               />
               <Image
