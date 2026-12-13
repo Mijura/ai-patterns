@@ -346,30 +346,32 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <SectionHeading id="1987-kent-beck-and-ward-cunningham">
             1987 — Kent Beck and Ward Cunningham
           </SectionHeading>
-          <figure className="my-8">
-            <Image
-              src="/blog/the-brief-history-of-software-architecture/kent-beck.jpg"
-              alt="Kent Beck"
-              width={606}
-              height={633}
-              className="mx-auto h-auto w-full max-w-sm rounded-lg"
-            />
-            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
-              Kent Beck
-            </figcaption>
-          </figure>
-          <figure className="my-8">
-            <Image
-              src="/blog/the-brief-history-of-software-architecture/ward-cunningham.jpg"
-              alt="Ward Cunningham"
-              width={1600}
-              height={1713}
-              className="mx-auto h-auto w-full max-w-sm rounded-lg"
-            />
-            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
-              Ward Cunningham
-            </figcaption>
-          </figure>
+          <div className="my-8 grid grid-cols-2 gap-4">
+            <figure>
+              <Image
+                src="/blog/the-brief-history-of-software-architecture/kent-beck.jpg"
+                alt="Kent Beck"
+                width={606}
+                height={633}
+                className="aspect-square h-auto w-full rounded-lg object-cover object-top"
+              />
+              <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+                Kent Beck
+              </figcaption>
+            </figure>
+            <figure>
+              <Image
+                src="/blog/the-brief-history-of-software-architecture/ward-cunningham.jpg"
+                alt="Ward Cunningham"
+                width={1600}
+                height={1713}
+                className="aspect-square h-auto w-full rounded-lg object-cover object-top"
+              />
+              <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+                Ward Cunningham
+              </figcaption>
+            </figure>
+          </div>
           <p className="mt-4">
             Kent Beck and Ward Cunningham were the pioneers who made the
             connection between Christopher Alexander&apos;s pattern language and
