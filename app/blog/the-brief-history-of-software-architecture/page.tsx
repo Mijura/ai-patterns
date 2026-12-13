@@ -1051,10 +1051,10 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             >
               she puts it
             </a>
-            , she started the x-Driven Design meme by accident. Many of the
-            names we use today, such as Test-Driven Development, Domain-Driven
-            Design and Behavior-Driven Development, follow the pattern she
-            introduced.
+            , she started the x-Driven meme by accident. Today we have more
+            Developments than Designs: Test-Driven Development, Behavior-Driven
+            Development and many other [anything]-Driven Developments follow the
+            pattern she introduced.
           </p>
           <p className="mt-4">
             Her work focuses on the responsibilities of objects, their
