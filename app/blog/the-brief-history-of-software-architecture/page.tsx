@@ -1120,9 +1120,22 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             decisions themselves.
           </p>
           <p className="mt-4">
-            Through tools, MCP servers and other interfaces, we can provide
-            agents with capabilities to connect, communicate, coordinate,
-            remember, recover their state and become aware of their environment.
+            Through tools, skills, MCP servers and other interfaces, we can
+            provide agents with capabilities to connect, communicate,
+            coordinate, remember, recover their state and become aware of their
+            environment.
+          </p>
+          <p className="mt-4">
+            This is the architecture of agent harnesses. But the abstractions
+            and the pattern language inside these tools and MCP servers will
+            remain just as important.
+          </p>
+          <p className="mt-4">
+            A good example is grep. Agents go far beyond the way humans use it,
+            constructing complex grep commands to find exactly what they need.
+            Similarly, connecting an AWS profile to an agent lets it deploy
+            infrastructure to the cloud at the speed of thought, composing
+            complex commands that would take a human hours to construct.
           </p>
           <p className="mt-4">
             Of course, we still need to establish boundaries, permissions and
