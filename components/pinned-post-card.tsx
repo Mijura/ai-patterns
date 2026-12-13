@@ -13,12 +13,12 @@ export function PinnedPostCard({ post }: { post: Post }) {
   return (
     <Link href={post.href} className="card-link group">
       <div className="flex items-center gap-4 sm:gap-5">
-        <div className="relative aspect-[1200/630] w-28 shrink-0 overflow-hidden rounded-[8px] bg-paper ring-1 ring-line transition group-hover:ring-[#4d4d57] sm:w-44">
+        <div className="relative aspect-[1200/630] w-36 shrink-0 overflow-hidden rounded-[8px] bg-paper ring-1 ring-line transition group-hover:ring-[#4d4d57] sm:w-64">
           <Image
             src={post.image}
             alt={post.imageAlt}
             fill
-            sizes="(min-width: 640px) 176px, 112px"
+            sizes="(min-width: 640px) 256px, 144px"
             className="object-cover transition duration-500 ease-out group-hover:scale-[1.04]"
           />
         </div>
