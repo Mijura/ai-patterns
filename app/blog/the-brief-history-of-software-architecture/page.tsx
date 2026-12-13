@@ -249,15 +249,15 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               <Image
                 src="/blog/the-brief-history-of-software-architecture/a-pattern-language.jpg"
                 alt="A Pattern Language, 1977"
-                width={1200}
-                height={1200}
+                width={258}
+                height={385}
                 className="h-auto w-full rounded-lg"
               />
               <Image
                 src="/blog/the-brief-history-of-software-architecture/the-timeless-way-of-building.jpg"
                 alt="The Timeless Way of Building"
-                width={768}
-                height={768}
+                width={257}
+                height={388}
                 className="h-auto w-full rounded-lg"
               />
               <Image
@@ -265,7 +265,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
                 alt="Christopher Alexander"
                 width={1600}
                 height={1062}
-                className="h-auto w-full rounded-lg"
+                className="aspect-[2/3] h-auto w-full rounded-lg object-cover object-[38%_center]"
               />
             </div>
           </figure>
