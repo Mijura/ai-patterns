@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BookCard } from "@/components/book-card";
 import { DiscordCommunity } from "@/components/discord-community";
 import { NewsletterForm } from "@/components/newsletter-form";
-import { PostCard } from "@/components/post-card";
+import { PinnedPostCard } from "@/components/pinned-post-card";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { WritingList } from "@/components/writing-list";
@@ -82,7 +82,7 @@ export default function Home() {
           className="scroll-mt-10 border-t border-line pt-10"
           aria-label={post.title}
         >
-          <PostCard post={post} />
+          <PinnedPostCard post={post} />
         </section>
       ))}
 
