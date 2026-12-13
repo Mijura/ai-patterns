@@ -11,10 +11,14 @@ export function WritingList() {
 
   return (
     <>
-      <ul className="mt-6 flex flex-col gap-3">
+      <ul className="mt-6 grid gap-3 sm:grid-cols-2">
         {items.map((post) => (
           <li key={post.slug}>
-            <PostCard post={post} />
+            <PostCard
+              post={post}
+              className="h-full"
+              sizes="(min-width: 1024px) 320px, (min-width: 640px) 50vw, 100vw"
+            />
           </li>
         ))}
       </ul>

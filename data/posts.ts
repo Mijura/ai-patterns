@@ -1,4 +1,4 @@
-export const POSTS_PER_PAGE = 3;
+export const POSTS_PER_PAGE = 2;
 
 export type Post = {
   slug: string;
