@@ -38,9 +38,99 @@ function SectionHeading({
   );
 }
 
+const KEYWORDS = [
+  "history of software architecture",
+  "software architecture history",
+  "history of design patterns",
+  "software design patterns",
+  "pattern language",
+  "A Pattern Language",
+  "Christopher Alexander",
+  "Christopher Alexander software",
+  "The Timeless Way of Building",
+  "The Nature of Order",
+  "Kent Beck",
+  "Ward Cunningham",
+  "Using Pattern Languages for Object-Oriented Programs",
+  "Hillside Group",
+  "PLoP",
+  "Gang of Four",
+  "Design Patterns: Elements of Reusable Object-Oriented Software",
+  "Pattern-Oriented Software Architecture",
+  "POSA",
+  "Mary Shaw and David Garlan",
+  "Martin Fowler",
+  "Patterns of Enterprise Application Architecture",
+  "Eric Evans",
+  "Domain-Driven Design",
+  "Ubiquitous Language",
+  "Enterprise Integration Patterns",
+  "Gregor Hohpe",
+  "Bobby Woolf",
+  "event-driven architecture",
+  "Chris Richardson",
+  "Microservices Patterns",
+  "microservice architecture pattern language",
+  "Rebecca Wirfs-Brock",
+  "Responsibility-Driven Design",
+  "The Value of Pattern Collections",
+  "Paul Geroski",
+  "The Evolution of New Markets",
+  "AI agent design patterns",
+  "agentic systems",
+  "pattern language for agentic systems",
+  "agent harness",
+];
+
+const BOOKS: [string, string, number][] = [
+  [
+    "A Pattern Language: Towns, Buildings, Construction",
+    "Christopher Alexander",
+    1977,
+  ],
+  ["The Timeless Way of Building", "Christopher Alexander", 1979],
+  ["Designing Object-Oriented Software", "Rebecca Wirfs-Brock", 1990],
+  [
+    "Design Patterns: Elements of Reusable Object-Oriented Software",
+    "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+    1994,
+  ],
+  [
+    "Pattern-Oriented Software Architecture: A System of Patterns",
+    "Frank Buschmann",
+    1996,
+  ],
+  [
+    "Software Architecture: Perspectives on an Emerging Discipline",
+    "Mary Shaw, David Garlan",
+    1996,
+  ],
+  ["The Nature of Order", "Christopher Alexander", 2002],
+  ["Patterns of Enterprise Application Architecture", "Martin Fowler", 2002],
+  [
+    "Object Design: Roles, Responsibilities, and Collaborations",
+    "Rebecca Wirfs-Brock, Alan McKean",
+    2002,
+  ],
+  [
+    "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+    "Eric Evans",
+    2003,
+  ],
+  ["Enterprise Integration Patterns", "Gregor Hohpe, Bobby Woolf", 2003],
+  ["The Evolution of New Markets", "Paul Geroski", 2003],
+  [
+    "Pattern-Oriented Software Architecture, Volume 4: A Pattern Language for Distributed Computing",
+    "Frank Buschmann, Kevlin Henney, Douglas C. Schmidt",
+    2007,
+  ],
+  ["Microservices Patterns", "Chris Richardson", 2018],
+];
+
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  keywords: KEYWORDS,
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   alternates: {
@@ -94,6 +184,21 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           image: `${site.url}${imageUrl}`,
           datePublished: post.publishedAt,
           dateModified: post.publishedAt,
+          keywords: KEYWORDS.join(", "),
+          about: [
+            { "@type": "Thing", name: "Software architecture" },
+            { "@type": "Thing", name: "Design patterns" },
+            { "@type": "Thing", name: "Pattern language" },
+            { "@type": "Person", name: "Christopher Alexander" },
+          ],
+          mentions: BOOKS.map(([name, author, year]) => ({
+            "@type": "Book",
+            name,
+            author: author
+              .split(", ")
+              .map((person) => ({ "@type": "Person", name: person })),
+            datePublished: String(year),
+          })),
           author: {
             "@type": "Person",
             name: site.name,
