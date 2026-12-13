@@ -3,10 +3,12 @@ import Link from "next/link";
 import { BookCard } from "@/components/book-card";
 import { DiscordCommunity } from "@/components/discord-community";
 import { NewsletterForm } from "@/components/newsletter-form";
+import { PostCard } from "@/components/post-card";
 import { SectionLabel } from "@/components/section-label";
 import { SiteFooter } from "@/components/site-footer";
 import { WritingList } from "@/components/writing-list";
 import { books } from "@/data/books";
+import { getPinnedPosts } from "@/data/posts";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -72,6 +74,17 @@ export default function Home() {
           .
         </p>
       </section>
+
+      {getPinnedPosts().map((post) => (
+        <section
+          key={post.slug}
+          id={post.slug}
+          className="scroll-mt-10 border-t border-line pt-10"
+          aria-label={post.title}
+        >
+          <PostCard post={post} />
+        </section>
+      ))}
 
       <DiscordCommunity />
 
