@@ -1236,11 +1236,22 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             remain just as important.
           </p>
           <p className="mt-4">
-            A good example is grep. Agents go far beyond the way humans use it,
+            The best example is code itself. Agents are powerful at generating
+            code because programming languages give them a coherent set of
+            abstractions to compose.
+          </p>
+          <p className="mt-4">
+            Another example is grep. Agents go far beyond the way humans use it,
             constructing complex grep commands to find exactly what they need.
             Similarly, connecting an AWS profile to an agent lets it deploy
             infrastructure to the cloud at the speed of thought, composing
             complex commands that would take a human hours to construct.
+          </p>
+          <p className="mt-4">
+            All three examples show that agents need a pattern language and the
+            right abstractions to shine. The better we abstract our MCP servers,
+            and the more coherent their language is, the more powerful agents
+            will become.
           </p>
           <p className="mt-4">
             Of course, we still need to establish boundaries, permissions and
