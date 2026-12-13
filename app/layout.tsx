@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { ImageLightbox } from "@/components/image-lightbox";
 import { JsonLd } from "@/components/json-ld";
 import { SiteColumns } from "@/components/site-columns";
 import { SiteHeader } from "@/components/site-header";
@@ -94,6 +95,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <SiteHeader />
           <SiteColumns>{children}</SiteColumns>
         </div>
+        <ImageLightbox />
         <Analytics />
       </body>
     </html>

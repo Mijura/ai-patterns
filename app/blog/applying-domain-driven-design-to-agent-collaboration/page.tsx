@@ -177,9 +177,9 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
           <figure className="my-8">
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/domain-driven-design.png"
-              alt="Cover of Domain-Driven Design by Eric Evans"
-              width={712}
-              height={1000}
+              alt="Line drawing of the cover of Domain-Driven Design by Eric Evans"
+              width={1120}
+              height={1512}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
           </figure>
@@ -276,8 +276,8 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/bounded-contexts.png"
               alt="Bounded contexts around AI coding: project planning, version control, account and billing, observability, and project deployment"
-              width={1024}
-              height={537}
+              width={1680}
+              height={910}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -347,8 +347,8 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/mozaik.png"
               alt="Mozaik: stop hardcoding agent collaboration, with download and npm badges"
-              width={1024}
-              height={572}
+              width={1680}
+              height={938}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -375,8 +375,8 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/mozaik-runtime.png"
               alt="The original Mozaik runtime splits into Mozaik Agent for loops and breakpoints and Mozaik Network for messaging across machines"
-              width={1024}
-              height={410}
+              width={1680}
+              height={686}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -420,8 +420,8 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/listen-to-domain-experts.png"
               alt="Listen To Domain Experts: human-in-the-loop, agent loop, loop engineering, and loop handoff"
-              width={1024}
-              height={572}
+              width={1680}
+              height={938}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -458,7 +458,7 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
               src="/blog/applying-domain-driven-design-to-agent-collaboration/agent-loop.png"
               alt="Agent loop: context preparation leads to an inference request, which either ends as a model answer or calls a tool that points back to the inference request"
               width={1680}
-              height={686}
+              height={462}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -500,8 +500,8 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/hronika.png"
               alt="Hronika homepage: undo for every step an agent takes, with a checkpoint timeline of inference and tool calls"
-              width={1024}
-              height={610}
+              width={1680}
+              height={1001}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -532,9 +532,9 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
           <figure className="my-8">
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/breakthrough.png"
-              alt="A sketch of refactoring over time, with a concept contour rising into a breakthrough when a new concept is realized"
-              width={1024}
-              height={639}
+              alt="A chart of refactoring over time: a concept contour slowly emerging in small steps, then a breakthrough when a new concept is realized"
+              width={1680}
+              height={1050}
               className="h-auto w-full rounded-lg"
             />
           </figure>
