@@ -7,6 +7,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
 import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
+import { FavoriteQuote } from "@/components/favorite-quote";
 
 const post = posts.find(
   (item) => item.slug === "visualizing-software-architecture-with-eventcatalog",
@@ -422,25 +423,11 @@ export default function VisualizingSoftwareArchitectureWithEventCatalog() {
             language, the use cases, the services, and the infrastructure are
             all in one place.
           </p>
-
-          <p className="mt-4">
-            I would end this article with the last sentence of Eric Evans’
-            book:
-          </p>
-
-          <blockquote className="mt-4 border-l border-line pl-5 italic text-ink">
-            “With tools and technology we already have, we can build much more
-            valuable systems than most projects today. We can write software
-            that is a pleasure to use and a pleasure to work on; software that
-            doesn’t box us in as it grows, but creates new opportunities and
-            continues to add value for its owners.”
-          </blockquote>
-          <p className="mt-3 pl-5 font-mono text-[11px] text-muted">
-            — Eric Evans, Domain-Driven Design
-          </p>
         </div>
 
-        <p className="mt-16">
+        <FavoriteQuote />
+
+        <p className="mt-10">
           <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
