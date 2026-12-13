@@ -8,6 +8,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
 import { patterns } from "@/data/patterns";
 import { site } from "@/lib/site";
+import { FavoriteQuote } from "@/components/favorite-quote";
 
 const entry = patterns.find((item) => item.slug === "behavior-rules")!;
 const TITLE = entry.name;
@@ -610,7 +611,9 @@ return await command.invoke(input)`}
           </p>
         </div>
 
-        <p className="mt-16">
+        <FavoriteQuote />
+
+        <p className="mt-10">
           <Link href="/patterns" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>

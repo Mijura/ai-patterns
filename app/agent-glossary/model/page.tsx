@@ -6,6 +6,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
 import { glossary } from "@/data/glossary";
 import { site } from "@/lib/site";
+import { FavoriteQuote } from "@/components/favorite-quote";
 
 const entry = glossary.find((item) => item.slug === "model")!;
 const TITLE = entry.term;
@@ -133,7 +134,9 @@ export default function ModelPage() {
           </p>
         </div>
 
-        <p className="mt-16">
+        <FavoriteQuote />
+
+        <p className="mt-10">
           <Link
             href="/agent-glossary"
             className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
