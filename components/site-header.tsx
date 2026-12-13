@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const links = [
   { href: "/agent-glossary", label: "Agent Glossary" },
-  { href: "/patterns", label: "Patterns" },
+  { href: "/patterns", label: "Pattern Language for Agentic Systems" },
   { href: "/#blog", label: "Blog" },
   { href: "/#books", label: "Books" },
 ];

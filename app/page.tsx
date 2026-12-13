@@ -59,7 +59,7 @@ export default function Home() {
         aria-labelledby="patterns-heading"
       >
         <SectionLabel id="patterns-heading" index="02">
-          Patterns
+          Pattern Language for Agentic Systems
         </SectionLabel>
         <p className="mt-3 max-w-xl text-[13px] text-muted italic">
           I&apos;m collecting design patterns for AI systems, and sharing them{" "}

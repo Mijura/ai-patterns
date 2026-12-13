@@ -7,15 +7,16 @@ import { SiteFooter } from "@/components/site-footer";
 import { patterns } from "@/data/patterns";
 import { site } from "@/lib/site";
 
-const TITLE = "Patterns";
-const DESCRIPTION =
-  "A growing collection of design patterns for AI systems.";
+const TITLE = "Pattern Language for Agentic Systems";
+const DESCRIPTION = "A growing collection of design patterns for AI systems.";
 const canonical = "/patterns";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
+    "pattern language for agentic systems",
+    "agentic systems",
     "AI system patterns",
     "design patterns",
     "LLM gateway",
@@ -75,7 +76,10 @@ export default function PatternsPage() {
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
-            { label: "Patterns", href: "/patterns" },
+            {
+              label: "Pattern Language for Agentic Systems",
+              href: "/patterns",
+            },
           ]}
         />
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">

@@ -123,7 +123,7 @@ export default function BehaviorRulesPage() {
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
-            { label: "Patterns", href: "/patterns" },
+            { label: "Pattern Language for Agentic Systems", href: "/patterns" },
             { label: TITLE, href: canonical },
           ]}
         />

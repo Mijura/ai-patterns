@@ -10,7 +10,7 @@ export const patterns: PatternEntry[] = [
   {
     slug: "loop-checkpoints",
     name: "Loop Checkpoints",
-    seoTitle: "Patterns - Loop Checkpoints",
+    seoTitle: "Pattern Language for Agentic Systems - Loop Checkpoints",
     summary:
       "A behavioral design pattern that gives AI agents version control over their execution.",
     href: "/patterns/loop-checkpoints",
@@ -18,7 +18,7 @@ export const patterns: PatternEntry[] = [
   {
     slug: "behavior-rules",
     name: "Behavior Rules",
-    seoTitle: "Patterns - Behavior Rules",
+    seoTitle: "Pattern Language for Agentic Systems - Behavior Rules",
     summary:
       "A behavioral design pattern that lets an AI agent switch between behaviors at runtime as its context changes.",
     href: "/patterns/behavior-rules",
@@ -26,7 +26,7 @@ export const patterns: PatternEntry[] = [
   {
     slug: "loop-breakpoint",
     name: "Loop Breakpoint",
-    seoTitle: "Patterns - Loop Breakpoint",
+    seoTitle: "Pattern Language for Agentic Systems - Loop Breakpoint",
     summary:
       "A behavioral design pattern for evaluating each instruction before an agent loop advances.",
     href: "/patterns/loop-breakpoint",
@@ -34,7 +34,7 @@ export const patterns: PatternEntry[] = [
   {
     slug: "multi-provider-llm-gateway",
     name: "Multi-provider LLM Gateway",
-    seoTitle: "Patterns - Multi-provider LLM Gateway",
+    seoTitle: "Pattern Language for Agentic Systems - Multi-provider LLM Gateway",
     summary:
       "An integration pattern that provides a uniform interface for invoking language models from different providers.",
     href: "/patterns/multi-provider-llm-gateway",
