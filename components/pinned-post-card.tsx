@@ -11,13 +11,13 @@ function formatDate(value: string) {
 
 export function PinnedPostCard({ post }: { post: Post }) {
   return (
-    <Link href={post.href} className="card-link group sm:w-[60%]">
+    <Link href={post.href} className="card-link group sm:w-2/3">
       <div className="relative aspect-[1200/630] w-full overflow-hidden rounded-[8px] bg-paper ring-1 ring-line transition group-hover:ring-[#4d4d57]">
         <Image
           src={post.image}
           alt={post.imageAlt}
           fill
-          sizes="(min-width: 1024px) 384px, (min-width: 640px) 60vw, 100vw"
+          sizes="(min-width: 1024px) 427px, (min-width: 640px) 67vw, 100vw"
           className="object-cover transition duration-500 ease-out group-hover:scale-[1.04]"
         />
       </div>
