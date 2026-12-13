@@ -555,6 +555,9 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             doesn’t box us in as it grows, but creates new opportunities and
             continues to add value for its owners.”
           </blockquote>
+          <p className="mt-3 pl-5 font-mono text-[11px] text-muted">
+            — Eric Evans, Domain-Driven Design
+          </p>
         </div>
 
         <p className="mt-16">

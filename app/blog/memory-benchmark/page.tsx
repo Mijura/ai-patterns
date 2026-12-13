@@ -8,6 +8,7 @@ import { Mermaid } from "@/components/mermaid";
 import { SiteFooter } from "@/components/site-footer";
 import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
+import { FavoriteQuote } from "@/components/favorite-quote";
 
 const post = posts.find((item) => item.slug === "memory-benchmark")!;
 const TITLE = post.title;
@@ -502,7 +503,9 @@ export default function MemoryBenchmark() {
           </ol>
         </div>
 
-        <p className="mt-16">
+        <FavoriteQuote />
+
+        <p className="mt-10">
           <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
