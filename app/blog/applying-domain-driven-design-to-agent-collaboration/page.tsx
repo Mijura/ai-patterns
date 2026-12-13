@@ -456,9 +456,9 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
           <figure className="my-8">
             <Image
               src="/blog/applying-domain-driven-design-to-agent-collaboration/agent-loop.png"
-              alt="Agent loop: user input leads to model inference, which returns an agent response or requests tool calls that feed back into inference"
-              width={1188}
-              height={450}
+              alt="Agent loop: context preparation leads to an inference request, which either ends as a model answer or calls a tool that points back to the inference request"
+              width={1632}
+              height={512}
               className="h-auto w-full rounded-lg"
             />
           </figure>
