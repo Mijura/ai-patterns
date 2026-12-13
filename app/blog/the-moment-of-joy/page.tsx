@@ -184,9 +184,9 @@ export default function TheMomentOfJoy() {
         <figure className="my-8">
           <Image
             src="/blog/the-moment-of-joy/filesystem.png"
-            alt="Tree view interface showing nested folders"
-            width={500}
-            height={500}
+            alt="Tree of nested folders and files: Documents with Work and Personal, Media with Photos and Music"
+            width={800}
+            height={1232}
             className="mx-auto h-auto w-full max-w-md rounded-lg"
           />
         </figure>
@@ -237,6 +237,16 @@ export default function TheMomentOfJoy() {
             when an idea in your head transforms into something real on the
             screen.
           </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/the-moment-of-joy/thumbnail-og.png"
+              alt="Nested squares imagined in dash-dot outline become a solid built form, with a spark of joy"
+              width={1200}
+              height={630}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
 
           <SectionHeading id="the-universal-joy">The Universal Joy</SectionHeading>
 

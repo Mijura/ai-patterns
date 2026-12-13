@@ -56,7 +56,7 @@ export const posts: Post[] = [
       "When does an AI agent actually need memory? I tested three agents on the same question to find out, and compared two ways of giving them memory: handing it over before every call, or letting the agent look things up itself.",
     image: "/blog/memory-benchmark/thumbnail-og.png",
     imageAlt:
-      "Accuracy chart showing no memory dropping to zero after 4k tokens",
+      "Accuracy chart over context size: preloaded and MCP memory stay high while no memory falls to zero after eviction",
     publishedAt: "2026-11-25T10:00:00.000Z",
   },
   {
@@ -67,7 +67,7 @@ export const posts: Post[] = [
       "How we went from a monolithic multi-agent runtime to an interruptible agent harness and a network connecting AI agents across machines.",
     image: "/blog/domain-distillation/thumbnail-og.png",
     imageAlt:
-      "One outlined panel dividing into two, with a breakpoint on a loop",
+      "A dense monolith of many concepts distilled into two clean domains, each keeping one essential concept",
     publishedAt: "2026-11-15T10:00:00.000Z",
   },
   {
@@ -76,7 +76,8 @@ export const posts: Post[] = [
     href: "/blog/we-all-look-the-same",
     description: "Vibe coding makes us faster — and more alike.",
     image: "/blog/we-all-look-the-same/thumbnail-og.png",
-    imageAlt: "We All Look the Same: The Side Effects of Vibe Coding",
+    imageAlt:
+      "A grid of identical products, with one opened under a lens to show the detailed systems under the hood",
     publishedAt: "2026-09-17T10:00:00.000Z",
   },
   {
@@ -86,7 +87,8 @@ export const posts: Post[] = [
     description:
       "The beauty of software is discovering concepts that were hidden.",
     image: "/blog/the-beauty-of-designing-software/thumbnail-og.png",
-    imageAlt: "The Beauty of Designing Software",
+    imageAlt:
+      "A viewfinder framing one coherent composition of shapes from a field of scattered ones",
     publishedAt: "2026-07-15T10:00:00.000Z",
   },
   {
@@ -95,9 +97,9 @@ export const posts: Post[] = [
     href: "/blog/genius-is-obsession",
     description:
       "He goes deeper into dominant design — and the world tells him to stop.",
-    image: "/blog/genius-is-obsession/chris-eubank.png",
+    image: "/blog/genius-is-obsession/thumbnail-og.png",
     imageAlt:
-      "Chris Eubank Sr mid-speech, hand raised, declaring with intensity",
+      "Technological trajectories: many experimental paths die out while a few converge on a dominant design",
     publishedAt: "2026-06-23T10:00:00.000Z",
   },
   {
@@ -106,7 +108,8 @@ export const posts: Post[] = [
     href: "/blog/the-moment-of-joy",
     description: "Every developer knows the euphoria of making something real.",
     image: "/blog/the-moment-of-joy/thumbnail-og.png",
-    imageAlt: "The Moment of Joy",
+    imageAlt:
+      "Nested squares imagined in dash-dot outline become a solid built form, with a spark of joy",
     publishedAt: "2025-08-03T00:00:00.000Z",
   },
 ];
