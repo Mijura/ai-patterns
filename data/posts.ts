@@ -12,6 +12,16 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "the-brief-history-of-software-architecture",
+    title: "The Brief History of Software Architecture",
+    href: "/blog/the-brief-history-of-software-architecture",
+    description:
+      "How Christopher Alexander's pattern language shaped software design, from the Gang of Four to Domain-Driven Design, microservices and AI agentic systems.",
+    image: "/blog/the-brief-history-of-software-architecture/thumbnail-og.jpg",
+    imageAlt: "Christopher Alexander, the architect behind A Pattern Language",
+    publishedAt: "2026-12-13T10:00:00.000Z",
+  },
+  {
     slug: "visualizing-software-architecture-with-eventcatalog",
     title: "Visualizing Software Architecture with EventCatalog",
     href: "/blog/visualizing-software-architecture-with-eventcatalog",
