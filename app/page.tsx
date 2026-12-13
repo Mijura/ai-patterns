@@ -35,56 +35,58 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="flex flex-col gap-16 lg:gap-20">
-      <section
-        id="glossary"
-        className="scroll-mt-10"
-        aria-labelledby="glossary-heading"
-      >
-        <SectionLabel id="glossary-heading" index="01">
-          Agent Glossary
-        </SectionLabel>
-        <p className="mt-3 max-w-xl text-[13px] text-muted italic">
-          I&apos;m collecting terms for AI systems, and sharing them{" "}
-          <Link
-            href="/agent-glossary"
-            className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
-          >
-            here
-          </Link>
-          .
-        </p>
-      </section>
-
-      <section
-        id="patterns"
-        className="scroll-mt-10 border-t border-line pt-10"
-        aria-labelledby="patterns-heading"
-      >
-        <SectionLabel id="patterns-heading" index="02">
-          Pattern Language for Agentic Systems
-        </SectionLabel>
-        <p className="mt-3 max-w-xl text-[13px] text-muted italic">
-          I&apos;m collecting design patterns for AI systems, and sharing them{" "}
-          <Link
-            href="/patterns"
-            className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
-          >
-            here
-          </Link>
-          .
-        </p>
-      </section>
-
-      {getPinnedPosts().map((post) => (
+      <div className="flex flex-col gap-8">
         <section
-          key={post.slug}
-          id={post.slug}
-          className="scroll-mt-10 border-t border-line pt-10"
-          aria-label={post.title}
+          id="glossary"
+          className="scroll-mt-10"
+          aria-labelledby="glossary-heading"
         >
-          <PinnedPostCard post={post} />
+          <SectionLabel id="glossary-heading" index="01">
+            Agent Glossary
+          </SectionLabel>
+          <p className="mt-3 max-w-xl text-[13px] text-muted italic">
+            I&apos;m collecting terms for AI systems, and sharing them{" "}
+            <Link
+              href="/agent-glossary"
+              className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+            >
+              here
+            </Link>
+            .
+          </p>
         </section>
-      ))}
+
+        <section
+          id="patterns"
+          className="scroll-mt-10 border-t border-line pt-8"
+          aria-labelledby="patterns-heading"
+        >
+          <SectionLabel id="patterns-heading" index="02">
+            Pattern Language for Agentic Systems
+          </SectionLabel>
+          <p className="mt-3 max-w-xl text-[13px] text-muted italic">
+            I&apos;m collecting design patterns for AI systems, and sharing them{" "}
+            <Link
+              href="/patterns"
+              className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+            >
+              here
+            </Link>
+            .
+          </p>
+        </section>
+
+        {getPinnedPosts().map((post) => (
+          <section
+            key={post.slug}
+            id={post.slug}
+            className="scroll-mt-10 border-t border-line pt-8"
+            aria-label={post.title}
+          >
+            <PinnedPostCard post={post} />
+          </section>
+        ))}
+      </div>
 
       <DiscordCommunity />
 
