@@ -1,31 +1,8 @@
 # A Pattern Language for Agentic Systems
 
-In 1977, the architect Christopher Alexander published _A Pattern Language_: 253 patterns describing recurring problems in building towns, houses and rooms, and how to solve them. His ideas went on to shape the way we design software, from the Gang of Four to Domain-Driven Design and microservices.
+In 1977, the architect Christopher Alexander published _A Pattern Language_, and his ideas went on to shape how we design software. I tell that story in [**The Brief History of Software Architecture**](https://www.miodragvilotijevic.com/blog/the-brief-history-of-software-architecture).
 
-I tell that story in [**The Brief History of Software Architecture**](https://www.miodragvilotijevic.com/blog/the-brief-history-of-software-architecture). It ends with a question: are we entering a new era of software architecture?
-
-I believe we are. For decades we built software for people. Now we are increasingly building software for AI agents. We are still working out the fundamental problems:
-
-- How should an agent loop be modeled?
-- How should agents communicate and coordinate their work?
-- How should agents persist and recover their state?
-- How should agents remember things across sessions?
-- How should agents become aware of changes in their environment?
-
-Engineers and companies are solving these problems in different ways, and a **dominant design** has not emerged yet. This repository is my attempt to help it emerge.
-
-## The idea
-
-A pattern describes a solution to a recurring problem in a particular context. A **pattern language** is a collection of interconnected patterns that guide us through the process of creation. A single pattern helps with one problem. A pattern language helps us build a coherent whole.
-
-Agents are powerful at writing code because programming languages give them a coherent set of abstractions to compose. I believe the same is true for the systems we build around them: the better our abstractions, and the more coherent their language, the more powerful agents become.
-
-So this project has two parts:
-
-1. **Agent Glossary**: a shared vocabulary. Before we can agree on patterns, we need to agree on what our words mean. This is the ubiquitous language of agentic systems.
-2. **Pattern Language for Agentic Systems**: recurring problems in agentic systems and the solutions to them. Some are new. Others adapt well-known software design patterns to agents.
-
-Both live on [miodragvilotijevic.com](https://www.miodragvilotijevic.com), and this repository holds the site's source.
+Today we are building software for AI agents, and its dominant design has not emerged yet. This project collects the recurring problems in agentic systems and their solutions, connected into one **pattern language**, together with a shared vocabulary: the **Agent Glossary**.
 
 ## Agent Glossary
 
@@ -65,22 +42,4 @@ Both live on [miodragvilotijevic.com](https://www.miodragvilotijevic.com), and t
 
 ## Join the movement
 
-Alexander believed that the people who live in a building must take part in designing it. Eric Evans taught us to listen to domain experts. A pattern language for agentic systems can't be written by one person either. It has to come from the people building these systems every day.
-
-If you build agents, harnesses, MCP servers or the infrastructure around them, I'd love your help:
-
-- **Propose a pattern.** Seen the same problem solved the same way more than once? [Open an issue](https://github.com/Mijura/miodragvilotijevic.com/issues/new) describing the problem, its context and the solution.
-- **Challenge a pattern.** Solved it differently, or seen a pattern fail? Tell me. Competing designs are how a dominant design emerges.
-- **Sharpen the glossary.** Suggest a term we are missing, or a better definition.
-- **Send a pull request.** Patterns live in [`data/patterns.ts`](data/patterns.ts) and [`app/patterns/`](app/patterns), and glossary terms in [`data/glossary.ts`](data/glossary.ts) and [`app/agent-glossary/`](app/agent-glossary).
-
-Almost fifty years after _A Pattern Language_, let's write the next one together.
-
-## Running the site locally
-
-```bash
-npm install
-npm run dev
-```
-
-Then open [http://localhost:3000](http://localhost:3000).
+A pattern language can't be written by one person. If you build agents, [open an issue](https://github.com/Mijura/miodragvilotijevic.com/issues/new) to propose or challenge a pattern, suggest a glossary term, or send a pull request.
