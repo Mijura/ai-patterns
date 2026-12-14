@@ -1552,14 +1552,15 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <figure className="my-8">
             <Image
               src="/blog/the-brief-history-of-software-architecture/sala-house.png"
-              alt="Drawing of the Sala House on a wooded hillside: a two-story block with striped bands, a tall striped tower behind it, a curved terrace wall in front and a small cube-shaped annex."
+              alt="AI-generated drawing of the Sala House on a wooded hillside: a two-story block with striped bands, a tall striped tower behind it, a curved terrace wall in front and a small cube-shaped annex."
               width={1680}
               height={1120}
               className="h-auto w-full rounded-lg"
             />
             <figcaption className="mt-3 text-center text-[13px] italic text-muted">
-              The Sala House, Albany, California (1984) — the first house
-              Christopher Alexander designed and built in the United States.
+              An AI-generated interpretation of the Sala House, Albany,
+              California (1984) — the first house Christopher Alexander
+              designed and built in the United States.
             </figcaption>
           </figure>
           <hr className="mt-14 border-line" />
