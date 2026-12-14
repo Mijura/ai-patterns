@@ -1341,6 +1341,11 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             different ways. We are still discovering the concepts, processes and
             abstractions that belong to this new discipline.
           </p>
+          <p className="mt-4">
+            But we are still waiting for a{" "}
+            <strong className="text-ink">dominant design</strong> in the space
+            of agent collaboration.
+          </p>
           <SectionHeading id="towards-a-pattern-language-for-agentic-systems">
             Towards a Pattern Language for Agentic Systems
           </SectionHeading>
