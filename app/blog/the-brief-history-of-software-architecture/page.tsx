@@ -1562,11 +1562,6 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               Christopher Alexander designed and built in the United States.
             </figcaption>
           </figure>
-          <p className="mt-4">
-            Almost fifty years after Christopher Alexander published{" "}
-            <em>A Pattern Language</em>, I believe his philosophy is more
-            relevant than ever.
-          </p>
           <hr className="mt-14 border-line" />
           <SectionHeading id="references">References</SectionHeading>
           <h3 id="books" className="mt-8 text-[15px] text-ink">
