@@ -334,12 +334,14 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               the room.
             </figcaption>
           </figure>
+          <blockquote className="mt-4 border-l border-line pl-5 italic text-ink">
+            &ldquo;An alcove is a small, partly enclosed space attached to a
+            larger room. It gives people a place to withdraw, to focus or to
+            talk quietly, while still being part of the overall space.&rdquo;
+          </blockquote>
           <p className="mt-4">
-            An alcove is a small, partly enclosed space attached to a larger
-            room. It gives people a place to withdraw, to focus or to talk
-            quietly, while still being part of the overall space. Neither the
-            room nor the alcove would work as well alone. The pattern lives in
-            the relationship between them.
+            Neither the room nor the alcove would work as well alone. The
+            pattern lives in the relationship between them.
           </p>
           <p className="mt-4">
             Alexander was also advocating for human-centered design. He believed
