@@ -1,6 +1,6 @@
 export function FavoriteQuote() {
   return (
-    <figure className="mt-16 border-t border-line pt-8">
+    <figure className="mt-10 border-t border-line pt-8">
       <blockquote className="border-l border-line pl-5 text-[15px] leading-relaxed italic text-ink">
         “With tools and technology we already have, we can build much more
         valuable systems than most projects today. We can write software that

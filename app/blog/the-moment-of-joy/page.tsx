@@ -279,13 +279,13 @@ export default function TheMomentOfJoy() {
           <SectionHeading id="this-is-why-were-building-jigjoy">This is why we&apos;re building JigJoy!</SectionHeading>
         </div>
 
-        <FavoriteQuote />
-
-        <p className="mt-10">
+        <p className="mt-16">
           <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>
+
+        <FavoriteQuote />
       </article>
 
       <NewsletterSignup />
