@@ -22,7 +22,7 @@ const textLink =
 const thumbnailUrl = "/patterns/multi-provider-llm-gateway/thumbnail.png";
 const thumbnailAlt =
   "A client sends an inference request to an LLM gateway, which routes it to OpenAI, Anthropic, or Gemini.";
-const imageUrl = "/patterns/multi-provider-llm-gateway/class-diagram.jpg";
+const imageUrl = "/patterns/multi-provider-llm-gateway/class-diagram.png";
 const imageAlt =
   "Class diagram of the multi-provider LLM gateway. DefaultInferenceRunner implements InferenceRunner, selects GenerativeModel instances, and validates requests with InferenceRequestValidator. Each GenerativeModel has one InferenceEndpoint. OpenAIResponses and AnthropicMessages implement InferenceEndpoint, which delegates translation to InferenceEndpointMapper.";
 
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: thumbnailUrl,
-        width: 1024,
-        height: 473,
+        width: 1680,
+        height: 778,
         alt: thumbnailAlt,
       },
     ],
@@ -133,8 +133,8 @@ export default function MultiProviderLlmGatewayPage() {
           <Image
             src={thumbnailUrl}
             alt={thumbnailAlt}
-            width={1024}
-            height={473}
+            width={1680}
+            height={778}
             priority
             className="h-auto w-full rounded-lg"
           />
@@ -184,8 +184,8 @@ export default function MultiProviderLlmGatewayPage() {
             <Image
               src={imageUrl}
               alt={imageAlt}
-              width={913}
-              height={1024}
+              width={1680}
+              height={1851}
               className="h-auto w-full rounded-lg"
             />
           </figure>

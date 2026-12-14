@@ -54,8 +54,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: thumbnailUrl,
-        width: 2080,
-        height: 964,
+        width: 1680,
+        height: 778,
         alt: thumbnailAlt,
       },
     ],
@@ -133,8 +133,8 @@ export default function LoopCheckpointsPage() {
           <Image
             src={thumbnailUrl}
             alt={thumbnailAlt}
-            width={2080}
-            height={964}
+            width={1680}
+            height={778}
             priority
             className="h-auto w-full min-w-[36rem] rounded-lg"
           />
@@ -280,8 +280,8 @@ export default function LoopCheckpointsPage() {
             <Image
               src={classDiagramUrl}
               alt={classDiagramAlt}
-              width={2160}
-              height={1520}
+              width={1680}
+              height={952}
               className="h-auto w-full rounded-lg"
             />
           </figure>

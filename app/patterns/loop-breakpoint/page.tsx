@@ -57,8 +57,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: thumbnailUrl,
-        width: 1398,
-        height: 348,
+        width: 1680,
+        height: 420,
         alt: thumbnailAlt,
       },
     ],
@@ -139,8 +139,8 @@ export default function LoopBreakpointPage() {
           <Image
             src={thumbnailUrl}
             alt={thumbnailAlt}
-            width={1398}
-            height={348}
+            width={1680}
+            height={420}
             priority
             className="h-auto w-full rounded-lg"
           />
@@ -302,8 +302,8 @@ export default function LoopBreakpointPage() {
             <Image
               src={classDiagramUrl}
               alt={classDiagramAlt}
-              width={1858}
-              height={2072}
+              width={1680}
+              height={1800}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -439,8 +439,8 @@ export default function LoopBreakpointPage() {
             <Image
               src={sequenceDiagramUrl}
               alt={sequenceDiagramAlt}
-              width={2124}
-              height={2162}
+              width={1680}
+              height={1775}
               className="h-auto w-full rounded-lg"
             />
           </figure>

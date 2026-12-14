@@ -58,8 +58,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: thumbnailUrl,
-        width: 1398,
-        height: 380,
+        width: 1680,
+        height: 462,
         alt: thumbnailAlt,
       },
     ],
@@ -205,8 +205,8 @@ export default function BehaviorRulesPage() {
             <Image
               src={classDiagramUrl}
               alt={classDiagramAlt}
-              width={1916}
-              height={1472}
+              width={1680}
+              height={1271}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -308,8 +308,8 @@ export default function BehaviorRulesPage() {
             <Image
               src={sequenceDiagramUrl}
               alt={sequenceDiagramAlt}
-              width={2626}
-              height={1764}
+              width={1680}
+              height={1313}
               className="h-auto w-full rounded-lg"
             />
           </figure>
