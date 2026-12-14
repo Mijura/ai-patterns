@@ -107,6 +107,11 @@ const BOOKS: [string, string, number][] = [
     1996,
   ],
   ["The Nature of Order", "Christopher Alexander", 2002],
+  [
+    "Pattern-Oriented Software Architecture, Volume 2: Patterns for Concurrent and Networked Objects",
+    "Douglas C. Schmidt, Michael Stal, Hans Rohnert, Frank Buschmann",
+    2000,
+  ],
   ["Patterns of Enterprise Application Architecture", "Martin Fowler", 2002],
   [
     "Object Design: Roles, Responsibilities, and Collaborations",
@@ -121,7 +126,17 @@ const BOOKS: [string, string, number][] = [
   ["Enterprise Integration Patterns", "Gregor Hohpe, Bobby Woolf", 2003],
   ["The Evolution of New Markets", "Paul Geroski", 2003],
   [
+    "Pattern-Oriented Software Architecture, Volume 3: Patterns for Resource Management",
+    "Michael Kircher, Prashant Jain",
+    2004,
+  ],
+  [
     "Pattern-Oriented Software Architecture, Volume 4: A Pattern Language for Distributed Computing",
+    "Frank Buschmann, Kevlin Henney, Douglas C. Schmidt",
+    2007,
+  ],
+  [
+    "Pattern-Oriented Software Architecture, Volume 5: On Patterns and Pattern Languages",
     "Frank Buschmann, Kevlin Henney, Douglas C. Schmidt",
     2007,
   ],
@@ -693,22 +708,39 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             This is where the concept of Ubiquitous Language comes from.
           </p>
           <p className="mt-4">
-            Evans introduced both tactical and strategic design patterns,
-            including:
+            To protect that model, Evans presented Layered Architecture as a way
+            to isolate the domain from the application and infrastructure
+            layers. A lower layer should never address the layers above it.
+            Later, the Onion Architecture made this idea explicit by placing the
+            domain at the center, so that every dependency points inward.
           </p>
-          <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
-            <li>Entity</li>
-            <li>Value Object</li>
-            <li>Aggregate</li>
-            <li>Repository</li>
-            <li>Domain Service</li>
-            <li>Bounded Context</li>
-            <li>Context Map</li>
-            <li>Core Domain</li>
-          </ul>
+          <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/onion-architecture.png"
+              alt="Onion architecture: the domain at the center, surrounded by the application layer and then the infrastructure layer. Dependencies point inward."
+              width={1680}
+              height={952}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
           <p className="mt-4">
-            But reducing Domain-Driven Design to these patterns would mean
-            missing the most important part of his philosophy.
+            With this philosophy, we separate our understanding of the domain
+            from everything else. The domain layer becomes a mirror of what our
+            system is capable of.
+          </p>
+          <p className="mt-4">
+            The most challenging part for developers is to respect this
+            separation while keeping the domain model rich and the system whole
+            and <strong className="text-ink">coherent</strong>. Coherence is
+            what brings harmony to a system. It makes the layers feel like one
+            system rather than code separated into folders on disk.
+          </p>
+          <p className="mt-4">
+            A common anti-pattern is to separate the layers mechanically on the
+            file system and end up with an anemic domain model: objects that
+            only hold data, while all the behavior lives somewhere else. The
+            folders follow the architecture, but the richness and coherence of
+            the model are lost.
           </p>
           <p className="mt-4">
             <strong className="text-ink">
@@ -871,8 +903,44 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             </a>
             .
           </p>
+          <SectionHeading id="2005-alistair-cockburn-and-hexagonal-architecture">
+            2005 — Alistair Cockburn and Hexagonal Architecture
+          </SectionHeading>
+          <p className="mt-4">
+            In 2005, Alistair Cockburn described{" "}
+            <a
+              href="https://alistair.cockburn.us/hexagonal-architecture/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={textLink}
+            >
+              Hexagonal Architecture
+            </a>
+            , also known as Ports and Adapters. The application talks to the
+            outside world only through ports, and adapters translate between
+            those ports and concrete technologies such as a user interface, a
+            database or a test harness. This makes the system modular: we can
+            test the application without its real infrastructure and move it to
+            a new technology or architecture by replacing adapters, not the
+            core.
+          </p>
+          <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/hexagonal-architecture.png"
+              alt="Hexagonal architecture: the application at the center exposes ports. Adapters connect those ports to a web UI and tests on the driving side, and to a database and an LLM provider on the driven side."
+              width={1680}
+              height={1064}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+          <p className="mt-4">
+            Hexagonal Architecture is especially powerful in combination with
+            Evans&apos;s Layered Architecture. Ports and adapters keep
+            technology at the edges, while layers keep the domain isolated
+            inside the application.
+          </p>
           <SectionHeading id="2007-a-pattern-language-for-distributed-computing">
-            2007 — A Pattern Language for Distributed Computing
+            2007 — The POSA series and pattern languages
           </SectionHeading>
           <figure className="my-8">
             <Image
@@ -899,13 +967,53 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             communication, resource management and coordination.
           </p>
           <p className="mt-4">
-            The fourth volume of POSA brought together interconnected patterns
-            for designing distributed software systems.
+            The first POSA volume from 1996 grew into a series of five books.
+            Each one added something important to how we think about patterns:
           </p>
+          <ul className="mt-4 list-disc space-y-3 pl-5 marker:text-muted">
+            <li>
+              <span className="text-ink">
+                Volume 1 — A System of Patterns (1996).
+              </span>{" "}
+              Organized patterns by level of abstraction: architectural
+              patterns, design patterns and idioms.
+            </li>
+            <li>
+              <span className="text-ink">
+                Volume 2 — Patterns for Concurrent and Networked Objects (2000).
+              </span>{" "}
+              Captured patterns for event handling, concurrency and
+              synchronization, such as Reactor, Proactor, Active Object and
+              Leader/Followers.
+            </li>
+            <li>
+              <span className="text-ink">
+                Volume 3 — Patterns for Resource Management (2004).
+              </span>{" "}
+              Described how resources are acquired, managed and released, with
+              patterns such as Lookup, Pooling, Caching, Leasing and Evictor.
+            </li>
+            <li>
+              <span className="text-ink">
+                Volume 4 — A Pattern Language for Distributed Computing (2007).
+              </span>{" "}
+              Connected patterns from many sources into one pattern language for
+              designing distributed systems.
+            </li>
+            <li>
+              <span className="text-ink">
+                Volume 5 — On Patterns and Pattern Languages (2007).
+              </span>{" "}
+              Stepped back to examine what patterns are and how they relate to
+              each other.
+            </li>
+          </ul>
           <p className="mt-4">
-            I find the title particularly interesting because it explicitly
-            refers to a <em>pattern language</em>, returning to the terminology
-            introduced by Christopher Alexander thirty years earlier.
+            The fourth volume brought back Alexander&apos;s term{" "}
+            <em>pattern language</em>, and the fifth showed that patterns relate
+            in more ways than collections and languages: some complement each
+            other, and some compound into larger structures that act as a single
+            pattern.
           </p>
           <SectionHeading id="2018-chris-richardson-and-microservices">
             2018 — Chris Richardson and microservices
@@ -975,19 +1083,6 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             Transactional Outbox. Since messages can be delivered more than
             once, we might also need an Idempotent Consumer.
           </p>
-          <figure className="my-8">
-            <Image
-              src="/blog/the-brief-history-of-software-architecture/microservice-pattern-language.jpg"
-              alt="The Microservice Architecture Pattern Language diagram"
-              width={1600}
-              height={1245}
-              className="h-auto w-full rounded-lg"
-            />
-            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
-              The Microservice Architecture Pattern Language by Chris
-              Richardson.
-            </figcaption>
-          </figure>
           <p className="mt-4">
             This is a good example of what distinguishes a pattern language from
             a pattern catalog.
@@ -997,6 +1092,27 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             another problem that can be addressed by applying a different
             pattern.
           </p>
+          <p className="mt-4">
+            The Saga is, in my opinion, one of the most important patterns in
+            microservice systems. Its idea is older than microservices. Hector
+            Garcia-Molina and Kenneth Salem introduced it in their 1987 paper{" "}
+            <em>Sagas</em>, as a way to split a long-lived transaction into a
+            sequence of local transactions. If one step fails, compensating
+            transactions undo the steps that already completed.
+          </p>
+          <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/saga.png"
+              alt="A Saga for placing an order. Local transactions run in sequence across services: create order, reserve credit, schedule delivery, approve order. Scheduling delivery fails, so compensating transactions run in reverse: release credit, then reject order."
+              width={1680}
+              height={658}
+              className="h-auto w-full rounded-lg"
+            />
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+              A Saga: when one local transaction fails, compensating
+              transactions undo the completed steps.
+            </figcaption>
+          </figure>
           <p className="mt-4">
             Richardson continues to document and evolve his{" "}
             <a
@@ -1065,6 +1181,16 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             and{" "}
             <em>Object Design: Roles, Responsibilities, and Collaborations</em>,
             published in 2002.
+          </p>
+          <p className="mt-4">
+            <strong className="text-ink">
+              I find Responsibility-Driven Design a perfect companion to
+              Domain-Driven Design.
+            </strong>{" "}
+            By constantly asking what each object, each part of the system and
+            the system as a whole is responsible for, we keep the domain model
+            rich and coherent. It is one of the most valuable tools I know for
+            tackling complexity.
           </p>
           <p className="mt-4">
             Decades later, she is still actively contributing to the software
@@ -1142,6 +1268,48 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             Over time, the market starts consolidating around certain designs.
             Common abstractions emerge, uncertainty decreases and companies
             start building on top of established foundations.
+          </p>
+          <p className="mt-4">
+            This is the moment Geroski calls the emergence of a{" "}
+            <strong className="text-ink">dominant design</strong>. And a
+            dominant design does more than settle a technology.{" "}
+            <strong className="text-ink">
+              It creates a new market category.
+            </strong>{" "}
+            Before it, there are only experiments: many firms, many shapes, no
+            shared name. After it, customers know what to ask for, and a whole
+            market grows around it.
+          </p>
+          <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/dominant-design.png"
+              alt="Geroski's curve: the number of firms rises during entry and peaks when a dominant design emerges, then falls during the shakeout, while the market size grows into a new market category."
+              width={1680}
+              height={1008}
+              className="h-auto w-full rounded-lg"
+            />
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+              Geroski Curve — The rise of dominant design.
+            </figcaption>
+          </figure>
+          <p className="mt-4">
+            <strong className="text-ink">
+              I believe Domain-Driven Design is the ultimate playbook for
+              category design.
+            </strong>{" "}
+            To me, there is a hidden connection between Geroski&apos;s dominant
+            design and Eric Evans&apos;s{" "}
+            <Link
+              href="/blog/applying-domain-driven-design-to-agent-collaboration"
+              className={textLink}
+            >
+              breakthrough
+            </Link>
+            . Both are moments when a new concept suddenly brings order to
+            something that was searching for its form. Evans puts the emphasis
+            on a team&apos;s unique understanding of the domain and on a unique
+            language to express it. That same language eventually becomes the
+            one a market uses to name the category.
           </p>
           <p className="mt-4">
             I believe we are currently experiencing something similar in the AI
@@ -1365,6 +1533,17 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
                   </td>
                 </tr>
                 <tr className="border-b border-line/50">
+                  <td className="py-2 pr-4 align-top">2000</td>
+                  <td className="py-2 pr-4 align-top">
+                    Douglas C. Schmidt, Michael Stal, Hans Rohnert, Frank
+                    Buschmann
+                  </td>
+                  <td className="py-2 pr-4 align-top">
+                    Pattern-Oriented Software Architecture, Volume 2: Patterns
+                    for Concurrent and Networked Objects
+                  </td>
+                </tr>
+                <tr className="border-b border-line/50">
                   <td className="py-2 pr-4 align-top">2002–2005</td>
                   <td className="py-2 pr-4 align-top">Christopher Alexander</td>
                   <td className="py-2 pr-4 align-top">
@@ -1412,12 +1591,32 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
                   </td>
                 </tr>
                 <tr className="border-b border-line/50">
+                  <td className="py-2 pr-4 align-top">2004</td>
+                  <td className="py-2 pr-4 align-top">
+                    Michael Kircher, Prashant Jain
+                  </td>
+                  <td className="py-2 pr-4 align-top">
+                    Pattern-Oriented Software Architecture, Volume 3: Patterns
+                    for Resource Management
+                  </td>
+                </tr>
+                <tr className="border-b border-line/50">
                   <td className="py-2 pr-4 align-top">2007</td>
                   <td className="py-2 pr-4 align-top">
                     Frank Buschmann, Kevlin Henney, Douglas C. Schmidt
                   </td>
                   <td className="py-2 pr-4 align-top">
                     A Pattern Language for Distributed Computing
+                  </td>
+                </tr>
+                <tr className="border-b border-line/50">
+                  <td className="py-2 pr-4 align-top">2007</td>
+                  <td className="py-2 pr-4 align-top">
+                    Frank Buschmann, Kevlin Henney, Douglas C. Schmidt
+                  </td>
+                  <td className="py-2 pr-4 align-top">
+                    Pattern-Oriented Software Architecture, Volume 5: On
+                    Patterns and Pattern Languages
                   </td>
                 </tr>
                 <tr className="border-b border-line/50">
@@ -1449,6 +1648,17 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               </a>
             </li>
             <li>
+              Hector Garcia-Molina and Kenneth Salem (1987) —{" "}
+              <a
+                href="https://doi.org/10.1145/38713.38742"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={textLink}
+              >
+                Sagas
+              </a>
+            </li>
+            <li>
               Doug Lea (1993) —{" "}
               <a
                 href="https://www.patternlanguage.com/bios/douglea.htm"
@@ -1470,6 +1680,17 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               >
                 The Origins of Pattern Theory, the Future of the Theory, and the
                 Generation of a Living World
+              </a>
+            </li>
+            <li>
+              Alistair Cockburn (2005) —{" "}
+              <a
+                href="https://alistair.cockburn.us/hexagonal-architecture/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={textLink}
+              >
+                Hexagonal Architecture
               </a>
             </li>
             <li>
