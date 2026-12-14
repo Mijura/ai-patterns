@@ -4,6 +4,7 @@ export type PatternEntry = {
   seoTitle: string;
   summary: string;
   href: string;
+  byAuthor?: boolean;
 };
 
 export const patterns: PatternEntry[] = [
@@ -14,6 +15,7 @@ export const patterns: PatternEntry[] = [
     summary:
       "A behavioral design pattern that gives AI agents version control over their execution.",
     href: "/patterns/loop-checkpoints",
+    byAuthor: true,
   },
   {
     slug: "behavior-rules",
@@ -22,6 +24,7 @@ export const patterns: PatternEntry[] = [
     summary:
       "A behavioral design pattern that lets an AI agent switch between behaviors at runtime as its context changes.",
     href: "/patterns/behavior-rules",
+    byAuthor: true,
   },
   {
     slug: "loop-breakpoint",
@@ -30,6 +33,7 @@ export const patterns: PatternEntry[] = [
     summary:
       "A behavioral design pattern for evaluating each instruction before an agent loop advances.",
     href: "/patterns/loop-breakpoint",
+    byAuthor: true,
   },
   {
     slug: "multi-provider-llm-gateway",

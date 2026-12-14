@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { AuthorTag } from "@/components/author-tag";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { CodeBlock } from "@/components/code-block";
 import { JsonLd } from "@/components/json-ld";
@@ -130,6 +131,7 @@ export default function LoopBreakpointPage() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
+        <AuthorTag className="mt-4" />
         <p className="mt-6 text-[13px] text-muted italic">
           A behavioral design pattern for evaluating each instruction before an
           agent loop advances.
