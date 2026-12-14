@@ -13,7 +13,7 @@ const entry = glossary.find((item) => item.slug === "agent-loop")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
-const imageUrl = "/agent-glossary/agent-loop/agent-loop.jpg";
+const imageUrl = "/agent-glossary/agent-loop/agent-loop.png";
 const imageAlt =
   "Diagram of an agent loop: context preparation leads to model inference, which either returns an agent response when done or requests tool calls. Tool results are appended to the context for the next cycle.";
 
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: imageUrl,
-        width: 1024,
-        height: 452,
+        width: 1680,
+        height: 700,
         alt: imageAlt,
       },
     ],
@@ -103,8 +103,8 @@ export default function AgentLoopPage() {
             <Image
               src={imageUrl}
               alt={imageAlt}
-              width={1024}
-              height={452}
+              width={1680}
+              height={700}
               className="h-auto w-full rounded-lg"
             />
           </figure>
