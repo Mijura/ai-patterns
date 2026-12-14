@@ -763,13 +763,13 @@ await hronika.undo("coding-agent")`}
           </p>
         </div>
 
-        <FavoriteQuote />
-
-        <p className="mt-10">
+        <p className="mt-16">
           <Link href="/patterns" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>
+
+        <FavoriteQuote />
       </article>
 
       <NewsletterSignup />

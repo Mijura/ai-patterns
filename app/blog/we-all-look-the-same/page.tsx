@@ -237,13 +237,13 @@ export default function WeAllLookTheSame() {
           </p>
         </div>
 
-        <FavoriteQuote />
-
-        <p className="mt-10">
+        <p className="mt-16">
           <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>
+
+        <FavoriteQuote />
       </article>
 
       <NewsletterSignup />

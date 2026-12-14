@@ -205,9 +205,7 @@ export default function ContextItemsPage() {
           </ul>
         </div>
 
-        <FavoriteQuote />
-
-        <p className="mt-10">
+        <p className="mt-16">
           <Link
             href="/agent-glossary"
             className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
@@ -215,6 +213,8 @@ export default function ContextItemsPage() {
             Back to the glossary
           </Link>
         </p>
+
+        <FavoriteQuote />
       </article>
 
       <NewsletterSignup />

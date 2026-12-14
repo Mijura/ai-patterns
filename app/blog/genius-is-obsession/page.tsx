@@ -296,13 +296,13 @@ export default function GeniusIsObsession() {
           <p className="mt-4">And he has not stopped.</p>
         </div>
 
-        <FavoriteQuote />
-
-        <p className="mt-10">
+        <p className="mt-16">
           <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>
+
+        <FavoriteQuote />
       </article>
 
       <NewsletterSignup />
