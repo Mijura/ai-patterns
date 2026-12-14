@@ -202,6 +202,16 @@ export default function GeniusIsObsession() {
             product, but as a field still searching for its form.
           </p>
 
+          <figure className="my-8">
+            <Image
+              src="/blog/genius-is-obsession/thumbnail-og.png"
+              alt="Technological trajectories: many experimental paths die out while a few converge on a dominant design"
+              width={1200}
+              height={630}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
+
           <p className="mt-4">
             LLMs had already become a dominant technological design. That much
             was clear. But the dominant design for how autonomous systems would
