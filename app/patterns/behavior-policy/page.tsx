@@ -11,20 +11,20 @@ import { patterns } from "@/data/patterns";
 import { site } from "@/lib/site";
 import { FavoriteQuote } from "@/components/favorite-quote";
 
-const entry = patterns.find((item) => item.slug === "behavior-rules")!;
+const entry = patterns.find((item) => item.slug === "behavior-policy")!;
 const TITLE = entry.name;
 const DESCRIPTION = entry.summary;
 const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/patterns/behavior-rules/thumbnail.png";
+const thumbnailUrl = "/patterns/behavior-policy/thumbnail.png";
 const thumbnailAlt =
   "An event and a policy of behaviors are evaluated into a command. Rules can be added to or removed from the policy.";
-const classDiagramUrl = "/patterns/behavior-rules/class-diagram.png";
+const classDiagramUrl = "/patterns/behavior-policy/class-diagram.png";
 const classDiagramAlt =
-  "Class diagram of the Behavior Rules pattern. An agent evaluates a policy with the current context. The policy contains behavior rules, and each rule refers to a condition, an input resolver, and a command.";
-const sequenceDiagramUrl = "/patterns/behavior-rules/sequence-diagram.png";
+  "Class diagram of the Behavior Policy pattern. An agent evaluates a policy with the current context. The policy contains behavior rules, and each rule refers to a condition, an input resolver, and a command.";
+const sequenceDiagramUrl = "/patterns/behavior-policy/sequence-diagram.png";
 const sequenceDiagramAlt =
   "Sequence diagram of an edit policy. The agent harness asks the rule engine to apply the policy. The engine tests conditions, resolves edit input, invokes a command, and returns a directive. When the file revision matches, the harness applies the edit. When the file has changed, the harness rereads it and applies the policy again.";
 
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
   description: DESCRIPTION,
   keywords: [
-    "behavior rules",
+    "behavior policy",
     "rule engine",
     "agent behavior",
     "policy",
@@ -102,7 +102,7 @@ function InlineCode({ children }: { children: React.ReactNode }) {
   return <code className="font-mono text-[13px] text-ink">{children}</code>;
 }
 
-export default function BehaviorRulesPage() {
+export default function BehaviorPolicyPage() {
   return (
     <>
       <JsonLd
@@ -125,7 +125,10 @@ export default function BehaviorRulesPage() {
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
-            { label: "Pattern Language for Agentic Systems", href: "/patterns" },
+            {
+              label: "Pattern Language for Agentic Systems",
+              href: "/patterns",
+            },
             { label: TITLE, href: canonical },
           ]}
         />
@@ -541,8 +544,8 @@ return await command.invoke(input)`}
 
           <SectionHeading id="applicability">Applicability</SectionHeading>
           <p className="mt-4">
-            Use Behavior Rules when the same agent should respond differently at
-            the same decision point depending on what has happened during
+            Use Behavior Policy when the same agent should respond differently
+            at the same decision point depending on what has happened during
             execution. Typical cases include a coding agent coordinating edits
             with peers, a research agent seeking another source when evidence
             conflicts, and a support agent requesting human review when a
@@ -565,7 +568,7 @@ return await command.invoke(input)`}
                 </Link>
                 .
               </span>{" "}
-              Exposes a pending instruction before it executes. Behavior Rules
+              Exposes a pending instruction before it executes. Behavior Policy
               can use that boundary to decide how the agent should respond.
             </li>
             <li>
@@ -583,7 +586,7 @@ return await command.invoke(input)`}
           <SectionHeading id="conclusion">Conclusion</SectionHeading>
           <p className="mt-4">
             A coding agent can prepare a valid edit and still need to reconsider
-            it by the time it writes. Behavior Rules gives that change of mind
+            it by the time it writes. Behavior Policy gives that change of mind
             an explicit place in the design. The developer defines the
             situations the agent recognizes and the actions available to it. As
             the task unfolds, the agent evaluates those rules again and changes

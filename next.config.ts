@@ -36,12 +36,18 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/blog/visualizing-hronika-architecture-with-eventcatalog",
-        destination: "/blog/visualizing-software-architecture-with-eventcatalog",
+        destination:
+          "/blog/visualizing-software-architecture-with-eventcatalog",
         permanent: true,
       },
       {
         source: "/patterns/agent-checkpoints",
         destination: "/patterns/loop-checkpoints",
+        permanent: true,
+      },
+      {
+        source: "/patterns/behavior-rules",
+        destination: "/patterns/behavior-policy",
         permanent: true,
       },
     ];

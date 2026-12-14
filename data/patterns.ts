@@ -18,12 +18,12 @@ export const patterns: PatternEntry[] = [
     byAuthor: true,
   },
   {
-    slug: "behavior-rules",
-    name: "Behavior Rules",
-    seoTitle: "Pattern Language for Agentic Systems - Behavior Rules",
+    slug: "behavior-policy",
+    name: "Behavior Policy",
+    seoTitle: "Pattern Language for Agentic Systems - Behavior Policy",
     summary:
       "A behavioral design pattern that lets an AI agent switch between behaviors at runtime as its context changes.",
-    href: "/patterns/behavior-rules",
+    href: "/patterns/behavior-policy",
     byAuthor: true,
   },
   {

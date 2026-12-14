@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     "AI system patterns",
     "design patterns",
     "LLM gateway",
-    "behavior rules",
+    "behavior policy",
     "rule engine",
     "loop breakpoint",
     "loop checkpoints",

@@ -1425,8 +1425,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               execution.
             </li>
             <li>
-              <Link href="/patterns/behavior-rules" className={textLink}>
-                Behavior Rules
+              <Link href="/patterns/behavior-policy" className={textLink}>
+                Behavior Policy
               </Link>{" "}
               — enabling agents to change their behavior at runtime.
             </li>
