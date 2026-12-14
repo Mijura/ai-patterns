@@ -336,8 +336,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </figure>
           <blockquote className="mt-4 border-l border-line pl-5 italic text-ink">
             &ldquo;An alcove is a small, partly enclosed space attached to a
-            larger room. It gives people a place to withdraw, to focus or to
-            talk quietly, while still being part of the overall space.&rdquo;
+            larger room. It gives people a place to withdraw, focus or talk
+            quietly, while still being part of the overall space.&rdquo;
           </blockquote>
           <p className="mt-4">
             Neither the room nor the alcove would work as well alone. The
