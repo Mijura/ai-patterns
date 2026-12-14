@@ -90,10 +90,10 @@ export default function ContextPage() {
 
           <figure className="my-10">
             <Image
-              src="/agent-glossary/context/llm-context.jpg"
+              src="/agent-glossary/context/llm-context.png"
               alt="Diagram of LLM context: system prompt, user prompt, function call, function call output, reasoning, and assistant message, grouped into developer-provided and model-generated items."
-              width={1024}
-              height={642}
+              width={1680}
+              height={960}
               className="h-auto w-full rounded-lg"
             />
           </figure>

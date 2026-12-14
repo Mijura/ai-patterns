@@ -13,7 +13,7 @@ const entry = glossary.find((item) => item.slug === "tool-call")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
-const imageUrl = "/agent-glossary/tool-call/tool-call.jpg";
+const imageUrl = "/agent-glossary/tool-call/tool-call.png";
 const imageAlt =
   "Diagram of a tool call: the client sends an inference request to the LLM, and the LLM returns a tool call directive to the client.";
 
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: imageUrl,
-        width: 1024,
-        height: 613,
+        width: 1680,
+        height: 532,
         alt: imageAlt,
       },
     ],
@@ -107,8 +107,8 @@ export default function ToolCallPage() {
             <Image
               src={imageUrl}
               alt={imageAlt}
-              width={1024}
-              height={613}
+              width={1680}
+              height={532}
               className="h-auto w-full rounded-lg"
             />
           </figure>

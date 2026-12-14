@@ -113,8 +113,8 @@ export default function ContextWindowPage() {
             <Image
               src={imageUrl}
               alt={imageAlt}
-              width={1024}
-              height={743}
+              width={1680}
+              height={1092}
               className="h-auto w-full rounded-lg"
             />
           </figure>
