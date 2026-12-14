@@ -318,6 +318,35 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             creation.
           </p>
           <p className="mt-4">
+            One of my favorite examples is the{" "}
+            <strong className="text-ink">Alcove</strong> pattern.
+          </p>
+          <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/alcove.png"
+              alt="Floor plan of a living room with a fireplace, sofa and armchairs, and a small alcove attached through an arch, holding a table with chairs beneath a window."
+              width={1680}
+              height={960}
+              className="h-auto w-full rounded-lg"
+            />
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+              Alcoves — a small space to withdraw to, while still being part of
+              the room.
+            </figcaption>
+          </figure>
+          <p className="mt-4">
+            An alcove is a small, partly enclosed space attached to a larger
+            room. It gives people a place to withdraw, to focus or to talk
+            quietly, while still being part of the overall space. Neither the
+            room nor the alcove would work as well alone. The pattern lives in
+            the relationship between them.
+          </p>
+          <p className="mt-4">
+            Alexander was also advocating for human-centered design. He believed
+            that the people who live in a building must participate in designing
+            it, because they know best how they will use it.
+          </p>
+          <p className="mt-4">
             Alexander further explained his philosophy in{" "}
             <em>The Timeless Way of Building</em>, published in 1979.
           </p>
@@ -1489,6 +1518,48 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             with them, an opportunity to discover an entirely new language of
             patterns.
           </p>
+          <SectionHeading id="conclusion">Conclusion</SectionHeading>
+          <p className="mt-4">
+            Alexander believed that the people who live in a building must
+            participate in designing it. Eric Evans brought a similar idea to
+            software: listen to domain experts. But he also recognized that we
+            will sometimes encounter experts with different views of the same
+            domain.
+          </p>
+          <p className="mt-4">
+            This is very close to the competing technological trajectories Paul
+            Geroski described. And both of them arrived at the same conclusion:
+            as creators of a market or of a piece of software, we have to make a
+            decision about which design wins.
+          </p>
+          <p className="mt-4">
+            <strong className="text-ink">
+              AI brings us a big opportunity to close the gap that has always
+              stood between us and domain experts.
+            </strong>{" "}
+            Large language models already carry the knowledge of domain experts
+            across almost every field.
+          </p>
+          <p className="mt-4">
+            And as AI technology advances further and finds its way into
+            hardware design and 3D printing, I believe it will one day enable
+            Alexander&apos;s vision: the people who live in a building designing
+            beautiful architecture themselves, guided by the principles of
+            Christopher Alexander and Eric Evans.
+          </p>
+          <figure className="my-8">
+            <Image
+              src="/blog/the-brief-history-of-software-architecture/sala-house.png"
+              alt="Drawing of the Sala House on a wooded hillside: a two-story block with striped bands, a tall striped tower behind it, a curved terrace wall in front and a small cube-shaped annex."
+              width={1680}
+              height={1120}
+              className="h-auto w-full rounded-lg"
+            />
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+              The Sala House, Albany, California (1984) — the first house
+              Christopher Alexander designed and built in the United States.
+            </figcaption>
+          </figure>
           <p className="mt-4">
             Almost fifty years after Christopher Alexander published{" "}
             <em>A Pattern Language</em>, I believe his philosophy is more
