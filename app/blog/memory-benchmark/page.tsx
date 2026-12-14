@@ -4,7 +4,6 @@ import Link from "next/link";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
-import { Mermaid } from "@/components/mermaid";
 import { SiteFooter } from "@/components/site-footer";
 import { posts } from "@/data/posts";
 import { site } from "@/lib/site";
@@ -42,64 +41,40 @@ function InlineCode({ children }: { children: React.ReactNode }) {
   return <code className="font-mono text-[13px] text-ink">{children}</code>;
 }
 
-const CLASSES = `
-  classDef io fill:#09090b,stroke:#2b2b30,color:#8a8a86
-  classDef model fill:#1c1c21,stroke:#5a5a62,color:#ededec
-  classDef pre fill:#2a1a10,stroke:#e76624,color:#ededec
-  classDef mcp fill:#0b2420,stroke:#00a888,color:#ededec`;
-
 const FLOWS = [
   {
-    name: "No memory",
-    who: "Context only",
-    cost: "1 model call",
-    label: "No memory: the harness sends the history and question to Haiku, which answers.",
-    chart: `flowchart LR
-  H[Harness] -->|history + question| M[Haiku] --> A([Answer])
-  class H,A io
-  class M model${CLASSES}`,
+    image: "/blog/memory-benchmark/flow-no-memory.png",
+    label:
+      "No memory: the harness sends the history and question to Haiku, which answers. One model call.",
+    width: 1680,
+    height: 336,
   },
   {
-    name: "Preloaded",
-    who: "Harness decides",
-    cost: "1 search · 1 model call",
-    label: "Preloaded: the harness searches Mem0, prepends the memories, and sends one request to Haiku.",
-    chart: `flowchart LR
-  H[Harness] -->|question| S[(Mem0 search)]
-  S -->|5 memories| M[Haiku]
-  H -->|history + question| M
-  M --> A([Answer])
-  class H,A io
-  class M model
-  class S pre${CLASSES}`,
+    image: "/blog/memory-benchmark/flow-preloaded.png",
+    label:
+      "Preloaded: the harness searches Mem0 with the question, and sends the 5 memories with the history and question to Haiku in one request. One search and one model call.",
+    width: 1680,
+    height: 560,
   },
   {
-    name: "MCP only",
-    who: "Model decides",
-    cost: "1 tool call · 2 model calls",
-    label: "MCP only: Haiku receives the history and question, calls the Mem0 tool, then makes a second model call to answer.",
-    chart: `flowchart LR
-  H[Harness] -->|history + question| M1[Haiku]
-  M1 -->|tool call| T[(Mem0 MCP)]
-  T -->|results| M2[Haiku]
-  M2 --> A([Answer])
-  class H,A io
-  class M1,M2 model
-  class T mcp${CLASSES}`,
+    image: "/blog/memory-benchmark/flow-mcp-only.png",
+    label:
+      "MCP only: Haiku receives the history and question, calls the Mem0 MCP tool, then makes a second model call with the results to answer. One tool call and two model calls.",
+    width: 1680,
+    height: 364,
   },
 ];
 
 function FlowCard({ flow }: { flow: (typeof FLOWS)[number] }) {
   return (
-    <figure className="my-6 rounded-lg border border-line bg-paper px-4 pb-4 pt-3">
-      <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <span className="text-[13px] text-ink">
-          {flow.name}
-          <span className="text-muted"> · {flow.who}</span>
-        </span>
-        <span className="font-mono text-[11px] text-muted">{flow.cost}</span>
-      </div>
-      <Mermaid chart={flow.chart} label={flow.label} />
+    <figure className="my-6">
+      <Image
+        src={flow.image}
+        alt={flow.label}
+        width={flow.width}
+        height={flow.height}
+        className="h-auto w-full rounded-lg"
+      />
     </figure>
   );
 }
@@ -332,8 +307,8 @@ export default function MemoryBenchmark() {
             <Image
               src="/blog/memory-benchmark/context-window.png"
               alt="Bar chart of history length per checkpoint against the roughly 4,250 tokens sent to the model. The target fact is in context at 1k and 4k and evicted from 8k on."
-              width={1600}
-              height={800}
+              width={1680}
+              height={840}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -378,8 +353,8 @@ export default function MemoryBenchmark() {
             <Image
               src="/blog/memory-benchmark/accuracy.png"
               alt="Line chart of correct answers out of 20. All agents score 20 at 1k and 4k. From 8k on, No memory scores 0 while Preloaded and MCP only stay at 20."
-              width={1600}
-              height={800}
+              width={1680}
+              height={840}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -397,8 +372,8 @@ export default function MemoryBenchmark() {
             <Image
               src="/blog/memory-benchmark/latency.png"
               alt="Bar chart of mean latency at the 1k checkpoint: No memory 1.08 s, Preloaded 1.61 s (+0.53 s), MCP only 2.58 s (+1.50 s)."
-              width={1600}
-              height={720}
+              width={1680}
+              height={756}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -417,8 +392,8 @@ export default function MemoryBenchmark() {
             <Image
               src="/blog/memory-benchmark/tokens.png"
               alt="Grouped bar chart of estimated input tokens per checkpoint. Preloaded is 81 tokens above No memory everywhere; MCP only matches No memory."
-              width={1600}
-              height={800}
+              width={1680}
+              height={840}
               className="h-auto w-full rounded-lg"
             />
           </figure>
