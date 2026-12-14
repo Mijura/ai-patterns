@@ -36,7 +36,7 @@ Today we are building software for AI agents, and its dominant design has not em
 | Pattern | Type | Summary |
 | --- | --- | --- |
 | [Loop Checkpoints](https://www.miodragvilotijevic.com/patterns/loop-checkpoints) | Behavioral | Gives AI agents version control over their execution, so they can recover their state. |
-| [Behavior Rules](https://www.miodragvilotijevic.com/patterns/behavior-rules) | Behavioral | Lets an AI agent switch between behaviors at runtime as its context changes. |
+| [Behavior Policy](https://www.miodragvilotijevic.com/patterns/behavior-policy) | Behavioral | Lets an AI agent switch between behaviors at runtime as its context changes. |
 | [Loop Breakpoint](https://www.miodragvilotijevic.com/patterns/loop-breakpoint) | Behavioral | Evaluates each instruction before an agent loop advances. |
 | [Multi-provider LLM Gateway](https://www.miodragvilotijevic.com/patterns/multi-provider-llm-gateway) | Integration | Provides a uniform interface for invoking language models from different providers. |
 
