@@ -299,8 +299,8 @@ export default function DomainDistillation() {
             <Image
               src="/blog/domain-distillation/state-machine-to-loop-breakpoint.png"
               alt="Before, an agent moves through an inference state, a tool call state, and the next state. After, a pending instruction reaches a breakpoint where it can be inspected, modified, or decided, then executed or left waiting."
-              width={1024}
-              height={502}
+              width={1680}
+              height={840}
               className="h-auto w-full rounded-lg"
             />
           </figure>
@@ -538,8 +538,8 @@ export default function DomainDistillation() {
             <Image
               src="/blog/domain-distillation/distilling-the-runtime.png"
               alt="The original Mozaik runtime, which combined agent execution, communication, and coordination, splits into Mozaik Agent for loops and breakpoints and Mozaik Network for messaging and cross-machine connectivity."
-              width={1024}
-              height={446}
+              width={1680}
+              height={686}
               className="h-auto w-full rounded-lg"
             />
           </figure>
