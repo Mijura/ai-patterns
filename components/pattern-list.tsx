@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AuthorTag } from "@/components/author-tag";
 import { patterns } from "@/data/patterns";
 
 export function PatternList() {
@@ -19,6 +20,7 @@ export function PatternList() {
             >
               {entry.name}
             </Link>
+            {entry.byAuthor ? <AuthorTag className="ml-2" /> : null}
           </dt>
           <dd className="inline text-muted"> — {entry.summary}</dd>
         </div>
