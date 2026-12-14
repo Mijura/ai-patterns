@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
@@ -155,6 +156,16 @@ export default function WeAllLookTheSame() {
             concurrency. Models, context structures, specifications, and memory
             add further dimensions.
           </p>
+
+          <figure className="my-8">
+            <Image
+              src="/blog/we-all-look-the-same/thumbnail-og.png"
+              alt="A grid of identical products, with one opened under a lens to show the detailed systems under the hood"
+              width={1200}
+              height={630}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
 
           <SectionHeading id="these-details-are-the-product">These details are the product</SectionHeading>
 
