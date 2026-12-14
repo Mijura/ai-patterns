@@ -56,7 +56,7 @@ export const posts: Post[] = [
       "When does an AI agent actually need memory? I tested three agents on the same question to find out, and compared two ways of giving them memory: handing it over before every call, or letting the agent look things up itself.",
     image: "/blog/memory-benchmark/thumbnail-og.png",
     imageAlt:
-      "Accuracy chart over context size: preloaded and MCP memory stay high while no memory falls to zero after eviction",
+      "Preloaded memory flow: the harness sends the question to a Mem0 search, and the 5 memories with the history and question go to Haiku, which answers",
     publishedAt: "2026-11-25T10:00:00.000Z",
   },
   {
