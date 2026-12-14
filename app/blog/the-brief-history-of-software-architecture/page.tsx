@@ -1298,14 +1298,23 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               category design.
             </strong>{" "}
             To me, there is a hidden connection between Geroski&apos;s dominant
-            design and Eric Evans&apos;s{" "}
-            <Link
-              href="/blog/applying-domain-driven-design-to-agent-collaboration"
-              className={textLink}
-            >
-              breakthrough
-            </Link>
-            . Both are moments when a new concept suddenly brings order to
+            design and Eric Evans&apos;s breakthrough.
+          </p>
+          <figure className="my-8">
+            <Image
+              src="/blog/applying-domain-driven-design-to-agent-collaboration/breakthrough.png"
+              alt="A chart of refactoring over time: a concept contour slowly emerging in small steps, then a breakthrough when a new concept is realized"
+              width={1680}
+              height={1050}
+              className="h-auto w-full rounded-lg"
+            />
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+              Evans&apos;s Breakthrough — a new concept realized after a long
+              stretch of refactoring.
+            </figcaption>
+          </figure>
+          <p className="mt-4">
+            Both are moments when a new concept suddenly brings order to
             something that was searching for its form. Evans puts the emphasis
             on a team&apos;s unique understanding of the domain and on a unique
             language to express it. That same language eventually becomes the
