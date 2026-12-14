@@ -496,16 +496,6 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
             messy or too long.
           </p>
 
-          <figure className="my-8">
-            <Image
-              src="/blog/applying-domain-driven-design-to-agent-collaboration/hronika.png"
-              alt="Hronika homepage: undo for every step an agent takes, with a checkpoint timeline of inference and tool calls"
-              width={1680}
-              height={1001}
-              className="h-auto w-full rounded-lg"
-            />
-          </figure>
-
           <p className="mt-4">
             Currently, Hronika supports version control over the agent’s
             execution process. In the next months, we will try to discover how
