@@ -1355,6 +1355,18 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             <strong className="text-ink">dominant design</strong> in the space
             of agent collaboration.
           </p>
+          <p className="mt-4">
+            In Geroski&apos;s terms, AI today is in the phase before a dominant
+            design emerges: a period of chaos, with many experiments running
+            side by side and no one yet knowing which will last.{" "}
+            <strong className="text-ink">
+              In this phase, the winners are not the companies that gain early
+              traction.
+            </strong>{" "}
+            They are the ones that keep watching the technological
+            trajectories, figure out what is still missing, and build the
+            thing the market ends up selecting.
+          </p>
           <SectionHeading id="towards-a-pattern-language-for-agentic-systems">
             Towards a Pattern Language for Agentic Systems
           </SectionHeading>
