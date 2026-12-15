@@ -13,6 +13,8 @@ const entry = glossary.find((item) => item.slug === "context")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 
 export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
@@ -42,12 +44,26 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "article",
+    images: [
+      {
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [
+      {
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
+      },
+    ],
   },
 };
 

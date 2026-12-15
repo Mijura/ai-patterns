@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
@@ -12,6 +13,11 @@ const entry = glossary.find((item) => item.slug === "system-prompt")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const imageUrl = "/agent-glossary/system-prompt/system-prompt.png";
+const imageAlt =
+  "Diagram of a model's context with the system prompt highlighted among the other context items: user prompt, tool call, tool result, and assistant message.";
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 
 export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
@@ -40,12 +46,26 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "article",
+    images: [
+      {
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [
+      {
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
+      },
+    ],
   },
 };
 
@@ -59,6 +79,7 @@ export default function SystemPromptPage() {
           name: TITLE,
           description: DESCRIPTION,
           url: `${site.url}${canonical}`,
+          image: `${site.url}${imageUrl}`,
           inDefinedTermSet: `${site.url}/agent-glossary`,
         }}
       />
@@ -79,6 +100,16 @@ export default function SystemPromptPage() {
             A system prompt is additional context that describes how the agent
             should behave.
           </p>
+
+          <figure className="my-10">
+            <Image
+              src={imageUrl}
+              alt={imageAlt}
+              width={1680}
+              height={1119}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
 
           <p>
             Some providers split this into a{" "}

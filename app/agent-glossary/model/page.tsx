@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
@@ -12,6 +13,11 @@ const entry = glossary.find((item) => item.slug === "model")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const imageUrl = "/agent-glossary/model/model.png";
+const imageAlt =
+  "Diagram of a model: context goes into the model, which generates content.";
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 
 export const metadata: Metadata = {
   title: { absolute: entry.seoTitle },
@@ -44,12 +50,26 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "article",
+    images: [
+      {
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [
+      {
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
+      },
+    ],
   },
 };
 
@@ -63,6 +83,7 @@ export default function ModelPage() {
           name: TITLE,
           description: DESCRIPTION,
           url: `${site.url}${canonical}`,
+          image: `${site.url}${imageUrl}`,
           inDefinedTermSet: `${site.url}/agent-glossary`,
         }}
       />
@@ -87,6 +108,16 @@ export default function ModelPage() {
             such as instructions, user messages, and tool outputs, and produces
             new items, such as model answers and tool calls.
           </p>
+
+          <figure className="my-10">
+            <Image
+              src={imageUrl}
+              alt={imageAlt}
+              width={1680}
+              height={432}
+              className="h-auto w-full rounded-lg"
+            />
+          </figure>
 
           <p className="mb-6">
             Most modern language models use the{" "}

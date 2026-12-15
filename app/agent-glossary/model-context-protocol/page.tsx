@@ -13,6 +13,8 @@ const entry = glossary.find((item) => item.slug === "model-context-protocol")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 const imageUrl =
   "/agent-glossary/model-context-protocol/model-context-protocol.png";
 const imageAlt =
@@ -50,10 +52,10 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: imageUrl,
-        width: 1680,
-        height: 720,
-        alt: imageAlt,
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
       },
     ],
   },
@@ -64,8 +66,8 @@ export const metadata: Metadata = {
     creator: site.twitter,
     images: [
       {
-        url: imageUrl,
-        alt: imageAlt,
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
       },
     ],
   },

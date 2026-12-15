@@ -13,6 +13,8 @@ const entry = glossary.find((item) => item.slug === "agent-skills")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 const imageUrl = "/agent-glossary/agent-skills/agent-skills.png";
 const imageAlt =
   "Diagram of agent skills: skills stored in the filesystem provide instructions and domain knowledge to an agent, in which the LLM calls tools and receives their results.";
@@ -49,10 +51,10 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: imageUrl,
-        width: 1680,
-        height: 720,
-        alt: imageAlt,
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
       },
     ],
   },
@@ -63,8 +65,8 @@ export const metadata: Metadata = {
     creator: site.twitter,
     images: [
       {
-        url: imageUrl,
-        alt: imageAlt,
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
       },
     ],
   },
