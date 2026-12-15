@@ -8,12 +8,15 @@ Today we are building software for AI agents, and its dominant design has not em
 
 [Browse the full glossary →](https://www.miodragvilotijevic.com/agent-glossary)
 
-### Agent Fundamentals
+### Agent Terms
 
 | Term | Definition |
 | --- | --- |
 | [Agent](https://www.miodragvilotijevic.com/agent-glossary/agent) | An artificial intelligence system that can understand a goal, make decisions, use tools, and take actions to accomplish a task with minimal human intervention. |
 | [Agent Loop](https://www.miodragvilotijevic.com/agent-glossary/agent-loop) | A repeated cycle of inference, tool execution, and feedback through which an agent works toward a goal. |
+| [Agent Harness](https://www.miodragvilotijevic.com/agent-glossary/agent-harness) | The software that runs and manages an agent, including its loop, state, memory, and access to tools and skills. |
+| [Agent Skills](https://www.miodragvilotijevic.com/agent-glossary/agent-skills) | An open format for giving agents specialized knowledge and steps to follow for specific tasks. |
+| [Model Context Protocol (MCP)](https://www.miodragvilotijevic.com/agent-glossary/model-context-protocol) | An open protocol that lets an agent discover tools, call them, and retrieve additional context from a server. |
 
 ### LLM Fundamentals
 
