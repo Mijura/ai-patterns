@@ -13,6 +13,8 @@ const entry = glossary.find((item) => item.slug === "context-window")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 const imageUrl = "/agent-glossary/context-window/context-window.png";
 const imageAlt =
   "Diagram of a context window across three turns. Each turn's input includes the previous turn's input and output. In turn 3, reasoning and part of the output fit inside the window, and the rest is truncated.";
@@ -46,12 +48,26 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "article",
+    images: [
+      {
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [
+      {
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
+      },
+    ],
   },
 };
 

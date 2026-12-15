@@ -13,6 +13,8 @@ const entry = glossary.find((item) => item.slug === "tool-call")!;
 const TITLE = entry.term;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
+const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 const imageUrl = "/agent-glossary/tool-call/tool-call.png";
 const imageAlt =
   "Diagram of a tool call: the client sends an inference request to the LLM, and the LLM returns a tool call directive to the client.";
@@ -49,10 +51,10 @@ export const metadata: Metadata = {
     type: "article",
     images: [
       {
-        url: imageUrl,
-        width: 1680,
-        height: 532,
-        alt: imageAlt,
+        url: thumbnailUrl,
+        width: 2400,
+        height: 1260,
+        alt: thumbnailAlt,
       },
     ],
   },
@@ -63,8 +65,8 @@ export const metadata: Metadata = {
     creator: site.twitter,
     images: [
       {
-        url: imageUrl,
-        alt: imageAlt,
+        url: thumbnailUrl,
+        alt: thumbnailAlt,
       },
     ],
   },
