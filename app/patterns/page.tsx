@@ -87,7 +87,29 @@ export default function PatternsPage() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+          <p className="mb-6">
+            Welcome to the Pattern Language for Agentic Systems. Each pattern
+            describes a recurring problem engineers face when building agent
+            harnesses, and a solution others can reuse.
+          </p>
+          <p>
+            I&apos;d like this to grow into a community where engineers
+            contribute patterns, discuss when they work, and share what
+            happened when they tried them. If you notice an established
+            pattern I&apos;ve missed, or you&apos;ve introduced one of your own
+            to solve a problem,{" "}
+            <a
+              href="https://discord.gg/xuH9DwWQqx"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            >
+              let&apos;s connect
+            </a>{" "}
+            and add it to the catalog.
+          </p>
+        </div>
         <PatternList />
       </article>
 
