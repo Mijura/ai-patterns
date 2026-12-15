@@ -21,7 +21,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "context",
     term: "Context",
-    seoTitle: "Agent Glossary - Context",
+    seoTitle: "Context - Agent Glossary",
     definition:
       "The information available to a model when generating a response.",
     href: "/agent-glossary/context",
@@ -30,7 +30,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "context-items",
     term: "Context Items",
-    seoTitle: "Agent Glossary - Context Items",
+    seoTitle: "Context Items - Agent Glossary",
     definition:
       "The individual pieces of information that make up a model's context.",
     href: "/agent-glossary/context-items",
@@ -39,7 +39,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "context-window",
     term: "Context Window",
-    seoTitle: "Agent Glossary - Context Window",
+    seoTitle: "Context Window - Agent Glossary",
     definition:
       "The maximum number of tokens a model can process during generation, including input and output.",
     href: "/agent-glossary/context-window",
@@ -48,7 +48,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "model",
     term: "Model",
-    seoTitle: "Agent Glossary - Model",
+    seoTitle: "Model - Agent Glossary",
     definition:
       "A trained AI system that generates content from the context it receives.",
     href: "/agent-glossary/model",
@@ -57,7 +57,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "assistant-message",
     term: "Assistant Message",
-    seoTitle: "Agent Glossary - Assistant Message",
+    seoTitle: "Assistant Message - Agent Glossary",
     definition:
       "A context item containing the model's final response to the user.",
     href: "/agent-glossary/assistant-message",
@@ -66,7 +66,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "reasoning",
     term: "Reasoning",
-    seoTitle: "Agent Glossary - Reasoning",
+    seoTitle: "Reasoning - Agent Glossary",
     definition:
       "A capability of reasoning models to work through a problem before producing an answer or requesting a tool call.",
     href: "/agent-glossary/reasoning",
@@ -75,7 +75,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "system-prompt",
     term: "System Prompt",
-    seoTitle: "Agent Glossary - System Prompt",
+    seoTitle: "System Prompt - Agent Glossary",
     definition:
       "Additional context that describes how the agent should behave.",
     href: "/agent-glossary/system-prompt",
@@ -84,7 +84,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "tool-call",
     term: "Tool Call",
-    seoTitle: "Agent Glossary - Tool Call",
+    seoTitle: "Tool Call - Agent Glossary",
     definition:
       "A directive issued by a model to execute a function with specific arguments.",
     href: "/agent-glossary/tool-call",
@@ -93,7 +93,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "user-prompt",
     term: "User Prompt",
-    seoTitle: "Agent Glossary - User Prompt",
+    seoTitle: "User Prompt - Agent Glossary",
     definition:
       "Input provided to a model by a user or an application.",
     href: "/agent-glossary/user-prompt",
@@ -102,7 +102,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "agent",
     term: "Agent",
-    seoTitle: "Agent Glossary - Agent",
+    seoTitle: "Agent - Agent Glossary",
     definition:
       "An artificial intelligence system that can understand a goal, make decisions, use tools, and take actions to accomplish a task with minimal human intervention.",
     href: "/agent-glossary/agent",
@@ -111,7 +111,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "agent-loop",
     term: "Agent Loop",
-    seoTitle: "Agent Glossary - Agent Loop",
+    seoTitle: "Agent Loop - Agent Glossary",
     definition:
       "A repeated cycle of inference, tool execution, and feedback through which an agent works toward a goal.",
     href: "/agent-glossary/agent-loop",
@@ -120,7 +120,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "agent-harness",
     term: "Agent Harness",
-    seoTitle: "Agent Glossary - Agent Harness",
+    seoTitle: "Agent Harness - Agent Glossary",
     definition:
       "The software that runs and manages an agent, including its loop, state, memory, and access to tools and skills.",
     href: "/agent-glossary/agent-harness",
@@ -129,7 +129,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "agent-skills",
     term: "Agent Skills",
-    seoTitle: "Agent Glossary - Agent Skills",
+    seoTitle: "Agent Skills - Agent Glossary",
     definition:
       "An open format for giving agents specialized knowledge and steps to follow for specific tasks.",
     href: "/agent-glossary/agent-skills",
@@ -138,7 +138,7 @@ export const glossary: GlossaryEntry[] = [
   {
     slug: "model-context-protocol",
     term: "Model Context Protocol (MCP)",
-    seoTitle: "Agent Glossary - Model Context Protocol (MCP)",
+    seoTitle: "Model Context Protocol (MCP) - Agent Glossary",
     definition:
       "An open protocol that lets an agent discover tools, call them, and retrieve additional context from a server.",
     href: "/agent-glossary/model-context-protocol",

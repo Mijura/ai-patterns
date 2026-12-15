@@ -5,7 +5,7 @@ import { NewsletterSignup } from "@/components/newsletter-signup";
 import { PatternList } from "@/components/pattern-list";
 import { SiteFooter } from "@/components/site-footer";
 import { patterns } from "@/data/patterns";
-import { site } from "@/lib/site";
+import { defaultOgImage, site } from "@/lib/site";
 
 const TITLE = "Pattern Language for Agentic Systems";
 const DESCRIPTION = "A growing collection of design patterns for AI systems.";
@@ -45,12 +45,14 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "website",
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [defaultOgImage],
   },
 };
 
