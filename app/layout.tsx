@@ -5,7 +5,7 @@ import { ImageLightbox } from "@/components/image-lightbox";
 import { JsonLd } from "@/components/json-ld";
 import { SiteColumns } from "@/components/site-columns";
 import { SiteHeader } from "@/components/site-header";
-import { site } from "@/lib/site";
+import { defaultOgImage, site } from "@/lib/site";
 import "./globals.css";
 
 const geist = Geist({
@@ -51,12 +51,14 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "website",
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: site.title,
     description: site.description,
     creator: site.twitter,
+    images: [defaultOgImage],
   },
 };
 

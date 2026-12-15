@@ -4,7 +4,7 @@ import { GlossaryList } from "@/components/glossary-list";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
 import { SiteFooter } from "@/components/site-footer";
-import { site } from "@/lib/site";
+import { defaultOgImage, site } from "@/lib/site";
 
 const TITLE = "Agent Glossary";
 const DESCRIPTION =
@@ -37,12 +37,14 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_US",
     type: "website",
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
+    images: [defaultOgImage],
   },
 };
 

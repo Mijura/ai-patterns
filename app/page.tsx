@@ -9,7 +9,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { WritingList } from "@/components/writing-list";
 import { books } from "@/data/books";
 import { getPinnedPosts } from "@/data/posts";
-import { site } from "@/lib/site";
+import { defaultOgImage, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
@@ -24,11 +24,13 @@ export const metadata: Metadata = {
     description: site.description,
     url: "/",
     type: "website",
+    images: [defaultOgImage],
   },
   twitter: {
     card: "summary_large_image",
     title: site.title,
     description: site.description,
+    images: [defaultOgImage],
   },
 };
 
