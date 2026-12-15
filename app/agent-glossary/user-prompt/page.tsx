@@ -11,6 +11,7 @@ import { FavoriteQuote } from "@/components/favorite-quote";
 
 const entry = glossary.find((item) => item.slug === "user-prompt")!;
 const TITLE = entry.term;
+const SOCIAL_TITLE = `Agent Glossary - ${entry.term}`;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
 const imageUrl = "/agent-glossary/user-prompt/user-prompt.png";
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: TITLE,
+    title: SOCIAL_TITLE,
     description: DESCRIPTION,
     url: canonical,
     siteName: site.name,
@@ -57,7 +58,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: TITLE,
+    title: SOCIAL_TITLE,
     description: DESCRIPTION,
     creator: site.twitter,
     images: [
