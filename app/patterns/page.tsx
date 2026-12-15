@@ -89,7 +89,7 @@ export default function PatternsPage() {
         </h1>
         <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
-            Welcome to the Pattern Language for Agentic Systems. Each pattern
+            Welcome to A Pattern Language for AI Agents. Each pattern
             describes a recurring problem engineers face when building agent
             harnesses, and a solution others can reuse.
           </p>
