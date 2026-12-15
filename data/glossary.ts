@@ -13,7 +13,7 @@ export type GlossaryEntry = {
 };
 
 export const glossarySections: GlossarySection[] = [
-  { slug: "agent-fundamentals", title: "Agent Fundamentals" },
+  { slug: "agent-terms", title: "Agent Terms" },
   { slug: "inference", title: "LLM Fundamentals" },
 ];
 
@@ -106,7 +106,7 @@ export const glossary: GlossaryEntry[] = [
     definition:
       "An artificial intelligence system that can understand a goal, make decisions, use tools, and take actions to accomplish a task with minimal human intervention.",
     href: "/agent-glossary/agent",
-    section: "agent-fundamentals",
+    section: "agent-terms",
   },
   {
     slug: "agent-loop",
@@ -115,6 +115,33 @@ export const glossary: GlossaryEntry[] = [
     definition:
       "A repeated cycle of inference, tool execution, and feedback through which an agent works toward a goal.",
     href: "/agent-glossary/agent-loop",
-    section: "agent-fundamentals",
+    section: "agent-terms",
+  },
+  {
+    slug: "agent-harness",
+    term: "Agent Harness",
+    seoTitle: "Agent Glossary - Agent Harness",
+    definition:
+      "The software that runs and manages an agent, including its loop, state, memory, and access to tools and skills.",
+    href: "/agent-glossary/agent-harness",
+    section: "agent-terms",
+  },
+  {
+    slug: "agent-skills",
+    term: "Agent Skills",
+    seoTitle: "Agent Glossary - Agent Skills",
+    definition:
+      "An open format for giving agents specialized knowledge and steps to follow for specific tasks.",
+    href: "/agent-glossary/agent-skills",
+    section: "agent-terms",
+  },
+  {
+    slug: "model-context-protocol",
+    term: "Model Context Protocol (MCP)",
+    seoTitle: "Agent Glossary - Model Context Protocol (MCP)",
+    definition:
+      "An open protocol that lets an agent discover tools, call them, and retrieve additional context from a server.",
+    href: "/agent-glossary/model-context-protocol",
+    section: "agent-terms",
   },
 ];
