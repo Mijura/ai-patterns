@@ -20,10 +20,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: {
-    default: site.title,
-    template: "%s · Miodrag Vilotijević",
-  },
+  title: site.title,
   description: site.description,
   applicationName: site.name,
   authors: [{ name: site.name, url: site.url }],

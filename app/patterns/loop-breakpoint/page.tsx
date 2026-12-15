@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: TITLE,
+    title: entry.seoTitle,
     description: DESCRIPTION,
     url: canonical,
     siteName: site.name,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: TITLE,
+    title: entry.seoTitle,
     description: DESCRIPTION,
     creator: site.twitter,
     images: [
