@@ -7,15 +7,15 @@ import { SiteFooter } from "@/components/site-footer";
 import { patterns } from "@/data/patterns";
 import { defaultOgImage, site } from "@/lib/site";
 
-const TITLE = "Pattern Language for Agentic Systems";
+const TITLE = "A Pattern Language for AI Agents";
 const DESCRIPTION = "A growing collection of design patterns for AI systems.";
-const canonical = "/patterns";
+const canonical = "/a-pattern-language-for-ai-agents";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   keywords: [
-    "pattern language for agentic systems",
+    "a pattern language for ai agents",
     "agentic systems",
     "AI system patterns",
     "design patterns",
@@ -79,8 +79,8 @@ export default function PatternsPage() {
           items={[
             { label: "Homepage", href: "/" },
             {
-              label: "Pattern Language for Agentic Systems",
-              href: "/patterns",
+              label: "A Pattern Language for AI Agents",
+              href: "/a-pattern-language-for-ai-agents",
             },
           ]}
         />

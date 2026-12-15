@@ -79,7 +79,7 @@ const KEYWORDS = [
   "The Evolution of New Markets",
   "AI agent design patterns",
   "agentic systems",
-  "pattern language for agentic systems",
+  "a pattern language for ai agents",
   "agent harness",
 ];
 
@@ -1398,8 +1398,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             trajectories, figure out what is still missing, and build the
             thing the market ends up selecting.
           </p>
-          <SectionHeading id="towards-a-pattern-language-for-agentic-systems">
-            Towards a Pattern Language for Agentic Systems
+          <SectionHeading id="towards-a-pattern-language-for-ai-agents">
+            Towards a Pattern Language for AI Agents
           </SectionHeading>
           <p className="mt-4">
             Over the past few years, while developing platforms and frameworks
@@ -1412,27 +1412,27 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
-              <Link href="/patterns/loop-checkpoints" className={textLink}>
+              <Link href="/a-pattern-language-for-ai-agents/loop-checkpoints" className={textLink}>
                 Loop Checkpoints
               </Link>{" "}
               — version control for agent execution and state recovery.
             </li>
             <li>
-              <Link href="/patterns/loop-breakpoint" className={textLink}>
+              <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
                 Loop Breakpoint
               </Link>{" "}
               — interception and evaluation of instructions during agent
               execution.
             </li>
             <li>
-              <Link href="/patterns/behavior-policy" className={textLink}>
+              <Link href="/a-pattern-language-for-ai-agents/behavior-policy" className={textLink}>
                 Behavior Policy
               </Link>{" "}
               — enabling agents to change their behavior at runtime.
             </li>
             <li>
               <Link
-                href="/patterns/multi-provider-llm-gateway"
+                href="/a-pattern-language-for-ai-agents/multi-provider-llm-gateway"
                 className={textLink}
               >
                 Multi-provider LLM Gateway
@@ -1462,7 +1462,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             My ambition is to eventually connect these patterns into something
             larger — a{" "}
             <strong className="text-ink">
-              Pattern Language for Agentic Systems
+              Pattern Language for AI Agents
             </strong>
             .
           </p>
@@ -1869,8 +1869,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               </a>
             </li>
             <li>
-              <Link href="/patterns" className={textLink}>
-                Pattern Language for Agentic Systems — Miodrag Vilotijević
+              <Link href="/a-pattern-language-for-ai-agents" className={textLink}>
+                A Pattern Language for AI Agents — Miodrag Vilotijević
               </Link>
             </li>
           </ul>

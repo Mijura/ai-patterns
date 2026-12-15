@@ -18,10 +18,10 @@ const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/patterns/loop-checkpoints/thumbnail.png";
+const thumbnailUrl = "/a-pattern-language-for-ai-agents/loop-checkpoints/thumbnail.png";
 const thumbnailAlt =
   "A checkpoint history for a coding agent. It read an issue, planned a fix, a failed edit of login.ts is dimmed, then a second attempt edited session.ts, tests passed, and a pull request was opened.";
-const classDiagramUrl = "/patterns/loop-checkpoints/class-diagram.png";
+const classDiagramUrl = "/a-pattern-language-for-ai-agents/loop-checkpoints/class-diagram.png";
 const classDiagramAlt =
   "Class diagram of the Loop Checkpoint pattern. The agent creates a checkpoint and can restore one. CheckpointHistory contains checkpoints and a cursor, and can append, undo, redo, and read the current checkpoint. A checkpoint has an id, a type, and parameters or a result.";
 
@@ -114,14 +114,14 @@ export default function LoopCheckpointsPage() {
             url: site.url,
           },
           image: `${site.url}${thumbnailUrl}`,
-          isPartOf: `${site.url}/patterns`,
+          isPartOf: `${site.url}/a-pattern-language-for-ai-agents`,
         }}
       />
       <article>
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
-            { label: "Pattern Language for Agentic Systems", href: "/patterns" },
+            { label: "A Pattern Language for AI Agents", href: "/a-pattern-language-for-ai-agents" },
             { label: TITLE, href: canonical },
           ]}
         />
@@ -665,7 +665,7 @@ const again = agent.redo()`}
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">
-                <Link href="/patterns/loop-breakpoint" className={textLink}>
+                <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
                   Loop Breakpoint
                 </Link>.
               </span>{" "}
@@ -766,7 +766,7 @@ await hronika.undo("coding-agent")`}
         </div>
 
         <p className="mt-16">
-          <Link href="/patterns" className={`text-[15px] ${textLink}`}>
+          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>

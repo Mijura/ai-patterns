@@ -19,5 +19,5 @@ export const defaultOgImage = {
   url: "/thumbnail-og.png",
   width: 2400,
   height: 1260,
-  alt: "Pattern Language for Agentic Systems",
+  alt: "A Pattern Language for AI Agents",
 } as const;
