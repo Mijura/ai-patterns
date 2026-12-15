@@ -98,10 +98,6 @@ function SectionHeading({
   );
 }
 
-function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="font-mono text-[13px] text-ink">{children}</code>;
-}
-
 export default function BehaviorPolicyPage() {
   return (
     <>
