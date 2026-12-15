@@ -5,6 +5,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/blog/the-brief-history-of-software-architecture",
+        destination: "/blog/pattern-language-for-agentic-systems",
+        permanent: true,
+      },
+      {
         source: "/glossary",
         destination: "/agent-glossary",
         permanent: true,

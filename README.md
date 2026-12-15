@@ -1,6 +1,6 @@
 # A Pattern Language for Agentic Systems
 
-In 1977, the architect Christopher Alexander published _A Pattern Language_, and his ideas went on to shape how we design software. I tell that story in [**The Brief History of Software Architecture**](https://www.miodragvilotijevic.com/blog/the-brief-history-of-software-architecture).
+In 1977, the architect Christopher Alexander published _A Pattern Language_, and his ideas went on to shape how we design software. I tell that story in [**Pattern Language for Agentic Systems**](https://www.miodragvilotijevic.com/blog/pattern-language-for-agentic-systems).
 
 Today we are building software for AI agents, and its dominant design has not emerged yet. This project collects the recurring problems in agentic systems and their solutions, connected into one **pattern language**, together with a shared vocabulary: the **Agent Glossary**.
 
