@@ -2,7 +2,16 @@ import Image from "next/image";
 import { GitHubHeatmap } from "@/components/github-heatmap";
 import { SocialIcons } from "@/components/social-icons";
 
-export function ProfileAside({ className }: { className?: string }) {
+export function ProfileAside({
+  className,
+  isHome = false,
+}: {
+  className?: string;
+  isHome?: boolean;
+}) {
+  // Only the home page uses the name as its main heading; other pages have their own h1.
+  const NameTag = isHome ? "h1" : "p";
+
   return (
     <aside className={`lg:sticky lg:top-10 lg:self-start ${className ?? ""}`}>
       <Image
@@ -13,14 +22,14 @@ export function ProfileAside({ className }: { className?: string }) {
         priority
         className="size-20 rounded-full object-cover ring-1 ring-line sm:size-24"
       />
-      <h1
+      <NameTag
         id="intro-heading"
         className="mt-8 text-3xl leading-none tracking-tight sm:text-4xl"
       >
         Miodrag
         <br />
         Vilotijević
-      </h1>
+      </NameTag>
       <p className="mt-5 text-[15px] leading-relaxed text-muted">
         Building developer tools and frameworks for AI systems.{" "}
         <a

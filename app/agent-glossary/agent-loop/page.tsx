@@ -11,7 +11,6 @@ import { FavoriteQuote } from "@/components/favorite-quote";
 
 const entry = glossary.find((item) => item.slug === "agent-loop")!;
 const TITLE = entry.term;
-const SOCIAL_TITLE = `Agent Glossary - ${entry.term}`;
 const DESCRIPTION = entry.definition;
 const canonical = entry.href;
 const thumbnailUrl = `${canonical}/thumbnail-og.png`;
@@ -41,7 +40,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   openGraph: {
-    title: SOCIAL_TITLE,
+    title: entry.seoTitle,
     description: DESCRIPTION,
     url: canonical,
     siteName: site.name,
@@ -58,7 +57,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: SOCIAL_TITLE,
+    title: entry.seoTitle,
     description: DESCRIPTION,
     creator: site.twitter,
     images: [
