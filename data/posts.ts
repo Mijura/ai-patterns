@@ -13,12 +13,12 @@ export type Post = {
 
 export const posts: Post[] = [
   {
-    slug: "pattern-language-for-agentic-systems",
-    title: "Pattern Language for Agentic Systems",
-    href: "/blog/pattern-language-for-agentic-systems",
+    slug: "the-legacy-of-a-pattern-language",
+    title: "The Legacy of A Pattern Language",
+    href: "/blog/the-legacy-of-a-pattern-language",
     description:
       "How Christopher Alexander's A Pattern Language shaped software architecture: the Gang of Four, POSA, Fowler, Domain-Driven Design, microservices and AI agent patterns.",
-    image: "/blog/pattern-language-for-agentic-systems/thumbnail-og.png",
+    image: "/blog/the-legacy-of-a-pattern-language/thumbnail-og.png",
     imageAlt:
       "Abstract architectural drawing of hatched blocks arranged in linear, central, axial, grid, radial and clustered patterns",
     publishedAt: "2026-12-13T10:00:00.000Z",

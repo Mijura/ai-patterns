@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/blog/the-brief-history-of-software-architecture",
-        destination: "/blog/pattern-language-for-agentic-systems",
+        destination: "/blog/the-legacy-of-a-pattern-language",
         permanent: true,
       },
       {
