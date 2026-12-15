@@ -47,12 +47,22 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/patterns/agent-checkpoints",
-        destination: "/patterns/loop-checkpoints",
+        destination: "/a-pattern-language-for-ai-agents/loop-checkpoints",
         permanent: true,
       },
       {
         source: "/patterns/behavior-rules",
-        destination: "/patterns/behavior-policy",
+        destination: "/a-pattern-language-for-ai-agents/behavior-policy",
+        permanent: true,
+      },
+      {
+        source: "/patterns",
+        destination: "/a-pattern-language-for-ai-agents",
+        permanent: true,
+      },
+      {
+        source: "/patterns/:path*",
+        destination: "/a-pattern-language-for-ai-agents/:path*",
         permanent: true,
       },
     ];

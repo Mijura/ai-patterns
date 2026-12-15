@@ -18,13 +18,13 @@ const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/patterns/loop-breakpoint/thumbnail.png";
+const thumbnailUrl = "/a-pattern-language-for-ai-agents/loop-breakpoint/thumbnail.png";
 const thumbnailAlt =
   "An agent sets a breakpoint on a pending instruction, which can then resolve as inference or a tool call.";
-const classDiagramUrl = "/patterns/loop-breakpoint/class-diagram.png";
+const classDiagramUrl = "/a-pattern-language-for-ai-agents/loop-breakpoint/class-diagram.png";
 const classDiagramAlt =
   "Class diagram of the Loop Breakpoint pattern. Agent controls Loop and uses InstructionRegistry. Loop contains InstructionRecord, specialized by InferenceRecord and ToolCallRecord. InstructionRegistry contains Instruction, specialized by Inference and ToolCall.";
-const sequenceDiagramUrl = "/patterns/loop-breakpoint/sequence-diagram.png";
+const sequenceDiagramUrl = "/a-pattern-language-for-ai-agents/loop-breakpoint/sequence-diagram.png";
 const sequenceDiagramAlt =
   "Sequence diagram of one loop iteration. The agent reads the latest instruction, sets a breakpoint, evaluates it, runs the instruction from the registry, resolves the breakpoint, and reads the completed record.";
 
@@ -117,14 +117,14 @@ export default function LoopBreakpointPage() {
             url: site.url,
           },
           image: `${site.url}${thumbnailUrl}`,
-          isPartOf: `${site.url}/patterns`,
+          isPartOf: `${site.url}/a-pattern-language-for-ai-agents`,
         }}
       />
       <article>
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
-            { label: "Pattern Language for Agentic Systems", href: "/patterns" },
+            { label: "A Pattern Language for AI Agents", href: "/a-pattern-language-for-ai-agents" },
             { label: TITLE, href: canonical },
           ]}
         />
@@ -942,7 +942,7 @@ loop.resolveBreakpoint(pending)`}
             </li>
             <li>
               <span className="text-ink">
-                <Link href="/patterns/loop-checkpoints" className={textLink}>
+                <Link href="/a-pattern-language-for-ai-agents/loop-checkpoints" className={textLink}>
                   Loop Checkpoints
                 </Link>.
               </span>{" "}
@@ -1003,7 +1003,7 @@ loop.resolveBreakpoint(pending)`}
         </div>
 
         <p className="mt-16">
-          <Link href="/patterns" className={`text-[15px] ${textLink}`}>
+          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>
