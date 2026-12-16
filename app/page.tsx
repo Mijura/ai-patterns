@@ -46,6 +46,11 @@ export default function Home() {
           a recurring problem engineers face when building agent harnesses,
           and a solution others can reuse.
         </p>
+        <p className="mb-6">
+          Patterns take several iterations and revisions to reach the right
+          abstraction and to uncover new possibilities. Every discussion,
+          proposal, or suggestion is valid and contributes to that.
+        </p>
         <p>
           I&apos;d like this to grow into a community where engineers
           contribute patterns, discuss when they work, and share what happened
