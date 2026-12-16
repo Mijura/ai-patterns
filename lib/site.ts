@@ -1,6 +1,6 @@
 export const site = {
   name: "A Pattern Language for AI Agents",
-  url: "https://miodragvilotijevic.com",
+  url: "https://www.aipatterns.io",
   title: "A Pattern Language for AI Agents",
   description:
     "A movement of engineers who spot recurring problems in building AI agents and harnesses, and shape solutions others can reuse.",
