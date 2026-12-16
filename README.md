@@ -45,4 +45,4 @@ Today we are building software for AI agents, and its dominant design has not em
 
 ## Join the movement
 
-A pattern language can't be written by one person. If you build agents, [open an issue](https://github.com/Mijura/miodragvilotijevic.com/issues/new) to propose or challenge a pattern, suggest a glossary term, or send a pull request.
+A pattern language can't be written by one person. If you build agents, [open an issue](https://github.com/Mijura/ai-patterns/issues/new) to propose or challenge a pattern, suggest a glossary term, or send a pull request.
