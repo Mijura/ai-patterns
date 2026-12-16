@@ -13,6 +13,17 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "agents-build-their-own-tools",
+    title: "Your Agent Can Build Its Own Tools. It Just Doesn't Keep Them.",
+    href: "/blog/agents-build-their-own-tools",
+    description:
+      "Labs and independent harness developers think about this differently. So I checked which agents actually keep the tools they write.",
+    image: "/blog/agents-build-their-own-tools/thumbnail-og.png",
+    imageAlt:
+      "Diagram: code an agent writes in session 1 ends up inline or in /tmp, used in 0 of 12 later sessions; as a script in the repo, used in 3 of 12; or as a skill or plugin, used in 10 of 12 after a restart",
+    publishedAt: "2026-12-17T10:00:00.000Z",
+  },
+  {
     slug: "the-legacy-of-a-pattern-language",
     title: "The Legacy of A Pattern Language",
     href: "/blog/the-legacy-of-a-pattern-language",
