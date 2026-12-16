@@ -55,4 +55,4 @@ Patterns take several iterations and revisions to reach the right abstraction an
 
 We're [Miodrag Vilotijević](https://github.com/Mijura) and [Miodrag Todorović](https://github.com/Lotus015), co-founders of JigJoy. For the last three years, we have been building open-source AI projects: a vibe coding platform, a TypeScript framework for concurrent agents, a software factory on top of it, and [Hronika](https://hronika.io), version control for AI agents. Along the way, we noticed established patterns and introduced our own to solve the problems we ran into. This project collects them.
 
-Contact me at [miodrag.vilotijevic@jigjoy.ai](mailto:miodrag.vilotijevic@jigjoy.ai) or on [X](https://x.com/Mijuraaa).
+Want to contribute a pattern? Contact us at [miodrag.vilotijevic@jigjoy.ai](mailto:miodrag.vilotijevic@jigjoy.ai).

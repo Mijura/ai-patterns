@@ -31,7 +31,7 @@ export function ProfileAside({
         Vilotijević
       </NameTag>
       <p className="mt-5 text-[15px] leading-relaxed text-muted">
-        For the last three years, my co-founder{" "}
+        We&apos;re Miodrag Vilotijević and{" "}
         <a
           href="https://github.com/Lotus015"
           target="_blank"
@@ -39,10 +39,11 @@ export function ProfileAside({
           className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
         >
           Miodrag Todorović
-        </a>{" "}
-        and I have been building open-source AI projects at JigJoy: a vibe
-        coding platform, a TypeScript framework for concurrent agents, a
-        software factory on top of it, and{" "}
+        </a>
+        , co-founders of JigJoy. For the last three years, we have been
+        building open-source AI projects: a vibe coding platform, a
+        TypeScript framework for concurrent agents, a software factory on top
+        of it, and{" "}
         <a
           href="https://hronika.io"
           target="_blank"
@@ -55,7 +56,7 @@ export function ProfileAside({
         introduced our own to solve the problems we ran into.
       </p>
       <p className="mt-4 text-[15px] leading-relaxed text-muted">
-        Contact me at{" "}
+        Want to contribute a pattern? Contact us at{" "}
         <a href="mailto:miodrag.vilotijevic@jigjoy.ai" className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink">
           miodrag.vilotijevic@jigjoy.ai
         </a>
