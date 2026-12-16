@@ -61,17 +61,17 @@ export default function Home() {
 
       <div className="flex flex-col gap-8">
         <section
-          id="glossary"
+          id="patterns"
           className="scroll-mt-10"
-          aria-labelledby="glossary-heading"
+          aria-labelledby="patterns-heading"
         >
-          <SectionLabel id="glossary-heading" index="01">
-            Agent Glossary
+          <SectionLabel id="patterns-heading" index="01">
+            Design Patterns
           </SectionLabel>
           <p className="mt-3 text-[13px] text-muted italic">
-            I&apos;m collecting terms for AI systems, and sharing them{" "}
+            I&apos;m collecting design patterns for AI systems, and sharing them{" "}
             <Link
-              href="/agent-glossary"
+              href="/a-pattern-language-for-ai-agents"
               className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
             >
               here
@@ -81,17 +81,17 @@ export default function Home() {
         </section>
 
         <section
-          id="patterns"
+          id="glossary"
           className="scroll-mt-10 border-t border-line pt-8"
-          aria-labelledby="patterns-heading"
+          aria-labelledby="glossary-heading"
         >
-          <SectionLabel id="patterns-heading" index="02">
-            A Pattern Language for AI Agents
+          <SectionLabel id="glossary-heading" index="02">
+            Agent Glossary
           </SectionLabel>
           <p className="mt-3 text-[13px] text-muted italic">
-            I&apos;m collecting design patterns for AI systems, and sharing them{" "}
+            I&apos;m collecting terms for AI systems, and sharing them{" "}
             <Link
-              href="/a-pattern-language-for-ai-agents"
+              href="/agent-glossary"
               className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
             >
               here
