@@ -40,8 +40,8 @@ export const metadata: Metadata = {
     "Mozaik Rule Engine",
     "behavioral design pattern",
   ],
-  authors: [{ name: site.name, url: site.url }],
-  creator: site.name,
+  authors: [{ name: site.author.name, url: site.author.url }],
+  creator: site.author.name,
   alternates: {
     canonical,
   },
@@ -110,8 +110,8 @@ export default function BehaviorPolicyPage() {
           url: `${site.url}${canonical}`,
           author: {
             "@type": "Person",
-            name: site.name,
-            url: site.url,
+            name: site.author.name,
+            url: site.author.url,
           },
           image: `${site.url}${thumbnailUrl}`,
           isPartOf: `${site.url}/a-pattern-language-for-ai-agents`,

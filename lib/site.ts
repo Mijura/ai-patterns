@@ -1,16 +1,21 @@
 export const site = {
-  name: "Miodrag Vilotijević",
+  name: "A Pattern Language for AI Agents",
   url: "https://miodragvilotijevic.com",
-  title: "Miodrag Vilotijević — Books and notes from the startup journey",
+  title: "A Pattern Language for AI Agents",
   description:
-    "Personal website of Miodrag Vilotijević: favorite books and notes from the startup journey.",
+    "A movement of engineers who spot recurring problems in building AI agents and harnesses, and shape solutions others can reuse.",
   twitter: "@Mijuraaa",
-  sameAs: [
-    "https://jigjoy.ai",
-    "https://github.com/Mijura",
-    "https://www.linkedin.com/in/miodrag-vilotijevic",
-    "https://x.com/Mijuraaa",
-  ],
+  // The person credited as author of the site's pages.
+  author: {
+    name: "Miodrag Vilotijević",
+    url: "https://x.com/Mijuraaa",
+    sameAs: [
+      "https://jigjoy.ai",
+      "https://github.com/Mijura",
+      "https://www.linkedin.com/in/miodrag-vilotijevic",
+      "https://x.com/Mijuraaa",
+    ],
+  },
 } as const;
 
 // Preview image for pages that don't set their own. Next.js replaces the whole
