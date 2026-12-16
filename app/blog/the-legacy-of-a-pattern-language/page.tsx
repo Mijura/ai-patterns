@@ -10,7 +10,7 @@ import { site } from "@/lib/site";
 import { FavoriteQuote } from "@/components/favorite-quote";
 
 const post = posts.find(
-  (item) => item.slug === "pattern-language-for-agentic-systems",
+  (item) => item.slug === "the-legacy-of-a-pattern-language",
 )!;
 const TITLE = post.title;
 const DESCRIPTION = post.description;
@@ -79,7 +79,7 @@ const KEYWORDS = [
   "The Evolution of New Markets",
   "AI agent design patterns",
   "agentic systems",
-  "pattern language for agentic systems",
+  "a pattern language for ai agents",
   "agent harness",
 ];
 
@@ -263,21 +263,21 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <figure className="my-8">
             <div className="grid grid-cols-3 items-center gap-4">
               <Image
-                src="/blog/pattern-language-for-agentic-systems/a-pattern-language.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/a-pattern-language.jpg"
                 alt="A Pattern Language, 1977"
                 width={258}
                 height={385}
                 className="h-auto w-full rounded-lg"
               />
               <Image
-                src="/blog/pattern-language-for-agentic-systems/the-timeless-way-of-building.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/the-timeless-way-of-building.jpg"
                 alt="The Timeless Way of Building"
                 width={257}
                 height={388}
                 className="h-auto w-full rounded-lg"
               />
               <Image
-                src="/blog/pattern-language-for-agentic-systems/christopher-alexander.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/christopher-alexander.jpg"
                 alt="Christopher Alexander"
                 width={1600}
                 height={1062}
@@ -323,7 +323,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/alcove.png"
+              src="/blog/the-legacy-of-a-pattern-language/alcove.png"
               alt="Floor plan of a living room with a fireplace, sofa and armchairs, and a small alcove attached through an arch, holding a table with chairs beneath a window."
               width={1680}
               height={960}
@@ -360,14 +360,14 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <figure className="my-8">
             <div className="grid grid-cols-2 items-center gap-4">
               <Image
-                src="/blog/pattern-language-for-agentic-systems/the-nature-of-order.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/the-nature-of-order.jpg"
                 alt="The Nature of Order, four-volume set"
                 width={1600}
                 height={1443}
                 className="h-auto w-full rounded-lg"
               />
               <Image
-                src="/blog/pattern-language-for-agentic-systems/fifteen-properties.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/fifteen-properties.jpg"
                 alt="Fifteen properties of living structure described in The Nature of Order"
                 width={1105}
                 height={672}
@@ -396,7 +396,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <div className="my-8 grid grid-cols-2 gap-4">
             <figure>
               <Image
-                src="/blog/pattern-language-for-agentic-systems/kent-beck.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/kent-beck.jpg"
                 alt="Kent Beck"
                 width={606}
                 height={633}
@@ -408,7 +408,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             </figure>
             <figure>
               <Image
-                src="/blog/pattern-language-for-agentic-systems/ward-cunningham.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/ward-cunningham.jpg"
                 alt="Ward Cunningham"
                 width={1600}
                 height={1713}
@@ -500,7 +500,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/design-patterns.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/design-patterns.jpg"
               alt="Design Patterns: Elements of Reusable Object-Oriented Software"
               width={612}
               height={612}
@@ -546,7 +546,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/posa.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/posa.jpg"
               alt="Pattern-Oriented Software Architecture: A System of Patterns"
               width={550}
               height={711}
@@ -584,7 +584,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/software-architecture-shaw-garlan.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/software-architecture-shaw-garlan.jpg"
               alt="Software Architecture: Perspectives on an Emerging Discipline"
               width={770}
               height={1000}
@@ -651,7 +651,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/patterns-of-enterprise-application-architecture.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/patterns-of-enterprise-application-architecture.jpg"
               alt="Patterns of Enterprise Application Architecture"
               width={800}
               height={800}
@@ -693,14 +693,14 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <figure className="my-8">
             <div className="grid grid-cols-2 items-center gap-4">
               <Image
-                src="/blog/pattern-language-for-agentic-systems/domain-driven-design.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/domain-driven-design.jpg"
                 alt="Domain-Driven Design: Tackling Complexity in the Heart of Software"
                 width={296}
                 height={391}
                 className="h-auto w-full rounded-lg"
               />
               <Image
-                src="/blog/pattern-language-for-agentic-systems/eric-evans.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/eric-evans.jpg"
                 alt="Eric Evans"
                 width={400}
                 height={534}
@@ -747,7 +747,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/onion-architecture.png"
+              src="/blog/the-legacy-of-a-pattern-language/onion-architecture.png"
               alt="Onion architecture: the domain at the center, surrounded by the application layer and then the infrastructure layer. Dependencies point inward."
               width={1680}
               height={952}
@@ -804,7 +804,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </h3>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/composition-viii.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/composition-viii.jpg"
               alt="Composition VIII — Wassily Kandinsky, 1923"
               width={1600}
               height={1120}
@@ -858,7 +858,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/enterprise-integration-patterns.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/enterprise-integration-patterns.jpg"
               alt="Enterprise Integration Patterns"
               width={1200}
               height={1200}
@@ -957,7 +957,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/hexagonal-architecture.png"
+              src="/blog/the-legacy-of-a-pattern-language/hexagonal-architecture.png"
               alt="Hexagonal architecture: the application at the center exposes ports. Adapters connect those ports to a web UI and tests on the driving side, and to a database and an LLM provider on the driven side."
               width={1680}
               height={1064}
@@ -975,7 +975,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/posa-4.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/posa-4.jpg"
               alt="Pattern-Oriented Software Architecture, Volume 4: A Pattern Language for Distributed Computing"
               width={1000}
               height={1253}
@@ -1051,7 +1051,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/microservices-patterns.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/microservices-patterns.jpg"
               alt="Microservices Patterns"
               width={1200}
               height={1200}
@@ -1133,7 +1133,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/saga.png"
+              src="/blog/the-legacy-of-a-pattern-language/saga.png"
               alt="A Saga for placing an order. Local transactions run in sequence across services: create order, reserve credit, schedule delivery, approve order. Scheduling delivery fails, so compensating transactions run in reverse: release credit, then reject order."
               width={1680}
               height={658}
@@ -1163,21 +1163,21 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           <figure className="my-8">
             <div className="grid grid-cols-3 items-center gap-4">
               <Image
-                src="/blog/pattern-language-for-agentic-systems/rebecca-wirfs-brock.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/rebecca-wirfs-brock.jpg"
                 alt="Rebecca Wirfs-Brock"
                 width={400}
                 height={400}
                 className="h-auto w-full rounded-lg"
               />
               <Image
-                src="/blog/pattern-language-for-agentic-systems/designing-object-oriented-software.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/designing-object-oriented-software.jpg"
                 alt="Designing Object-Oriented Software"
                 width={858}
                 height={1125}
                 className="h-auto w-full rounded-lg"
               />
               <Image
-                src="/blog/pattern-language-for-agentic-systems/object-design.jpg"
+                src="/blog/the-legacy-of-a-pattern-language/object-design.jpg"
                 alt="Object Design: Roles, Responsibilities, and Collaborations"
                 width={846}
                 height={1060}
@@ -1263,7 +1263,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </SectionHeading>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/the-evolution-of-new-markets.jpg"
+              src="/blog/the-legacy-of-a-pattern-language/the-evolution-of-new-markets.jpg"
               alt="The Evolution of New Markets"
               width={319}
               height={500}
@@ -1313,7 +1313,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/dominant-design.png"
+              src="/blog/the-legacy-of-a-pattern-language/dominant-design.png"
               alt="Geroski's curve: the number of firms rises during entry and peaks when a dominant design emerges, then falls during the shakeout, while the market size grows into a new market category."
               width={1680}
               height={1008}
@@ -1398,8 +1398,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             trajectories, figure out what is still missing, and build the
             thing the market ends up selecting.
           </p>
-          <SectionHeading id="towards-a-pattern-language-for-agentic-systems">
-            Towards a Pattern Language for Agentic Systems
+          <SectionHeading id="towards-a-pattern-language-for-ai-agents">
+            Towards a Pattern Language for AI Agents
           </SectionHeading>
           <p className="mt-4">
             Over the past few years, while developing platforms and frameworks
@@ -1412,27 +1412,27 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
-              <Link href="/patterns/loop-checkpoints" className={textLink}>
+              <Link href="/a-pattern-language-for-ai-agents/loop-checkpoints" className={textLink}>
                 Loop Checkpoints
               </Link>{" "}
               — version control for agent execution and state recovery.
             </li>
             <li>
-              <Link href="/patterns/loop-breakpoint" className={textLink}>
+              <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
                 Loop Breakpoint
               </Link>{" "}
               — interception and evaluation of instructions during agent
               execution.
             </li>
             <li>
-              <Link href="/patterns/behavior-policy" className={textLink}>
+              <Link href="/a-pattern-language-for-ai-agents/behavior-policy" className={textLink}>
                 Behavior Policy
               </Link>{" "}
               — enabling agents to change their behavior at runtime.
             </li>
             <li>
               <Link
-                href="/patterns/multi-provider-llm-gateway"
+                href="/a-pattern-language-for-ai-agents/multi-provider-llm-gateway"
                 className={textLink}
               >
                 Multi-provider LLM Gateway
@@ -1462,7 +1462,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
             My ambition is to eventually connect these patterns into something
             larger — a{" "}
             <strong className="text-ink">
-              Pattern Language for Agentic Systems
+              Pattern Language for AI Agents
             </strong>
             .
           </p>
@@ -1551,7 +1551,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <figure className="my-8">
             <Image
-              src="/blog/pattern-language-for-agentic-systems/sala-house.png"
+              src="/blog/the-legacy-of-a-pattern-language/sala-house.png"
               alt="AI-generated drawing of the Sala House on a wooded hillside: a two-story block with striped bands, a tall striped tower behind it, a curved terrace wall in front and a small cube-shaped annex."
               width={1680}
               height={1120}
@@ -1869,8 +1869,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               </a>
             </li>
             <li>
-              <Link href="/patterns" className={textLink}>
-                Pattern Language for Agentic Systems — Miodrag Vilotijević
+              <Link href="/a-pattern-language-for-ai-agents" className={textLink}>
+                A Pattern Language for AI Agents — Miodrag Vilotijević
               </Link>
             </li>
           </ul>

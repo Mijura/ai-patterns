@@ -1,6 +1,6 @@
-# A Pattern Language for Agentic Systems
+# A Pattern Language for AI Agents
 
-In 1977, the architect Christopher Alexander published _A Pattern Language_, and his ideas went on to shape how we design software. I tell that story in [**Pattern Language for Agentic Systems**](https://www.miodragvilotijevic.com/blog/pattern-language-for-agentic-systems).
+In 1977, the architect Christopher Alexander published _A Pattern Language_, and his ideas went on to shape how we design software. I tell that story in [**The Legacy of A Pattern Language**](https://www.miodragvilotijevic.com/blog/the-legacy-of-a-pattern-language).
 
 Today we are building software for AI agents, and its dominant design has not emerged yet. This project collects the recurring problems in agentic systems and their solutions, connected into one **pattern language**, together with a shared vocabulary: the **Agent Glossary**.
 
@@ -32,17 +32,19 @@ Today we are building software for AI agents, and its dominant design has not em
 | [Tool Call](https://www.miodragvilotijevic.com/agent-glossary/tool-call) | A directive issued by a model to execute a function with specific arguments. |
 | [User Prompt](https://www.miodragvilotijevic.com/agent-glossary/user-prompt) | Input provided to a model by a user or an application. |
 
-## Pattern Language for Agentic Systems
+## A Pattern Language for AI Agents
 
-[Browse all patterns →](https://www.miodragvilotijevic.com/patterns)
+[Browse all patterns →](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents)
 
 | Pattern | Type | Summary |
 | --- | --- | --- |
-| [Loop Checkpoints](https://www.miodragvilotijevic.com/patterns/loop-checkpoints) | Behavioral | Gives AI agents version control over their execution, so they can recover their state. |
-| [Behavior Policy](https://www.miodragvilotijevic.com/patterns/behavior-policy) | Behavioral | Lets an AI agent switch between behaviors at runtime as its context changes. |
-| [Loop Breakpoint](https://www.miodragvilotijevic.com/patterns/loop-breakpoint) | Behavioral | Evaluates each instruction before an agent loop advances. |
-| [Multi-provider LLM Gateway](https://www.miodragvilotijevic.com/patterns/multi-provider-llm-gateway) | Integration | Provides a uniform interface for invoking language models from different providers. |
+| [Loop Checkpoints](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/loop-checkpoints) | Behavioral | Gives AI agents version control over their execution, so they can recover their state. |
+| [Behavior Policy](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/behavior-policy) | Behavioral | Lets an AI agent switch between behaviors at runtime as its context changes. |
+| [Loop Breakpoint](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/loop-breakpoint) | Behavioral | Evaluates each instruction before an agent loop advances. |
+| [Multi-provider LLM Gateway](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/multi-provider-llm-gateway) | Integration | Provides a uniform interface for invoking language models from different providers. |
 
 ## Join the movement
 
-A pattern language can't be written by one person. If you build agents, [open an issue](https://github.com/Mijura/miodragvilotijevic.com/issues/new) to propose or challenge a pattern, suggest a glossary term, or send a pull request.
+A pattern language can't be written by one person. If you build agents, you can propose or challenge a pattern, or suggest a glossary term.
+
+**Connect and discuss before you open a pull request.** Reach out on [Discord](https://discord.gg/xuH9DwWQqx) or [open an issue](https://github.com/jigjoy-ai/ai-patterns/issues/new) first, so we can agree on the idea before any work starts. Pull requests that weren't discussed first will be closed.

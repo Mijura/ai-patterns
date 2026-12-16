@@ -32,4 +32,12 @@ export const books: Book[] = [
     coverWidth: 329,
     coverHeight: 500,
   },
+  {
+    title: "Snow Leopard: How Legendary Writers Create a Category of One",
+    author: "Christopher Lochhead, Eddie Yoon, and Nicolas Cole",
+    url: "https://www.amazon.com/dp/1956934456",
+    cover: "/books/snow-leopard.jpg",
+    coverWidth: 324,
+    coverHeight: 500,
+  },
 ];

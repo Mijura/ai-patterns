@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/blog/the-brief-history-of-software-architecture",
-        destination: "/blog/pattern-language-for-agentic-systems",
+        destination: "/blog/the-legacy-of-a-pattern-language",
         permanent: true,
       },
       {
@@ -47,12 +47,22 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/patterns/agent-checkpoints",
-        destination: "/patterns/loop-checkpoints",
+        destination: "/a-pattern-language-for-ai-agents/loop-checkpoints",
         permanent: true,
       },
       {
         source: "/patterns/behavior-rules",
-        destination: "/patterns/behavior-policy",
+        destination: "/a-pattern-language-for-ai-agents/behavior-policy",
+        permanent: true,
+      },
+      {
+        source: "/patterns",
+        destination: "/a-pattern-language-for-ai-agents",
+        permanent: true,
+      },
+      {
+        source: "/patterns/:path*",
+        destination: "/a-pattern-language-for-ai-agents/:path*",
         permanent: true,
       },
     ];
