@@ -242,9 +242,9 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mt-0">
             Have you ever wondered where the connection between software
             engineering and architecture comes from? Why do we call ourselves
@@ -330,7 +330,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={960}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               Alcoves — a small space to withdraw to, while still being part of
               the room.
             </figcaption>
@@ -403,7 +403,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
                 height={633}
                 className="aspect-square h-auto w-full rounded-lg object-cover object-top"
               />
-              <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+              <figcaption className="mt-3 text-center text-[13px] italic text-muted">
                 Kent Beck
               </figcaption>
             </figure>
@@ -415,7 +415,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
                 height={1713}
                 className="aspect-square h-auto w-full rounded-lg object-cover object-top"
               />
-              <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+              <figcaption className="mt-3 text-center text-[13px] italic text-muted">
                 Ward Cunningham
               </figcaption>
             </figure>
@@ -507,7 +507,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={612}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Design Patterns: Elements of Reusable Object-Oriented Software
               </span>
@@ -553,7 +553,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={711}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Pattern-Oriented Software Architecture: A System of Patterns
               </span>
@@ -591,7 +591,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1000}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Software Architecture: Perspectives on an Emerging Discipline
               </span>
@@ -612,7 +612,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <h3
             id="christopher-alexander-addresses-software-engineers"
-            className="mt-8 text-[18px] text-ink"
+            className="mt-8 text-[15px] text-ink"
           >
             Christopher Alexander addresses software engineers
           </h3>
@@ -658,7 +658,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={800}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Patterns of Enterprise Application Architecture
               </span>
@@ -799,7 +799,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <h3
             id="software-development-as-an-art"
-            className="mt-8 text-[18px] text-ink"
+            className="mt-8 text-[15px] text-ink"
           >
             Software development as an art
           </h3>
@@ -811,7 +811,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1120}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               Composition VIII — Wassily Kandinsky, 1923.
             </figcaption>
           </figure>
@@ -865,7 +865,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1200}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Enterprise Integration Patterns: Designing, Building, and
                 Deploying Messaging Solutions
@@ -982,7 +982,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1253}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Pattern-Oriented Software Architecture, Volume 4: A Pattern
                 Language for Distributed Computing
@@ -1058,7 +1058,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1200}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 Microservices Patterns
               </span>
@@ -1140,7 +1140,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={658}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               A Saga: when one local transaction fails, compensating
               transactions undo the completed steps.
             </figcaption>
@@ -1270,7 +1270,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={500}
               className="mx-auto h-auto w-full max-w-sm rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               <span className="font-semibold not-italic text-ink">
                 The Evolution of New Markets
               </span>
@@ -1320,7 +1320,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1008}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               Geroski Curve — The rise of dominant design.
             </figcaption>
           </figure>
@@ -1340,7 +1340,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1050}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               Evans&apos;s Breakthrough — a new concept realized after a long
               stretch of refactoring.
             </figcaption>
@@ -1558,7 +1558,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               height={1120}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               An AI-generated interpretation of the Sala House, Albany,
               California (1984) — the first house Christopher Alexander
               designed and built in the United States.
@@ -1566,11 +1566,11 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </figure>
           <hr className="mt-14 border-line" />
           <SectionHeading id="references">References</SectionHeading>
-          <h3 id="books" className="mt-8 text-[18px] text-ink">
+          <h3 id="books" className="mt-8 text-[15px] text-ink">
             Books
           </h3>
           <div className="mt-4 overflow-x-auto">
-            <table className="w-full text-left text-[16px]">
+            <table className="w-full text-left text-[14px]">
               <thead>
                 <tr className="border-b border-line text-ink">
                   <th className="py-2 pr-4 font-semibold">Year</th>
@@ -1727,7 +1727,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </div>
           <h3
             id="papers-and-presentations"
-            className="mt-8 text-[18px] text-ink"
+            className="mt-8 text-[15px] text-ink"
           >
             Papers and presentations
           </h3>
@@ -1814,7 +1814,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </ul>
           <h3
             id="online-pattern-collections"
-            className="mt-8 text-[18px] text-ink"
+            className="mt-8 text-[15px] text-ink"
           >
             Online pattern collections
           </h3>
@@ -1880,7 +1880,7 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
         <PostAuthor author={post.author} />
 
         <p className="mt-8 border-t border-line pt-8">
-          <Link href="/" className={`text-[18px] ${textLink}`}>
+          <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>

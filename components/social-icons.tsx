@@ -8,7 +8,7 @@ export function SocialIcons({ author }: { author: Author }) {
   ];
 
   return (
-    <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[16px] text-muted">
+    <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] text-muted">
       {socials.map((social) => (
         <li key={social.href}>
           <a

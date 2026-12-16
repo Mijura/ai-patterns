@@ -16,7 +16,7 @@ export function NewsletterSignup() {
           >
             Newsletter
           </h2>
-          <p className="mt-3 text-[16px] text-muted italic">
+          <p className="mt-3 text-[13px] text-muted italic">
             Get new glossary entries and AI system patterns in your inbox.
           </p>
           <NewsletterForm />

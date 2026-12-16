@@ -96,7 +96,7 @@ export default function AgentPage() {
           {TITLE}
         </h1>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
             An AI agent is an artificial intelligence system that can
             understand a goal, make decisions, use tools, and take actions to
@@ -148,7 +148,7 @@ export default function AgentPage() {
         <p className="mt-16">
           <Link
             href="/agent-glossary"
-            className="text-[18px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
           >
             Back to the glossary
           </Link>

@@ -132,9 +132,9 @@ export default function BehaviorPolicyPage() {
           {TITLE}
         </h1>
         <AuthorTag className="mt-4" />
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <SectionHeading id="intent" className="mt-0">
             Intent
           </SectionHeading>
@@ -335,7 +335,7 @@ export default function BehaviorPolicyPage() {
             . The edit context and directives are specific to this example.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             1. Model the agent&apos;s situation
           </h3>
           <CodeBlock>
@@ -353,7 +353,7 @@ type EditInput = { path: string }`}
             that can change the decision.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             2. Define the conditions
           </h3>
           <CodeBlock>
@@ -372,7 +372,7 @@ class RevisionChanged extends ConditionContract<EditContext> {
 }`}
           </CodeBlock>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             3. Resolve the action input
           </h3>
           <CodeBlock>
@@ -388,7 +388,7 @@ class ResolveEditInput implements InputResolverContract<EditContext, EditInput> 
             the conditions.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             4. Represent the behaviors as commands
           </h3>
           <CodeBlock>
@@ -418,7 +418,7 @@ class ReconsiderEdit implements CommandContract<EditInput, EditDirective> {
             them to the model.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             5. Compose the agent&apos;s policy
           </h3>
           <CodeBlock>
@@ -444,7 +444,7 @@ class ReconsiderEdit implements CommandContract<EditInput, EditDirective> {
             such as recording a review request and notifying the reviewer.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             6. Evaluate at the decision point
           </h3>
           <CodeBlock>
@@ -489,7 +489,7 @@ return await command.invoke(input)`}
           </p>
 
           <SectionHeading id="consequences">Consequences</SectionHeading>
-          <h3 className="mt-6 text-[18px] text-ink">Benefits</h3>
+          <h3 className="mt-6 text-[15px] text-ink">Benefits</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">
@@ -514,7 +514,7 @@ return await command.invoke(input)`}
               without running inference or modifying a file.
             </li>
           </ul>
-          <h3 className="mt-6 text-[18px] text-ink">Liabilities</h3>
+          <h3 className="mt-6 text-[15px] text-ink">Liabilities</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">
@@ -613,7 +613,7 @@ return await command.invoke(input)`}
         </div>
 
         <p className="mt-16">
-          <Link href="/a-pattern-language-for-ai-agents" className={`text-[18px] ${textLink}`}>
+          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>

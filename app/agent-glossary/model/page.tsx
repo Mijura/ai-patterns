@@ -99,7 +99,7 @@ export default function ModelPage() {
           {TITLE}
         </h1>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
             A <strong className="font-medium text-ink">model</strong> is a
             trained AI system that generates content from the context it
@@ -168,7 +168,7 @@ export default function ModelPage() {
         <p className="mt-16">
           <Link
             href="/agent-glossary"
-            className="text-[18px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
           >
             Back to the glossary
           </Link>

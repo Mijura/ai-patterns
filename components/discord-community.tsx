@@ -14,7 +14,7 @@ export function DiscordCommunity() {
         >
           Community
         </h2>
-        <p className="mt-3 flex items-center gap-2 text-[16px] text-muted italic">
+        <p className="mt-3 flex items-center gap-2 text-[13px] text-muted italic">
           Join our Discord community of AI Engineers
           <a
             href={DISCORD_URL}

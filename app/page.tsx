@@ -37,7 +37,7 @@ export default function Home() {
       <h1 className="sr-only">{site.name}</h1>
       <section
         aria-label="Introduction"
-        className="text-[18px] leading-relaxed text-ink/80"
+        className="text-[15px] leading-relaxed text-ink/80"
       >
         <p className="mb-6">
           A Pattern Language for AI Agents is a movement of engineers who
@@ -68,7 +68,7 @@ export default function Home() {
           <SectionLabel id="glossary-heading" index="01">
             Agent Glossary
           </SectionLabel>
-          <p className="mt-3 text-[16px] text-muted italic">
+          <p className="mt-3 text-[13px] text-muted italic">
             I&apos;m collecting terms for AI systems, and sharing them{" "}
             <Link
               href="/agent-glossary"
@@ -88,7 +88,7 @@ export default function Home() {
           <SectionLabel id="patterns-heading" index="02">
             A Pattern Language for AI Agents
           </SectionLabel>
-          <p className="mt-3 text-[16px] text-muted italic">
+          <p className="mt-3 text-[13px] text-muted italic">
             I&apos;m collecting design patterns for AI systems, and sharing them{" "}
             <Link
               href="/a-pattern-language-for-ai-agents"
@@ -122,7 +122,7 @@ export default function Home() {
         <SectionLabel id="newsletter-heading" index="03">
           Newsletter
         </SectionLabel>
-        <p className="mt-3 text-[16px] text-muted italic">
+        <p className="mt-3 text-[13px] text-muted italic">
           Get new glossary entries and AI system patterns in your inbox.
         </p>
         <NewsletterForm />

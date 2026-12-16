@@ -127,7 +127,7 @@ export default function ContextItemsPage() {
           {TITLE}
         </h1>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
             Context items are the individual pieces of information that make up
             a model&apos;s context.
@@ -144,7 +144,7 @@ export default function ContextItemsPage() {
           </figure>
 
           <div className="overflow-hidden rounded-sm border border-white/25">
-            <table className="w-full border-collapse text-left text-[18px]">
+            <table className="w-full border-collapse text-left text-[15px]">
               <thead>
                 <tr className="bg-white/5 font-mono text-[11px] tracking-[0.18em] text-muted uppercase">
                   <th
@@ -239,7 +239,7 @@ export default function ContextItemsPage() {
         <p className="mt-16">
           <Link
             href="/agent-glossary"
-            className="text-[18px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+            className="text-[15px] text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
           >
             Back to the glossary
           </Link>

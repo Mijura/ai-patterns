@@ -20,7 +20,7 @@ const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
 
 function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="font-mono text-[16px] text-ink">{children}</code>;
+  return <code className="font-mono text-[13px] text-ink">{children}</code>;
 }
 
 function SectionHeading({
@@ -124,9 +124,9 @@ export default function DomainDistillation() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mt-0">
             When we started building Mozaik, our goal was simple:{" "}
             <span className="text-ink">
@@ -763,7 +763,7 @@ export default function DomainDistillation() {
         <PostAuthor author={post.author} />
 
         <p className="mt-8 border-t border-line pt-8">
-          <Link href="/" className={`text-[18px] ${textLink}`}>
+          <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>
