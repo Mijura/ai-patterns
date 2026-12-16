@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
+import { BlogList } from "@/components/blog-list";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
-import { PostCard } from "@/components/post-card";
 import { SiteFooter } from "@/components/site-footer";
 import { getAllPostsByDate } from "@/data/posts";
 import { defaultOgImage, site } from "@/lib/site";
@@ -72,18 +72,8 @@ export default function BlogPage() {
         <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
-        <ul className="mt-10 grid gap-6 sm:grid-cols-2">
-          {posts.map((post) => (
-            <li key={post.slug}>
-              <PostCard
-                post={post}
-                className="h-full"
-                sizes="(min-width: 768px) 384px, (min-width: 640px) 50vw, 100vw"
-              />
-            </li>
-          ))}
-        </ul>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <BlogList posts={posts} />
       </article>
 
       <NewsletterSignup />

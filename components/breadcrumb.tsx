@@ -8,7 +8,7 @@ export function Breadcrumb({
   items: { label: string; href: string }[];
 }) {
   return (
-    <nav aria-label="Breadcrumb" className="mb-6 text-[16px] text-muted">
+    <nav aria-label="Breadcrumb" className="mb-6 text-[13px] text-muted">
       <JsonLd
         data={{
           "@context": "https://schema.org",

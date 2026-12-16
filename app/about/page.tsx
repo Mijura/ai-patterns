@@ -67,7 +67,7 @@ export default function AboutPage() {
         <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mb-6">
             We&apos;re{" "}
             <a

@@ -87,7 +87,7 @@ export default function PatternsPage() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
         <PatternList />
       </article>
 

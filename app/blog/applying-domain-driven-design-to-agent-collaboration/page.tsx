@@ -122,9 +122,9 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mt-0">
             In the past few years, I have built software architecture on various
             projects. Before starting my own startup. I led 30 engineers
@@ -540,7 +540,7 @@ export default function ApplyingDomainDrivenDesignToAgentCollaboration() {
         <PostAuthor author={post.author} />
 
         <p className="mt-8 border-t border-line pt-8">
-          <Link href="/" className={`text-[18px] ${textLink}`}>
+          <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>

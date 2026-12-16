@@ -120,9 +120,9 @@ export default function TheMomentOfJoy() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mt-0">
             For a long time, my co-founder and I were struggling to answer one
             of the most important questions every startup faces: why are we
@@ -192,7 +192,7 @@ export default function TheMomentOfJoy() {
           />
         </figure>
 
-        <div className="text-[18px] leading-relaxed text-ink/80">
+        <div className="text-[15px] leading-relaxed text-ink/80">
           <p className="mt-4">
             His reaction pulled me back years earlier, to my own first
             breakthrough as a software creator.
@@ -283,7 +283,7 @@ export default function TheMomentOfJoy() {
         <PostAuthor author={post.author} />
 
         <p className="mt-8 border-t border-line pt-8">
-          <Link href="/" className={`text-[18px] ${textLink}`}>
+          <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>

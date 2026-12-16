@@ -39,7 +39,7 @@ function SectionHeading({
 }
 
 function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="font-mono text-[16px] text-ink">{children}</code>;
+  return <code className="font-mono text-[13px] text-ink">{children}</code>;
 }
 
 const FLOWS = [
@@ -162,9 +162,9 @@ export default function MemoryBenchmark() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
           <p className="mt-0">
             There are two common ways to give an agent long-term memory. The
             harness can search a memory store before every call and put the
@@ -188,7 +188,7 @@ export default function MemoryBenchmark() {
             answer to the question of who decides when to look something up.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             1. No memory: the baseline
           </h3>
           <p className="mt-4">
@@ -199,7 +199,7 @@ export default function MemoryBenchmark() {
           </p>
           <FlowCard flow={FLOWS[0]} />
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             2. Preloaded: the harness decides
           </h3>
           <p className="mt-4">
@@ -217,7 +217,7 @@ export default function MemoryBenchmark() {
             calls in any run.
           </p>
 
-          <h3 className="mt-8 text-[18px] text-ink">
+          <h3 className="mt-8 text-[15px] text-ink">
             3. MCP only: the model decides
           </h3>
           <p className="mt-4">
@@ -248,7 +248,7 @@ export default function MemoryBenchmark() {
               height={1038}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               The three agents, created in JigJoy Studio.
             </figcaption>
           </figure>
@@ -268,7 +268,7 @@ export default function MemoryBenchmark() {
               height={914}
               className="h-auto w-full rounded-lg"
             />
-            <figcaption className="mt-3 text-center text-[16px] italic text-muted">
+            <figcaption className="mt-3 text-center text-[13px] italic text-muted">
               The deployed MCP agent and the call the harness makes to it.
             </figcaption>
           </figure>
@@ -482,7 +482,7 @@ export default function MemoryBenchmark() {
         <PostAuthor author={post.author} />
 
         <p className="mt-8 border-t border-line pt-8">
-          <Link href="/" className={`text-[18px] ${textLink}`}>
+          <Link href="/" className={`text-[15px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>

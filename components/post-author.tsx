@@ -2,7 +2,7 @@ import type { Author } from "@/lib/authors";
 
 export function PostAuthor({ author }: { author: Author }) {
   return (
-    <p className="mt-16 text-[16px] text-muted">
+    <p className="mt-16 text-[13px] text-muted">
       Written by{" "}
       <a
         href={author.url}

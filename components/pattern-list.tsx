@@ -12,7 +12,7 @@ export function PatternList() {
   return (
     <dl className="mt-10 flex flex-col gap-3">
       {entries.map((entry) => (
-        <div key={entry.slug} className="text-[18px] leading-relaxed">
+        <div key={entry.slug} className="text-[15px] leading-relaxed">
           <dt className="inline">
             <Link
               href={entry.href}
