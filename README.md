@@ -47,4 +47,4 @@ Today we are building software for AI agents, and its dominant design has not em
 
 A pattern language can't be written by one person. If you build agents, you can propose or challenge a pattern, or suggest a glossary term.
 
-**Connect and discuss before you open a pull request.** Reach out on [Discord](https://discord.gg/xuH9DwWQqx) or [open an issue](https://github.com/Mijura/ai-patterns/issues/new) first, so we can agree on the idea before any work starts. Pull requests that weren't discussed first will be closed.
+**Connect and discuss before you open a pull request.** Reach out on [Discord](https://discord.gg/xuH9DwWQqx) or [open an issue](https://github.com/jigjoy-ai/ai-patterns/issues/new) first, so we can agree on the idea before any work starts. Pull requests that weren't discussed first will be closed.
