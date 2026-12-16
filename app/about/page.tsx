@@ -18,8 +18,8 @@ const textLink =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  authors: [{ name: site.name, url: site.url }],
-  creator: site.name,
+  authors: [{ name: site.author.name, url: site.author.url }],
+  creator: site.author.name,
   alternates: {
     canonical,
   },

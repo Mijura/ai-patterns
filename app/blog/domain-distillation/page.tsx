@@ -45,8 +45,8 @@ function SectionHeading({
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  authors: [{ name: site.name, url: site.url }],
-  creator: site.name,
+  authors: [{ name: site.author.name, url: site.author.url }],
+  creator: site.author.name,
   alternates: {
     canonical,
   },
@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     type: "article",
     publishedTime: post.publishedAt,
-    authors: [site.name],
+    authors: [site.author.name],
     images: [
       {
         url: imageUrl,
@@ -100,13 +100,13 @@ export default function DomainDistillation() {
           dateModified: post.publishedAt,
           author: {
             "@type": "Person",
-            name: site.name,
-            url: site.url,
+            name: site.author.name,
+            url: site.author.url,
           },
           publisher: {
             "@type": "Person",
-            name: site.name,
-            url: site.url,
+            name: site.author.name,
+            url: site.author.url,
           },
           mainEntityOfPage: {
             "@type": "WebPage",

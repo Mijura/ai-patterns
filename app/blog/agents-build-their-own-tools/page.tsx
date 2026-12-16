@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   authors: [{ name: post.author.name, url: post.author.url }],
-  creator: site.name,
+  creator: site.author.name,
   alternates: {
     canonical,
   },
@@ -105,8 +105,8 @@ export default function AgentsBuildTheirOwnTools() {
           },
           publisher: {
             "@type": "Person",
-            name: site.name,
-            url: site.url,
+            name: site.author.name,
+            url: site.author.url,
           },
           mainEntityOfPage: {
             "@type": "WebPage",

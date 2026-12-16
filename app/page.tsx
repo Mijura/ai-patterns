@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="flex flex-col gap-16 lg:gap-20">
-      <h1 className="sr-only">{site.name}</h1>
+      <h1 className="sr-only">{site.title}</h1>
       <section
         aria-label="Introduction"
         className="text-[15px] leading-relaxed text-ink/80"
