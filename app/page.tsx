@@ -53,7 +53,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
           >
-            Join us
+            Join Discord
           </a>
           .
         </p>
