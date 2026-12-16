@@ -50,3 +50,9 @@ Patterns take several iterations and revisions to reach the right abstraction an
 | [Behavior Policy](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/behavior-policy) | Behavioral | Lets an AI agent switch between behaviors at runtime as its context changes. |
 | [Loop Breakpoint](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/loop-breakpoint) | Behavioral | Evaluates each instruction before an agent loop advances. |
 | [Multi-provider LLM Gateway](https://www.miodragvilotijevic.com/a-pattern-language-for-ai-agents/multi-provider-llm-gateway) | Integration | Provides a uniform interface for invoking language models from different providers. |
+
+## About us
+
+We're [Miodrag Vilotijević](https://github.com/Mijura) and [Miodrag Todorović](https://github.com/Lotus015), co-founders of JigJoy. For the last three years, we have been building open-source AI projects: a vibe coding platform, a TypeScript framework for concurrent agents, a software factory on top of it, and [Hronika](https://hronika.io), version control for AI agents. Along the way, we noticed established patterns and introduced our own to solve the problems we ran into. This project collects them.
+
+Contact me at [miodrag.vilotijevic@jigjoy.ai](mailto:miodrag.vilotijevic@jigjoy.ai) or on [X](https://x.com/Mijuraaa).
