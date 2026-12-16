@@ -31,7 +31,7 @@ export function ProfileAside({
         Vilotijević
       </NameTag>
       <p className="mt-5 text-[15px] leading-relaxed text-muted">
-        Building developer tools and frameworks for AI systems.{" "}
+        Bringing Supple Design to agent harnesses.{" "}
         <a
           href="https://github.com/jigjoy-ai/mozaik-agent"
           target="_blank"
