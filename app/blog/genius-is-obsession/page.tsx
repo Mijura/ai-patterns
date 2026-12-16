@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PostAuthor } from "@/components/post-author";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
@@ -119,9 +120,9 @@ export default function GeniusIsObsession() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <p className="mt-0">
             The guy with name Miodrag opened a book on a quiet evening.{" "}
             <em>The Evolution of New Markets</em> by Paul Geroski. Cars.
@@ -146,12 +147,12 @@ export default function GeniusIsObsession() {
             height={576}
             className="h-auto w-full rounded-lg"
           />
-          <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+          <figcaption className="mt-3 text-center text-[16px] italic text-muted">
             Chris Eubank Sr. - <em>&quot;Genius is obsession.&quot;</em>
           </figcaption>
         </figure>
 
-        <div className="text-[15px] leading-relaxed text-ink/80">
+        <div className="text-[18px] leading-relaxed text-ink/80">
           <p className="mt-4">
             <em>Genius is obsession!</em>
           </p>
@@ -171,13 +172,13 @@ export default function GeniusIsObsession() {
             height={639}
             className="h-auto w-full rounded-lg"
           />
-          <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+          <figcaption className="mt-3 text-center text-[16px] italic text-muted">
             Chris Eubank Sr in the ring against Nigel Benn —{" "}
             <em>&quot;Activate your brilliance.&quot;</em>
           </figcaption>
         </figure>
 
-        <div className="text-[15px] leading-relaxed text-ink/80">
+        <div className="text-[18px] leading-relaxed text-ink/80">
           <p className="mt-4">
             Miodrag looked back at the page. Geroski was writing about something
             called the dominant design — the moment a market stops wandering and
@@ -296,8 +297,10 @@ export default function GeniusIsObsession() {
           <p className="mt-4">And he has not stopped.</p>
         </div>
 
-        <p className="mt-16">
-          <Link href="/" className={`text-[15px] ${textLink}`}>
+        <PostAuthor author={post.author} />
+
+        <p className="mt-8 border-t border-line pt-8">
+          <Link href="/" className={`text-[18px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>

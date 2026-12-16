@@ -1,9 +1,14 @@
+import { githubUsernames } from "@/lib/authors";
 import { getGitHubContributions } from "@/lib/github-contributions";
 
-const GITHUB_USERNAME = "Mijura";
+export async function GET(request: Request) {
+  const requested = new URL(request.url).searchParams.get("user") ?? "Mijura";
+  // Only serve the co-founders' activity, not arbitrary GitHub users.
+  if (!githubUsernames.includes(requested)) {
+    return Response.json({ error: "Unknown user." }, { status: 404 });
+  }
 
-export async function GET() {
-  const data = await getGitHubContributions(GITHUB_USERNAME);
+  const data = await getGitHubContributions(requested);
 
   if (!data) {
     return Response.json(

@@ -21,7 +21,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/writing",
-        destination: "/#blog",
+        destination: "/blog",
         permanent: true,
       },
       {

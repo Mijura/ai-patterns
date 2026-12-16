@@ -70,7 +70,7 @@ export default function GlossaryPage() {
         <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
         <GlossaryList />
       </article>
 

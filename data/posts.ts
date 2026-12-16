@@ -1,4 +1,4 @@
-export const POSTS_PER_PAGE = 2;
+import { type Author, authors } from "@/lib/authors";
 
 export type Post = {
   slug: string;
@@ -8,6 +8,7 @@ export type Post = {
   image: string;
   imageAlt: string;
   publishedAt: string;
+  author: Author;
   pinned?: boolean;
 };
 
@@ -22,6 +23,7 @@ export const posts: Post[] = [
     imageAlt:
       "Diagram: code an agent writes in session 1 ends up inline or in /tmp, used in 0 of 12 later sessions; as a script in the repo, used in 3 of 12; or as a skill or plugin, used in 10 of 12 after a restart",
     publishedAt: "2026-12-17T10:00:00.000Z",
+    author: authors.todorovic,
   },
   {
     slug: "the-legacy-of-a-pattern-language",
@@ -33,6 +35,7 @@ export const posts: Post[] = [
     imageAlt:
       "Abstract architectural drawing of hatched blocks arranged in linear, central, axial, grid, radial and clustered patterns",
     publishedAt: "2026-12-13T10:00:00.000Z",
+    author: authors.vilotijevic,
     pinned: true,
   },
   {
@@ -46,6 +49,7 @@ export const posts: Post[] = [
     imageAlt:
       "A colored architecture diagram of the Hronika checkpoints service in EventCatalog, with the API gateway, the SDK, and the checkpoints table",
     publishedAt: "2026-12-11T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "applying-domain-driven-design-to-agent-collaboration",
@@ -58,6 +62,7 @@ export const posts: Post[] = [
     imageAlt:
       "Agent loop: context preparation leads to an inference request, which either ends as a model answer or calls a tool that points back to the inference request",
     publishedAt: "2026-12-09T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "memory-benchmark",
@@ -69,6 +74,7 @@ export const posts: Post[] = [
     imageAlt:
       "Preloaded memory flow: the harness sends the question to a Mem0 search, and the 5 memories with the history and question go to Haiku, which answers",
     publishedAt: "2026-11-25T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "domain-distillation",
@@ -80,6 +86,7 @@ export const posts: Post[] = [
     imageAlt:
       "A dense monolith of many concepts distilled into two clean domains, each keeping one essential concept",
     publishedAt: "2026-11-15T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "we-all-look-the-same",
@@ -90,6 +97,7 @@ export const posts: Post[] = [
     imageAlt:
       "A grid of identical products, with one opened under a lens to show the detailed systems under the hood",
     publishedAt: "2026-09-17T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "the-beauty-of-designing-software",
@@ -101,6 +109,7 @@ export const posts: Post[] = [
     imageAlt:
       "A viewfinder framing one coherent composition of shapes from a field of scattered ones",
     publishedAt: "2026-07-15T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "genius-is-obsession",
@@ -112,6 +121,7 @@ export const posts: Post[] = [
     imageAlt:
       "Technological trajectories: many experimental paths die out while a few converge on a dominant design",
     publishedAt: "2026-06-23T10:00:00.000Z",
+    author: authors.vilotijevic,
   },
   {
     slug: "the-moment-of-joy",
@@ -122,6 +132,7 @@ export const posts: Post[] = [
     imageAlt:
       "Nested squares imagined in dash-dot outline become a solid built form, with a spark of joy",
     publishedAt: "2025-08-03T00:00:00.000Z",
+    author: authors.vilotijevic,
   },
 ];
 
@@ -129,27 +140,9 @@ export function getPinnedPosts() {
   return posts.filter((post) => post.pinned);
 }
 
-export function getSortedPosts() {
-  return posts
-    .filter((post) => !post.pinned)
-    .sort(
+export function getAllPostsByDate() {
+  return [...posts].sort(
     (a, b) => +new Date(b.publishedAt) - +new Date(a.publishedAt),
   );
 }
 
-export function getPageCount() {
-  return Math.max(1, Math.ceil(getSortedPosts().length / POSTS_PER_PAGE));
-}
-
-export function getPostsPage(page: number) {
-  const sorted = getSortedPosts();
-  const totalPages = getPageCount();
-  const current = Math.min(Math.max(1, page), totalPages);
-  const start = (current - 1) * POSTS_PER_PAGE;
-
-  return {
-    items: sorted.slice(start, start + POSTS_PER_PAGE),
-    page: current,
-    totalPages,
-  };
-}

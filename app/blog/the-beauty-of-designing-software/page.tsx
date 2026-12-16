@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PostAuthor } from "@/components/post-author";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
@@ -100,9 +101,9 @@ export default function TheBeautyOfDesigningSoftware() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <p className="mt-0">
             Very few people realize that the Big Blue Book is also an ultimate
             guide to category design.
@@ -168,13 +169,13 @@ export default function TheBeautyOfDesigningSoftware() {
             height={709}
             className="h-auto w-full rounded-lg"
           />
-          <figcaption className="mt-3 text-center text-[13px] italic text-muted">
+          <figcaption className="mt-3 text-center text-[16px] italic text-muted">
             Composition VIII (1923) by Wassily Kandinsky — the artwork on the
             cover of Eric Evans&rsquo; Domain-Driven Design.
           </figcaption>
         </figure>
 
-        <div className="text-[15px] leading-relaxed text-ink/80">
+        <div className="text-[18px] leading-relaxed text-ink/80">
           <p className="mt-4">
             That is what software development can become when we truly apply
             Domain-Driven Design.
@@ -186,8 +187,10 @@ export default function TheBeautyOfDesigningSoftware() {
           </p>
         </div>
 
-        <p className="mt-16">
-          <Link href="/" className={`text-[15px] ${textLink}`}>
+        <PostAuthor author={post.author} />
+
+        <p className="mt-8 border-t border-line pt-8">
+          <Link href="/" className={`text-[18px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>
