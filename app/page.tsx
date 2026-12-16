@@ -42,30 +42,22 @@ export default function Home() {
         className="max-w-xl text-[15px] leading-relaxed text-ink/80"
       >
         <p className="mb-6">
-          Welcome to A Pattern Language for AI Agents. Each pattern describes
-          a recurring problem engineers face when building agent harnesses,
-          and a solution others can reuse.
-        </p>
-        <p className="mb-6">
-          Patterns take several iterations and revisions to reach the right
-          abstraction and to uncover new possibilities. Every discussion,
-          proposal, or suggestion is valid and contributes to that.
+          A Pattern Language for AI Agents is a movement of engineers who
+          spot recurring problems in building agents and harnesses, and
+          shape solutions others can reuse.
         </p>
         <p>
-          I&apos;d like this to grow into a community where engineers
-          contribute patterns, discuss when they work, and share what happened
-          when they tried them. If you notice an established pattern I&apos;ve
-          missed, or you&apos;ve introduced one of your own to solve a
-          problem,{" "}
+          Every pattern takes several iterations to get right, so every
+          discussion, proposal, or suggestion counts.{" "}
           <a
             href="https://discord.gg/xuH9DwWQqx"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
           >
-            let&apos;s connect
-          </a>{" "}
-          and add it to the catalog.
+            Join us
+          </a>
+          .
         </p>
       </section>
 
