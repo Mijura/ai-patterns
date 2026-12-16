@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 const links = [
-  { href: "/a-pattern-language-for-ai-agents", label: "Design Patterns" },
+  { href: "/design-patterns", label: "Design Patterns" },
   { href: "/agent-glossary", label: "Agent Glossary" },
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About us" },

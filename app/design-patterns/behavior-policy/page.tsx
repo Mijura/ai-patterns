@@ -18,13 +18,13 @@ const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/a-pattern-language-for-ai-agents/behavior-policy/thumbnail.png";
+const thumbnailUrl = "/design-patterns/behavior-policy/thumbnail.png";
 const thumbnailAlt =
   "An event and a policy of behaviors are evaluated into a command. Rules can be added to or removed from the policy.";
-const classDiagramUrl = "/a-pattern-language-for-ai-agents/behavior-policy/class-diagram.png";
+const classDiagramUrl = "/design-patterns/behavior-policy/class-diagram.png";
 const classDiagramAlt =
   "Class diagram of the Behavior Policy pattern. An agent evaluates a policy with the current context. The policy contains behavior rules, and each rule refers to a condition, an input resolver, and a command.";
-const sequenceDiagramUrl = "/a-pattern-language-for-ai-agents/behavior-policy/sequence-diagram.png";
+const sequenceDiagramUrl = "/design-patterns/behavior-policy/sequence-diagram.png";
 const sequenceDiagramAlt =
   "Sequence diagram of an edit policy. The agent harness asks the rule engine to apply the policy. The engine tests conditions, resolves edit input, invokes a command, and returns a directive. When the file revision matches, the harness applies the edit. When the file has changed, the harness rereads it and applies the policy again.";
 
@@ -114,7 +114,7 @@ export default function BehaviorPolicyPage() {
             url: site.author.url,
           },
           image: `${site.url}${thumbnailUrl}`,
-          isPartOf: `${site.url}/a-pattern-language-for-ai-agents`,
+          isPartOf: `${site.url}/design-patterns`,
         }}
       />
       <article>
@@ -122,8 +122,8 @@ export default function BehaviorPolicyPage() {
           items={[
             { label: "Homepage", href: "/" },
             {
-              label: "A Pattern Language for AI Agents",
-              href: "/a-pattern-language-for-ai-agents",
+              label: "Design Patterns",
+              href: "/design-patterns",
             },
             { label: TITLE, href: canonical },
           ]}
@@ -559,7 +559,7 @@ return await command.invoke(input)`}
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">
-                <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
+                <Link href="/design-patterns/loop-breakpoint" className={textLink}>
                   Loop Breakpoint
                 </Link>
                 .
@@ -604,7 +604,7 @@ return await command.invoke(input)`}
           </p>
           <p className="mt-4">
             Related pattern:{" "}
-            <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
+            <Link href="/design-patterns/loop-breakpoint" className={textLink}>
               Loop Breakpoint
             </Link>{" "}
             — the execution boundary at which an agent can consult its rules
@@ -613,7 +613,7 @@ return await command.invoke(input)`}
         </div>
 
         <p className="mt-16">
-          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
+          <Link href="/design-patterns" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>

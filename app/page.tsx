@@ -40,7 +40,10 @@ export default function Home() {
         className="text-[15px] leading-relaxed text-ink/80"
       >
         <p className="mb-6">
-          A Pattern Language for AI Agents is a movement of engineers who
+          <strong className="font-semibold text-white">
+            A Pattern Language for AI Agents
+          </strong>{" "}
+          is a movement of engineers who
           spot recurring problems in building agents and harnesses, and
           shape solutions others can reuse.
         </p>
@@ -69,14 +72,14 @@ export default function Home() {
             Design Patterns
           </SectionLabel>
           <p className="mt-3 text-[13px] text-muted italic">
-            I&apos;m collecting design patterns for AI systems, and sharing them{" "}
+            A growing collection of{" "}
             <Link
-              href="/a-pattern-language-for-ai-agents"
+              href="/design-patterns"
               className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
             >
-              here
-            </Link>
-            .
+              design patterns
+            </Link>{" "}
+            for AI systems.
           </p>
         </section>
 
@@ -89,12 +92,12 @@ export default function Home() {
             Agent Glossary
           </SectionLabel>
           <p className="mt-3 text-[13px] text-muted italic">
-            I&apos;m collecting terms for AI systems, and sharing them{" "}
+            A growing collection of concise explanations for the{" "}
             <Link
               href="/agent-glossary"
               className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
             >
-              here
+              concepts behind AI agents
             </Link>
             .
           </p>

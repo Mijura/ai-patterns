@@ -1413,27 +1413,27 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
           </p>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
-              <Link href="/a-pattern-language-for-ai-agents/loop-checkpoints" className={textLink}>
+              <Link href="/design-patterns/loop-checkpoints" className={textLink}>
                 Loop Checkpoints
               </Link>{" "}
               — version control for agent execution and state recovery.
             </li>
             <li>
-              <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
+              <Link href="/design-patterns/loop-breakpoint" className={textLink}>
                 Loop Breakpoint
               </Link>{" "}
               — interception and evaluation of instructions during agent
               execution.
             </li>
             <li>
-              <Link href="/a-pattern-language-for-ai-agents/behavior-policy" className={textLink}>
+              <Link href="/design-patterns/behavior-policy" className={textLink}>
                 Behavior Policy
               </Link>{" "}
               — enabling agents to change their behavior at runtime.
             </li>
             <li>
               <Link
-                href="/a-pattern-language-for-ai-agents/multi-provider-llm-gateway"
+                href="/design-patterns/multi-provider-llm-gateway"
                 className={textLink}
               >
                 Multi-provider LLM Gateway
@@ -1870,8 +1870,8 @@ export default function TheBriefHistoryOfSoftwareArchitecture() {
               </a>
             </li>
             <li>
-              <Link href="/a-pattern-language-for-ai-agents" className={textLink}>
-                A Pattern Language for AI Agents — Miodrag Vilotijević
+              <Link href="/design-patterns" className={textLink}>
+                Design Patterns — Miodrag Vilotijević
               </Link>
             </li>
           </ul>

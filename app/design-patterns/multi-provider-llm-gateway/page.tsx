@@ -19,10 +19,10 @@ const canonical = entry.href;
 
 const textLink =
   "text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink";
-const thumbnailUrl = "/a-pattern-language-for-ai-agents/multi-provider-llm-gateway/thumbnail.png";
+const thumbnailUrl = "/design-patterns/multi-provider-llm-gateway/thumbnail.png";
 const thumbnailAlt =
   "A client sends an inference request to an LLM gateway, which routes it to OpenAI, Anthropic, or Gemini.";
-const imageUrl = "/a-pattern-language-for-ai-agents/multi-provider-llm-gateway/class-diagram.png";
+const imageUrl = "/design-patterns/multi-provider-llm-gateway/class-diagram.png";
 const imageAlt =
   "Class diagram of the multi-provider LLM gateway. DefaultInferenceRunner implements InferenceRunner, selects GenerativeModel instances, and validates requests with InferenceRequestValidator. Each GenerativeModel has one InferenceEndpoint. OpenAIResponses and AnthropicMessages implement InferenceEndpoint, which delegates translation to InferenceEndpointMapper.";
 
@@ -111,14 +111,14 @@ export default function MultiProviderLlmGatewayPage() {
             url: site.author.url,
           },
           image: `${site.url}${thumbnailUrl}`,
-          isPartOf: `${site.url}/a-pattern-language-for-ai-agents`,
+          isPartOf: `${site.url}/design-patterns`,
         }}
       />
       <article>
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
-            { label: "A Pattern Language for AI Agents", href: "/a-pattern-language-for-ai-agents" },
+            { label: "Design Patterns", href: "/design-patterns" },
             { label: TITLE, href: canonical },
           ]}
         />
@@ -453,7 +453,7 @@ export default function MultiProviderLlmGatewayPage() {
         </div>
 
         <p className="mt-16">
-          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
+          <Link href="/design-patterns" className={`text-[15px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>
