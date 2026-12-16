@@ -359,7 +359,7 @@ export default function DomainDistillation() {
 
           <p className="mt-4">
             We published this idea as the{" "}
-            <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
+            <Link href="/design-patterns/loop-breakpoint" className={textLink}>
               Loop Breakpoint design pattern
             </Link>
             .
@@ -753,7 +753,7 @@ export default function DomainDistillation() {
               </a>
             </li>
             <li>
-              <Link href="/a-pattern-language-for-ai-agents/loop-breakpoint" className={textLink}>
+              <Link href="/design-patterns/loop-breakpoint" className={textLink}>
                 Loop Breakpoint Design Pattern
               </Link>
             </li>

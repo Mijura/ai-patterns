@@ -14,7 +14,7 @@ export const patterns: PatternEntry[] = [
     seoTitle: "Loop Checkpoints",
     summary:
       "A behavioral design pattern that gives AI agents version control over their execution.",
-    href: "/a-pattern-language-for-ai-agents/loop-checkpoints",
+    href: "/design-patterns/loop-checkpoints",
     byAuthor: true,
   },
   {
@@ -23,7 +23,7 @@ export const patterns: PatternEntry[] = [
     seoTitle: "Behavior Policy",
     summary:
       "A behavioral design pattern that lets an AI agent switch between behaviors at runtime as its context changes.",
-    href: "/a-pattern-language-for-ai-agents/behavior-policy",
+    href: "/design-patterns/behavior-policy",
     byAuthor: true,
   },
   {
@@ -32,7 +32,7 @@ export const patterns: PatternEntry[] = [
     seoTitle: "Loop Breakpoint",
     summary:
       "A behavioral design pattern for evaluating each instruction before an agent loop advances.",
-    href: "/a-pattern-language-for-ai-agents/loop-breakpoint",
+    href: "/design-patterns/loop-breakpoint",
     byAuthor: true,
   },
   {
@@ -41,6 +41,6 @@ export const patterns: PatternEntry[] = [
     seoTitle: "Multi-provider LLM Gateway",
     summary:
       "An integration pattern that provides a uniform interface for invoking language models from different providers.",
-    href: "/a-pattern-language-for-ai-agents/multi-provider-llm-gateway",
+    href: "/design-patterns/multi-provider-llm-gateway",
   },
 ];
