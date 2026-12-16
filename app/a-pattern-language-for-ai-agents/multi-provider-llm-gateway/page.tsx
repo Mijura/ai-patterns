@@ -125,7 +125,7 @@ export default function MultiProviderLlmGatewayPage() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">
+        <p className="mt-6 text-[16px] text-muted italic">
           {DESCRIPTION}
         </p>
 
@@ -140,7 +140,7 @@ export default function MultiProviderLlmGatewayPage() {
           />
         </figure>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <SectionHeading id="intent" className="mt-0">
             Intent
           </SectionHeading>
@@ -276,11 +276,11 @@ export default function MultiProviderLlmGatewayPage() {
             </table>
           </div>
           <p className="mt-4">
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               InferenceRequest
             </code>{" "}
             and{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               InferenceResult
             </code>{" "}
             form the shared data contract between clients and the gateway.
@@ -289,12 +289,12 @@ export default function MultiProviderLlmGatewayPage() {
           <SectionHeading id="implementation">Implementation</SectionHeading>
           <p className="mt-4">
             Mozaik implements the gateway as{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               DefaultInferenceRunner
             </code>
-            . Its <code className="font-mono text-[13px] text-ink">run</code>{" "}
+            . Its <code className="font-mono text-[16px] text-ink">run</code>{" "}
             operation selects a{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               GenerativeModel
             </code>{" "}
             by the request&apos;s model name, validates the request against its
@@ -320,16 +320,16 @@ export default function MultiProviderLlmGatewayPage() {
           </CodeBlock>
           <p className="mt-4">
             Endpoints such as{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               OpenAIResponses
             </code>{" "}
             and{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               AnthropicMessages
             </code>{" "}
             delegate translation to a mapper, invoke the provider SDK, and map
             the completed response into{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               InferenceResult
             </code>
             . Adding a provider requires an endpoint, suitable mappings, and
@@ -346,7 +346,7 @@ export default function MultiProviderLlmGatewayPage() {
             The same selection and validation process serves streaming. In the
             inspected OpenAI and Anthropic adapters, intermediate events retain
             provider-specific forms, followed by a common{" "}
-            <code className="font-mono text-[13px] text-ink">
+            <code className="font-mono text-[16px] text-ink">
               inference.output
             </code>{" "}
             event. Thus, completed-result portability does not imply uniform
@@ -358,7 +358,7 @@ export default function MultiProviderLlmGatewayPage() {
           </p>
 
           <SectionHeading id="consequences">Consequences</SectionHeading>
-          <h3 className="mt-6 text-[15px] text-ink">Benefits</h3>
+          <h3 className="mt-6 text-[18px] text-ink">Benefits</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">Reduced coupling.</span> Agent logic
@@ -380,7 +380,7 @@ export default function MultiProviderLlmGatewayPage() {
               interface.
             </li>
           </ul>
-          <h3 className="mt-6 text-[15px] text-ink">Liabilities</h3>
+          <h3 className="mt-6 text-[18px] text-ink">Liabilities</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">Incomplete substitutability.</span> A
@@ -453,7 +453,7 @@ export default function MultiProviderLlmGatewayPage() {
         </div>
 
         <p className="mt-16">
-          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
+          <Link href="/a-pattern-language-for-ai-agents" className={`text-[18px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>

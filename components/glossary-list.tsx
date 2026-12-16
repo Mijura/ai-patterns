@@ -27,7 +27,7 @@ export function GlossaryList() {
           </h2>
           <dl className="mt-4 flex flex-col gap-3">
             {group.entries.map((entry) => (
-              <div key={entry.slug} className="text-[15px] leading-relaxed">
+              <div key={entry.slug} className="text-[18px] leading-relaxed">
                 <dt className="inline">
                   <Link
                     href={entry.href}

@@ -3,8 +3,8 @@ import Link from "next/link";
 const links = [
   { href: "/agent-glossary", label: "Agent Glossary" },
   { href: "/a-pattern-language-for-ai-agents", label: "Patterns" },
-  { href: "/#blog", label: "Blog" },
-  { href: "/#books", label: "Books" },
+  { href: "/blog", label: "Blog" },
+  { href: "/about", label: "About us" },
 ];
 
 export function SiteHeader() {
@@ -16,7 +16,7 @@ export function SiteHeader() {
       >
         MV
       </Link>
-      <nav className="flex flex-wrap justify-end gap-x-5 gap-y-1 text-[13px] text-muted">
+      <nav className="flex flex-wrap justify-end gap-x-5 gap-y-1 text-[16px] text-muted">
         {links.map((link) => (
           <Link key={link.href} href={link.href} className="hover:text-ink">
             {link.label}

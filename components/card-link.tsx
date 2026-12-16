@@ -18,7 +18,7 @@ export function CardLink({
   const content = (
     <>
       <div className="flex items-start justify-between gap-6">
-        <h3 className="text-[17px] leading-snug tracking-tight text-muted">
+        <h3 className="text-[20px] leading-snug tracking-tight text-muted">
           {title}
         </h3>
         <span className="card-arrow mt-1 shrink-0 font-mono text-[11px] text-muted">
@@ -29,7 +29,7 @@ export function CardLink({
         <p className="mt-2 font-mono text-[11px] text-muted">{meta}</p>
       ) : null}
       {children ? (
-        <div className="mt-3 text-[14px] leading-relaxed text-muted">
+        <div className="mt-3 text-[16px] leading-relaxed text-muted">
           {children}
         </div>
       ) : null}

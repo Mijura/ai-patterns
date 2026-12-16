@@ -7,14 +7,14 @@ export function DiscordCommunity() {
       className="scroll-mt-10 border-t border-line pt-10"
       aria-labelledby="community-heading"
     >
-      <div className="max-w-xl">
+      <div>
         <h2
           id="community-heading"
           className="font-mono text-[11px] uppercase tracking-[0.22em] text-white"
         >
           Community
         </h2>
-        <p className="mt-3 flex items-center gap-2 text-[13px] text-muted italic">
+        <p className="mt-3 flex items-center gap-2 text-[16px] text-muted italic">
           Join our Discord community of AI Engineers
           <a
             href={DISCORD_URL}

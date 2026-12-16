@@ -98,7 +98,7 @@ function SectionHeading({
 }
 
 function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="font-mono text-[13px] text-ink">{children}</code>;
+  return <code className="font-mono text-[16px] text-ink">{children}</code>;
 }
 
 export default function LoopBreakpointPage() {
@@ -132,7 +132,7 @@ export default function LoopBreakpointPage() {
           {TITLE}
         </h1>
         <AuthorTag className="mt-4" />
-        <p className="mt-6 text-[13px] text-muted italic">
+        <p className="mt-6 text-[16px] text-muted italic">
           A behavioral design pattern for evaluating each instruction before an
           agent loop advances.
         </p>
@@ -148,7 +148,7 @@ export default function LoopBreakpointPage() {
           />
         </figure>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <SectionHeading id="intent" className="mt-0">
             Intent
           </SectionHeading>
@@ -473,7 +473,7 @@ export default function LoopBreakpointPage() {
             control.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             1. Model instructions as records
           </h3>
           <p className="mt-4">
@@ -518,7 +518,7 @@ export type InstructionRecord =
             evaluation.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             2. Model the Loop as a stateful entity
           </h3>
           <p className="mt-4">
@@ -551,7 +551,7 @@ export type InstructionRecord =
             outcome while preparing the next instruction.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             3. Establish a breakpoint
           </h3>
           <p className="mt-4">
@@ -576,7 +576,7 @@ export type InstructionRecord =
             It only establishes the next execution boundary.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             4. Execute instructions through a common abstraction
           </h3>
           <p className="mt-4">
@@ -624,7 +624,7 @@ export class ToolCall extends Instruction {
             appropriate instruction implementation for the pending record.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             5. Resolve the breakpoint
           </h3>
           <p className="mt-4">
@@ -664,7 +664,7 @@ loop.resolveBreakpoint(pending)`}
             breakpoint is resolved.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             6. Evaluate the result before advancing
           </h3>
           <p className="mt-4">
@@ -767,7 +767,7 @@ loop.resolveBreakpoint(pending)`}
           </p>
 
           <SectionHeading id="consequences">Consequences</SectionHeading>
-          <h3 className="mt-6 text-[15px] text-ink">Benefits</h3>
+          <h3 className="mt-6 text-[18px] text-ink">Benefits</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">Explicit execution boundaries.</span>{" "}
@@ -811,7 +811,7 @@ loop.resolveBreakpoint(pending)`}
               responsibility for the Loop before execution continues.
             </li>
           </ul>
-          <h3 className="mt-6 text-[15px] text-ink">Liabilities</h3>
+          <h3 className="mt-6 text-[18px] text-ink">Liabilities</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">
@@ -1003,7 +1003,7 @@ loop.resolveBreakpoint(pending)`}
         </div>
 
         <p className="mt-16">
-          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
+          <Link href="/a-pattern-language-for-ai-agents" className={`text-[18px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>

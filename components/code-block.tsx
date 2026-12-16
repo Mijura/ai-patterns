@@ -15,7 +15,7 @@ export async function CodeBlock({ children }: { children: string }) {
 
   return (
     <div
-      className="my-8 [&_pre]:m-0 [&_pre]:overflow-x-auto [&_pre]:rounded-lg [&_pre]:border [&_pre]:border-line [&_pre]:p-4 [&_pre]:font-mono [&_pre]:text-[13px] [&_pre]:leading-relaxed"
+      className="my-8 [&_pre]:m-0 [&_pre]:overflow-x-auto [&_pre]:rounded-lg [&_pre]:border [&_pre]:border-line [&_pre]:p-4 [&_pre]:font-mono [&_pre]:text-[16px] [&_pre]:leading-relaxed"
       dangerouslySetInnerHTML={{ __html: html }}
     />
   );

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PostAuthor } from "@/components/post-author";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
@@ -119,9 +120,9 @@ export default function WeAllLookTheSame() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <p className="mt-0">
             Vibe coding promises that anyone can turn an idea into software. In
             practice, it is also producing an endless stream of nearly identical
@@ -237,8 +238,10 @@ export default function WeAllLookTheSame() {
           </p>
         </div>
 
-        <p className="mt-16">
-          <Link href="/" className={`text-[15px] ${textLink}`}>
+        <PostAuthor author={post.author} />
+
+        <p className="mt-8 border-t border-line pt-8">
+          <Link href="/" className={`text-[18px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>

@@ -8,9 +8,7 @@ import {
   getRecentContributions,
 } from "@/lib/github-contributions";
 
-const GITHUB_USERNAME = "Mijura";
-
-export function GitHubHeatmap() {
+export function GitHubHeatmap({ username }: { username: string }) {
   const [data, setData] = useState<GitHubContributions | null>(null);
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
 
@@ -19,7 +17,9 @@ export function GitHubHeatmap() {
 
     async function load() {
       try {
-        const response = await fetch("/api/github/contributions");
+        const response = await fetch(
+          `/api/github/contributions?user=${encodeURIComponent(username)}`,
+        );
         const payload = (await response.json()) as GitHubContributions & {
           error?: string;
         };
@@ -44,7 +44,7 @@ export function GitHubHeatmap() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [username]);
 
   if (status === "loading") {
     return <GitHubHeatmapSkeleton />;
@@ -64,7 +64,7 @@ export function GitHubHeatmap() {
     <GitHubHeatmapGrid
       contributions={recent}
       rangeLabel={CONTRIBUTION_WINDOW_LABEL}
-      profileUrl={`https://github.com/${GITHUB_USERNAME}`}
+      profileUrl={`https://github.com/${username}`}
     />
   );
 }

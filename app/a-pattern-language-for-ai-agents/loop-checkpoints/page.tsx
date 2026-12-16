@@ -95,7 +95,7 @@ function SectionHeading({
 }
 
 function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="font-mono text-[13px] text-ink">{children}</code>;
+  return <code className="font-mono text-[16px] text-ink">{children}</code>;
 }
 
 export default function LoopCheckpointsPage() {
@@ -129,7 +129,7 @@ export default function LoopCheckpointsPage() {
           {TITLE}
         </h1>
         <AuthorTag className="mt-4" />
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
 
         <figure className="mt-10 overflow-x-auto">
           <Image
@@ -142,7 +142,7 @@ export default function LoopCheckpointsPage() {
           />
         </figure>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <SectionHeading id="intent" className="mt-0">
             Intent
           </SectionHeading>
@@ -390,7 +390,7 @@ export default function LoopCheckpointsPage() {
             moves.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             1. Record one step as a checkpoint
           </h3>
           <p className="mt-4">
@@ -430,7 +430,7 @@ export default function LoopCheckpointsPage() {
             argument, or a model reply stays inside the checkpoint.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             2. Keep the checkpoints and the cursor on the history
           </h3>
           <p className="mt-4">
@@ -480,7 +480,7 @@ export default function LoopCheckpointsPage() {
             land on a checkpoint.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             3. Append a checkpoint after the step
           </h3>
           <p className="mt-4">
@@ -513,7 +513,7 @@ agent.append({
             <InlineCode>inference_result</InlineCode>.
           </p>
 
-          <h3 className="mt-8 text-[15px] text-ink">
+          <h3 className="mt-8 text-[18px] text-ink">
             4. Step back, and step forward again
           </h3>
           <p className="mt-4">
@@ -569,7 +569,7 @@ const again = agent.redo()`}
           </p>
 
           <SectionHeading id="consequences">Consequences</SectionHeading>
-          <h3 className="mt-6 text-[15px] text-ink">Benefits</h3>
+          <h3 className="mt-6 text-[18px] text-ink">Benefits</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">
@@ -596,7 +596,7 @@ const again = agent.redo()`}
               are appended and stepped through in the same way.
             </li>
           </ul>
-          <h3 className="mt-6 text-[15px] text-ink">Liabilities</h3>
+          <h3 className="mt-6 text-[18px] text-ink">Liabilities</h3>
           <ul className="mt-4 list-disc space-y-2 pl-5 marker:text-muted">
             <li>
               <span className="text-ink">A step can be large.</span> Parameters
@@ -766,7 +766,7 @@ await hronika.undo("coding-agent")`}
         </div>
 
         <p className="mt-16">
-          <Link href="/a-pattern-language-for-ai-agents" className={`text-[15px] ${textLink}`}>
+          <Link href="/a-pattern-language-for-ai-agents" className={`text-[18px] ${textLink}`}>
             Back to patterns
           </Link>
         </p>

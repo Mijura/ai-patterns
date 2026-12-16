@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PostAuthor } from "@/components/post-author";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { JsonLd } from "@/components/json-ld";
 import { NewsletterSignup } from "@/components/newsletter-signup";
@@ -38,13 +39,13 @@ function SectionHeading({
 }
 
 function InlineCode({ children }: { children: React.ReactNode }) {
-  return <code className="font-mono text-[13px] text-ink">{children}</code>;
+  return <code className="font-mono text-[16px] text-ink">{children}</code>;
 }
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  authors: [{ name: site.name, url: site.url }],
+  authors: [{ name: post.author.name, url: post.author.url }],
   creator: site.name,
   alternates: {
     canonical,
@@ -61,7 +62,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     type: "article",
     publishedTime: post.publishedAt,
-    authors: [site.name],
+    authors: [post.author.name],
     images: [
       {
         url: imageUrl,
@@ -99,8 +100,8 @@ export default function AgentsBuildTheirOwnTools() {
           dateModified: post.publishedAt,
           author: {
             "@type": "Person",
-            name: site.name,
-            url: site.url,
+            name: post.author.name,
+            url: post.author.url,
           },
           publisher: {
             "@type": "Person",
@@ -123,9 +124,9 @@ export default function AgentsBuildTheirOwnTools() {
         <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
           {TITLE}
         </h1>
-        <p className="mt-6 text-[13px] text-muted italic">{DESCRIPTION}</p>
+        <p className="mt-6 text-[16px] text-muted italic">{DESCRIPTION}</p>
 
-        <div className="mt-10 text-[15px] leading-relaxed text-ink/80">
+        <div className="mt-10 text-[18px] leading-relaxed text-ink/80">
           <p className="mt-0">
             For the last few months I&apos;ve been living inside coding
             harnesses. Claude Code and Codex every day, OpenCode and Hermes on
@@ -271,7 +272,7 @@ export default function AgentsBuildTheirOwnTools() {
             </a>
             , version control for AI agents.
           </p>
-          <p className="mt-4 text-[13px] italic text-muted">
+          <p className="mt-4 text-[16px] italic text-muted">
             The fine print: one task, three runs per setup, and each harness on
             a different default model, so this shows a pattern, not a ranking.
           </p>
@@ -287,8 +288,10 @@ export default function AgentsBuildTheirOwnTools() {
           </p>
         </div>
 
-        <p className="mt-16">
-          <Link href="/" className={`text-[15px] ${textLink}`}>
+        <PostAuthor author={post.author} />
+
+        <p className="mt-8 border-t border-line pt-8">
+          <Link href="/" className={`text-[18px] ${textLink}`}>
             Back to homepage
           </Link>
         </p>
