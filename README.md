@@ -8,6 +8,8 @@ Today we are building software for AI agents, and its dominant design has not em
 
 This project brings together engineers who build AI agents and harnesses, to discuss what works and to discover new patterns and abstractions together. A pattern language can't be written by one person: if you build agents, propose or challenge a pattern, or suggest a glossary term.
 
+Patterns take several iterations and revisions to reach the right abstraction and to uncover new possibilities. Every discussion, proposal, or suggestion is valid and contributes to that.
+
 **Connect and discuss before you open a pull request.** Reach out on [Discord](https://discord.gg/xuH9DwWQqx) or [open an issue](https://github.com/jigjoy-ai/ai-patterns/issues/new) first, so we can agree on the idea before any work starts. Pull requests that weren't discussed first will be closed.
 
 ## Agent Glossary
