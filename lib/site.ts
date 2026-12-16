@@ -16,7 +16,7 @@ export const site = {
 // Preview image for pages that don't set their own. Next.js replaces the whole
 // openGraph/twitter object per page, so pages without images spread this in.
 export const defaultOgImage = {
-  url: "/thumbnail-og.png",
+  url: "/default-og.png",
   width: 2400,
   height: 1260,
   alt: "A Pattern Language for AI Agents",
