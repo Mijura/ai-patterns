@@ -4,6 +4,10 @@ A Pattern Language for AI Agents is a movement of engineers who spot recurring p
 
 Every pattern takes several iterations to get right, so every discussion, proposal, or suggestion counts. [Join Discord](https://discord.gg/xuH9DwWQqx).
 
+## Vision
+
+The vision behind this project is in [**The Legacy of A Pattern Language**](https://www.aipatterns.io/blog/the-legacy-of-a-pattern-language): how Christopher Alexander's _A Pattern Language_ shaped software design, from the Gang of Four and Domain-Driven Design to AI agents.
+
 ## Contributing
 
 **Connect and discuss before you open a pull request.** Reach out on [Discord](https://discord.gg/xuH9DwWQqx) or [open an issue](https://github.com/jigjoy-ai/ai-patterns/issues/new) first, so we can agree on the idea before any work starts. Pull requests that weren't discussed first will be closed.
@@ -46,10 +50,6 @@ Every pattern takes several iterations to get right, so every discussion, propos
 | [Behavior Policy](https://www.aipatterns.io/a-pattern-language-for-ai-agents/behavior-policy) | Behavioral | Lets an AI agent switch between behaviors at runtime as its context changes. |
 | [Loop Breakpoint](https://www.aipatterns.io/a-pattern-language-for-ai-agents/loop-breakpoint) | Behavioral | Evaluates each instruction before an agent loop advances. |
 | [Multi-provider LLM Gateway](https://www.aipatterns.io/a-pattern-language-for-ai-agents/multi-provider-llm-gateway) | Integration | Provides a uniform interface for invoking language models from different providers. |
-
-## Further reading
-
-- [**The Legacy of A Pattern Language**](https://www.aipatterns.io/blog/the-legacy-of-a-pattern-language): how Christopher Alexander's _A Pattern Language_ shaped software design, from the Gang of Four to AI agents.
 
 ## About us
 
