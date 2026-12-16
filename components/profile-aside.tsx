@@ -33,6 +33,14 @@ export function ProfileAside({
       <p className="mt-5 text-[15px] leading-relaxed text-muted">
         Bringing Supple Design to agent harnesses.{" "}
         <a
+          href="https://hronika.io"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
+        >
+          @hronika
+        </a>{" "}
+        <a
           href="https://github.com/jigjoy-ai/mozaik-agent"
           target="_blank"
           rel="noopener noreferrer"
@@ -47,14 +55,6 @@ export function ProfileAside({
           className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
         >
           @mozaik_network
-        </a>{" "}
-        <a
-          href="https://hronika.io"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-ink underline decoration-ink/25 underline-offset-4 hover:decoration-ink"
-        >
-          @hronika
         </a>.
       </p>
       <div className="mt-8">
