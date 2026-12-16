@@ -37,6 +37,33 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="flex flex-col gap-16 lg:gap-20">
+      <section
+        aria-label="Introduction"
+        className="max-w-xl text-[15px] leading-relaxed text-ink/80"
+      >
+        <p className="mb-6">
+          Welcome to A Pattern Language for AI Agents. Each pattern describes
+          a recurring problem engineers face when building agent harnesses,
+          and a solution others can reuse.
+        </p>
+        <p>
+          I&apos;d like this to grow into a community where engineers
+          contribute patterns, discuss when they work, and share what happened
+          when they tried them. If you notice an established pattern I&apos;ve
+          missed, or you&apos;ve introduced one of your own to solve a
+          problem,{" "}
+          <a
+            href="https://discord.gg/xuH9DwWQqx"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-white underline decoration-white/40 underline-offset-4 hover:decoration-white"
+          >
+            let&apos;s connect
+          </a>{" "}
+          and add it to the catalog.
+        </p>
+      </section>
+
       <div className="flex flex-col gap-8">
         <section
           id="glossary"
