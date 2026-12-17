@@ -5,6 +5,7 @@ import { ImageLightbox } from "@/components/image-lightbox";
 import { JsonLd } from "@/components/json-ld";
 import { SiteColumns } from "@/components/site-columns";
 import { SiteHeader } from "@/components/site-header";
+import { authors } from "@/lib/authors";
 import { defaultOgImage, site } from "@/lib/site";
 import "./globals.css";
 
@@ -75,18 +76,23 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 name: site.name,
                 url: site.url,
               },
-              {
+              ...Object.values(authors).map((author) => ({
                 "@type": "Person",
-                name: site.author.name,
-                url: site.author.url,
+                name: author.name,
+                url: author.url,
                 jobTitle: "Co-founder",
                 worksFor: {
                   "@type": "Organization",
                   name: "JigJoy",
                   url: "https://jigjoy.ai",
                 },
-                sameAs: site.author.sameAs,
-              },
+                sameAs: [
+                  "https://jigjoy.ai",
+                  `https://github.com/${author.github}`,
+                  author.linkedin,
+                  author.url,
+                ],
+              })),
             ],
           }}
         />

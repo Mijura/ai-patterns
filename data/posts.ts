@@ -18,7 +18,7 @@ export const posts: Post[] = [
     title: "Your Agent Can Build Its Own Tools. It Just Doesn't Keep Them.",
     href: "/blog/agents-build-their-own-tools",
     description:
-      "Labs and independent harness developers think about this differently. So I checked which agents actually keep the tools they write.",
+      "Do coding agents keep the tools they write for themselves? I ran 72 sessions across Claude Code, Codex, OpenCode and Hermes to find out.",
     image: "/blog/agents-build-their-own-tools/thumbnail-og.png",
     imageAlt:
       "Diagram: code an agent writes in session 1 ends up inline or in /tmp, used in 0 of 12 later sessions; as a script in the repo, used in 3 of 12; or as a skill or plugin, used in 10 of 12 after a restart",
