@@ -16,7 +16,7 @@ const canonical = entry.href;
 const imageUrl = "/agent-glossary/user-prompt/user-prompt.png";
 const imageAlt =
   "Diagram of a model's context with the user prompt highlighted among the other context items: system prompt, reasoning, tool call, tool result, and assistant message.";
-const thumbnailUrl = `${canonical}/thumbnail-og.png`;
+const thumbnailUrl = `${canonical}/thumbnail-og.png?v=2`;
 const thumbnailAlt = `${entry.term}, from the Agent Glossary`;
 
 export const metadata: Metadata = {
