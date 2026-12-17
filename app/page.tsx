@@ -20,6 +20,8 @@ export const metadata: Metadata = {
     title: site.title,
     description: site.description,
     url: "/",
+    siteName: site.name,
+    locale: "en_US",
     type: "website",
     images: [defaultOgImage],
   },
@@ -27,6 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: site.title,
     description: site.description,
+    creator: site.twitter,
     images: [defaultOgImage],
   },
 };

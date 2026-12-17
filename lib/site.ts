@@ -9,12 +9,6 @@ export const site = {
   author: {
     name: "Miodrag Vilotijević",
     url: "https://x.com/Mijuraaa",
-    sameAs: [
-      "https://jigjoy.ai",
-      "https://github.com/Mijura",
-      "https://www.linkedin.com/in/miodrag-vilotijevic",
-      "https://x.com/Mijuraaa",
-    ],
   },
 } as const;
 

@@ -22,8 +22,8 @@ const textLink =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  authors: [{ name: site.author.name, url: site.author.url }],
-  creator: site.author.name,
+  authors: [{ name: post.author.name, url: post.author.url }],
+  creator: post.author.name,
   alternates: {
     canonical,
   },
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     type: "article",
     publishedTime: post.publishedAt,
-    authors: [site.author.name],
+    authors: [post.author.name],
     images: [
       {
         url: imageUrl,
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    creator: site.twitter,
+    creator: post.author.twitter,
     images: [
       {
         url: imageUrl,
@@ -77,13 +77,13 @@ export default function TheBeautyOfDesigningSoftware() {
           dateModified: post.publishedAt,
           author: {
             "@type": "Person",
-            name: site.author.name,
-            url: site.author.url,
+            name: post.author.name,
+            url: post.author.url,
           },
           publisher: {
-            "@type": "Person",
-            name: site.author.name,
-            url: site.author.url,
+            "@type": "Organization",
+            name: site.name,
+            url: site.url,
           },
           mainEntityOfPage: {
             "@type": "WebPage",
@@ -95,6 +95,7 @@ export default function TheBeautyOfDesigningSoftware() {
         <Breadcrumb
           items={[
             { label: "Homepage", href: "/" },
+            { label: "Blog", href: "/blog" },
             { label: TITLE, href: canonical },
           ]}
         />
